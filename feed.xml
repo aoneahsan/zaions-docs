@@ -5,8 +5,204 @@
     <link>https://docs.zaions.com/</link>
     <description>How a Zaions project runs, step by step: writing the brief, the written estimate, milestone links, the packages, the handover and paying an invoice.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://docs.zaions.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ahsan Mahmood and the Zaions team</title>
+      <link>https://docs.zaions.com/about-developer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/about-developer</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood leads the Zaions team. See this site&apos;s dated journey and the work behind it.</description>
+    </item>
+    <item>
+      <title>Products from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Explore the other software the Zaions team builds and runs, with a direct link to each product.</description>
+    </item>
+    <item>
+      <title>AchatAI from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/achat</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/achat</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A conversation can begin from an invite link without a phone number.</description>
+    </item>
+    <item>
+      <title>CallVault from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/callvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/callvault</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Search, note and export a call recording from its phone library.</description>
+    </item>
+    <item>
+      <title>Capacitor Auth Manager from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/capacitor-auth-manager</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/capacitor-auth-manager</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>One Google sign-in call serves a Capacitor app on three platforms.</description>
+    </item>
+    <item>
+      <title>ClearHire from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/clearhire</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/clearhire</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Build a structured resume, then check it for application systems.</description>
+    </item>
+    <item>
+      <title>Eat This from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/eatthis</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/eatthis</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Compare a food by the nutrients in one serving.</description>
+    </item>
+    <item>
+      <title>Empora from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/empora</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Choose the WooCommerce modules your store needs.</description>
+    </item>
+    <item>
+      <title>HabitForge from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/habitforge</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/habitforge</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Every check-in changes the rope that shows your consistency.</description>
+    </item>
+    <item>
+      <title>LabFlow from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/labflow</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/labflow</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Follow a lab result from order to release in one system.</description>
+    </item>
+    <item>
+      <title>LifeWell from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/lifewell</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Keep daily health records together across web and Android.</description>
+    </item>
+    <item>
+      <title>linux-cleanup from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/linux-cleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/linux-cleanup</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Inspect the Linux paths before a cleanup runs.</description>
+    </item>
+    <item>
+      <title>macleanup from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/macleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/macleanup</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A macOS dry run leaves personal folders alone.</description>
+    </item>
+    <item>
+      <title>Native Update from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/native-update</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Deliver a Capacitor bundle update without a store wait.</description>
+    </item>
+    <item>
+      <title>NetCage from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/netcage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/netcage</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Set Wi-Fi or mobile rules for one Android app.</description>
+    </item>
+    <item>
+      <title>PregnancyPal from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/pregnancypal</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/pregnancypal</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Follow a pregnancy week by week, with appointments alongside it.</description>
+    </item>
+    <item>
+      <title>RentParty from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/rentparty</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Pause a property game and return to the same deeds.</description>
+    </item>
+    <item>
+      <title>SMS App from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/smsapp</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/smsapp</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Schedule messages that send from your own Android phone.</description>
+    </item>
+    <item>
+      <title>Strata Storage from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/strata-storage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/strata-storage</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Use one storage interface across web and native layers.</description>
+    </item>
+    <item>
+      <title>Tilawah from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/tilawah</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/tilawah</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Work through recorded lessons at your own pace.</description>
+    </item>
+    <item>
+      <title>Trizlink from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/trizlink</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/trizlink</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Put a branded short link and a link-in-bio page together.</description>
+    </item>
+    <item>
+      <title>Video Controls Plus from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/video-controls-plus</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/video-controls-plus</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Step through a video frame by frame and keep timestamped notes.</description>
+    </item>
+    <item>
+      <title>Waylock from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/waylock</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/waylock</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Hold chosen stops in place while the rest of a route changes.</description>
+    </item>
+    <item>
+      <title>windowsweep from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/windowsweep</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/windowsweep</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>See each Windows cleanup path in a dry run first.</description>
+    </item>
+    <item>
+      <title>ZTools from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/ztools</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/ztools</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Find a browser utility without uploading your file.</description>
+    </item>
+    <item>
+      <title>Page tours and How working with Zaions works</title>
+      <link>https://docs.zaions.com/tours-and-how-it-works</link>
+      <guid isPermaLink="true">https://docs.zaions.com/tours-and-how-it-works</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Take a tour of any main page on zaions.com, or read How working with Zaions works: six steps, from picking a service to handover.</description>
+      <category>zaions.com</category>
+      <category>tours</category>
+      <category>getting started</category>
+    </item>
+    <item>
+      <title>Getting around zaions.com</title>
+      <link>https://docs.zaions.com/using-zaions-com</link>
+      <guid isPermaLink="true">https://docs.zaions.com/using-zaions-com</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How zaions.com looks on a phone, what the Appearance panel changes, what the first-visit notice bar says, and the Our own products cards above the footer.</description>
+      <category>zaions.com</category>
+      <category>phone</category>
+      <category>appearance</category>
+      <category>privacy</category>
+    </item>
     <item>
       <title>Other ways to get it built, compared</title>
       <link>https://docs.zaions.com/compare</link>
@@ -50,16 +246,6 @@
       <description>How a Zaions project runs next to hiring one freelancer: which jobs one person covers well, and what a team adds for design, testing and the handover.</description>
     </item>
     <item>
-      <title>Page tours and How working with Zaions works</title>
-      <link>https://docs.zaions.com/tours-and-how-it-works</link>
-      <guid isPermaLink="true">https://docs.zaions.com/tours-and-how-it-works</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Take a tour of any main page on zaions.com, or read How working with Zaions works: six steps, from picking a service to handover.</description>
-      <category>zaions.com</category>
-      <category>tours</category>
-      <category>getting started</category>
-    </item>
-    <item>
       <title>What you&apos;ll see, and what you&apos;ll own</title>
       <link>https://docs.zaions.com/</link>
       <guid isPermaLink="true">https://docs.zaions.com/</guid>
@@ -72,17 +258,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/apps</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description>Every place Zaions is published — zaions.com, the Android app on Google Play, and these docs.</description>
-    </item>
-    <item>
-      <title>Getting around zaions.com</title>
-      <link>https://docs.zaions.com/using-zaions-com</link>
-      <guid isPermaLink="true">https://docs.zaions.com/using-zaions-com</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>How zaions.com looks on a phone, what the Appearance panel changes, what the first-visit notice bar says, and the Our own products cards above the footer.</description>
-      <category>zaions.com</category>
-      <category>phone</category>
-      <category>appearance</category>
-      <category>privacy</category>
     </item>
     <item>
       <title>Writing your brief: what to include</title>
