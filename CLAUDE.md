@@ -1,8 +1,8 @@
 # Zaions docs — project guide (CLAUDE.md)
 
-<!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), package pass — 2026-12-03
 
-**Last Updated:** 2026-10-21. Claude Code reads `CLAUDE.md`; other agents read `AGENTS.md`. The two are
+**Last Updated:** 2026-12-03. Claude Code reads `CLAUDE.md`; other agents read `AGENTS.md`. The two are
 identical except this header line. Change both together. Fleet law auto-loads from `~/.claude/rules/`;
 never copy it here.
 
@@ -12,7 +12,7 @@ is eligible 2026-11-20. Fleet evidence lives in the private parent root's mainte
 ## What this is
 
 The public docs site for Zaions, https://docs.zaions.com. Docusaurus 3 (docs-only, `routeBasePath: '/'`),
-TypeScript ~6.0, yarn 4 (`nodeLinker: node-modules`). Public repo `aoneahsan/zaions-docs`, remote `o`,
+TypeScript ~7.0.2, Yarn 4 (`nodeLinker: node-modules`). Public repo `aoneahsan/zaions-docs`, remote `o`,
 primary branch `main`. The approved copy lives in the parent planning kit (`../`), outside this repo.
 
 ## Links
