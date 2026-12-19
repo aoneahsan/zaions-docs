@@ -12,12 +12,14 @@
 .zaions-ecosystem__controls { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
 .zaions-ecosystem__controls button { min-height: var(--z-tap); border: 1px solid currentColor; border-radius: var(--z-radius-control); padding: .5rem .9rem; background: transparent; color: inherit; cursor: pointer; }
 .zaions-ecosystem__controls button:focus-visible, .zaions-ecosystem a:focus-visible { outline: 3px solid var(--z-focus); outline-offset: 3px; }
-.zaions-ecosystem__card { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 1.5rem; align-items: center; background: var(--z-raised); color: var(--z-ink); border-radius: var(--z-radius-card); padding: 1.5rem; margin-block: 1.5rem; }
-.zaions-ecosystem__card h3, .zaions-ecosystem__card p { margin: 0; }
-.zaions-ecosystem__card img { object-fit: contain; }
-.zaions-ecosystem__links { display: flex; flex-wrap: wrap; gap: 1rem; }
+.zaions-ecosystem__track { position: relative; display: flex; gap: 1rem; margin: 1.5rem 0; padding: 0 0 .75rem; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.zaions-ecosystem__card { flex: 0 0 min(88%, 17.5rem); scroll-snap-align: start; display: flex; flex-direction: column; background: var(--z-raised); color: var(--z-ink); border-radius: var(--z-radius-card); padding: 1.25rem; }
+@media (min-width: 70rem) { .zaions-ecosystem__card { flex-basis: calc((100% - 3rem) / 4); } }
+.zaions-ecosystem__card h3 { margin: .9rem 0 .35rem; font-size: 1.05rem; }
+.zaions-ecosystem__card p { margin: 0 0 1rem; flex: 1; }
+.zaions-ecosystem__links { display: flex; flex-wrap: wrap; column-gap: 1rem; }
+.zaions-ecosystem__links a { display: inline-flex; align-items: center; min-height: var(--z-tap); }
 .zaions-ecosystem__all { display: inline-flex; align-items: center; min-height: var(--z-tap); color: inherit; }
-@media (max-width: 48rem) { .zaions-ecosystem__card { grid-template-columns: 56px minmax(0, 1fr); } .zaions-ecosystem__links { grid-column: 1 / -1; } }
 
 @font-face {
   font-family: 'Mona Sans';

@@ -66,6 +66,21 @@ export function pageProblems(html: string, file: string, siteUrl: string): strin
  */
 const servedFile = (outDir: string, route: string): string => path.join(outDir, route.replace(/^\/|\/$/g, ''), 'index.html');
 
+/** The product band: every main product is a followed link in the served home page, and the roster carries no private path. */
+function checkProductBand(siteDir: string, buildDir: string): string[] {
+  const raw = readFileSync(path.join(siteDir, 'src/data/ecosystem.json'), 'utf8');
+  const roster = JSON.parse(raw) as {products: {id: string; mainOrder: number; liveUrl: string}[]};
+  const home = readFileSync(path.join(buildDir, 'index.html'), 'utf8');
+  const links = [...home.matchAll(/<a\b[^>]*>/g)].map(([tag]) => tag);
+  const problems = roster.products.filter((product) => product.mainOrder > 0).flatMap((product) => {
+    const own = links.filter((tag) => new RegExp(`href=["']?${product.liveUrl.replaceAll('.', '\\.')}/?["'\\s>]`).test(tag));
+    if (own.length === 0) return [`index.html: the product band has no link to ${product.id}`];
+    return own.some((tag) => /rel=["'][^"']*(nofollow|ugc|sponsored)/.test(tag)) ? [`index.html: the link to ${product.id} is not followed`] : [];
+  });
+  if (/production-projects|brandKit|"source"|\.md"/.test(raw)) problems.push('src/data/ecosystem.json carries a private path');
+  return problems;
+}
+
 /**
  * Checks one locale's output folder.
  *
@@ -117,6 +132,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const builtLocales = locales.filter((locale) => existsSync(path.join(buildDir, locale, 'index.html')));
   const skip = new Set(locales);
   problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, skip}));
+  problems.push(...checkProductBand(siteDir, buildDir));
   for (const locale of builtLocales) {
     problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, skip: new Set()}));
   }

@@ -3,6 +3,15 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## zaions-portfolio-company-app#1, box B: the link from docs.zaions.com · 2026-12-20 · commit: see `git log -- docs/search-consoles/fix-log.md`
+
+| What was wrong | Root fix | Contract |
+|---|---|---|
+| The band before the footer wrote one product into the HTML and swapped it in the browser | `src/theme/Footer/index.tsx`: all 20 main products are in the HTML of every page as followed links | `yarn seo:contract` fails when one is missing or nofollow (it failed on the previous build) |
+| The product list was from 2026-11-27: SlackVault and aoneahsan.com missing, old addresses for macleanup and Strata Storage, sentences that had stopped being true, and paths from our own machine in the data file | `src/data/ecosystem.json` taken again from the central roster (`c9741fb`); the 14 pages whose facts changed rewritten; each page links the product's documentation | fails on a private path in the data file |
+
+Pending: Google re-crawl (signed-in console).
+
 ## zaions-docs#1 (and the docs.zaions.com boxes of zaions-portfolio-company-app#1) · 2026-11-27 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
 Status: live-verified, google-pending (commit `7e72502`, gh-pages `665b54b`, IndexNow 200): `/PACKAGES/` and `/tags/phone/`
