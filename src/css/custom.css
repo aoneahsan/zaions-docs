@@ -8,6 +8,7 @@
 .zaions-ecosystem { background: var(--z-ink); color: var(--z-bg); padding-block: clamp(3rem, 7vw, 6rem); }
 .zaions-ecosystem .container { max-width: 1200px; }
 .zaions-ecosystem__head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; }
+.zaions-ecosystem__head h2 { margin: 0 0 .5rem; color: inherit; }
 .zaions-ecosystem__head p { max-width: 52ch; }
 .zaions-ecosystem__controls { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
 .zaions-ecosystem__controls button { min-height: var(--z-tap); border: 1px solid currentColor; border-radius: var(--z-radius-control); padding: .5rem .9rem; background: transparent; color: inherit; cursor: pointer; }
