@@ -7,7 +7,7 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 | What was wrong | Root fix | Contract |
 |---|---|---|
-| The six guides under `/compare` said "Last checked November 24, 2026" | The example dates behind zaions.com/compare were read again on 2026-12-20; the guides and their `last_update` now say December 20, 2026. No guide repeats a figure that changed | none added; live proof pending deploy |
+| The six guides under `/compare` said "Last checked November 24, 2026" | The example dates behind zaions.com/compare were read again on 2026-12-20; the guides and their `last_update` now say December 20, 2026. No guide repeats a figure that changed | none added; live proof live 2026-12-20 |
 
 ## zaions-portfolio-company-app#1, box B: the link from docs.zaions.com · 2026-12-20 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
