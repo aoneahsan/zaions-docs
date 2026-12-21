@@ -37,14 +37,14 @@ The agency site tells you what we do and shows the products we run. The docs exp
 project works: what a good brief contains, what a milestone link opens, what moves into your name at
 handover, and how to pay an invoice once you're a client.
 
-These pages quote a few figures, like the package prices and the phone number. zaions.com is the authority
+These pages quote a few figures, like the package prices and our email address. zaions.com is the authority
 for them, and where the two differ, zaions.com wins:
 
 - the current package prices, on Pricing (opens in a new tab)
 
 - the payment methods, which only zaions.com lists, on Payments (opens in a new tab)
 
-- the phone number and email addresses, on Contact (opens in a new tab)
+- every way to reach us, on Contact (opens in a new tab)
 
 If a figure here differs from your written estimate, the figures in your estimate are the ones for your
 project. These pages are written for everyone.
@@ -75,7 +75,7 @@ Next: Writing your brief : what to put in it, and what happens after you send it
 
 Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
 
-Page updated November 20, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -111,7 +111,7 @@ The product index collects the other software we run. Ahsan's project list (open
 
 Start a project (opens in a new tab) with the Zaions team.
 
-Page updated November 27, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -196,18 +196,18 @@ You'll see "Brief sent" with the email address you typed, so a typo shows at onc
 
 - You decide. Nothing is built until you say go.
 
-If the send fails or you're offline, your answers stay on the page. Try again, or call +92 304 6619706 .
+If the send fails or you're offline, your answers stay on the page. Try again, or email hi@zaions.com .
 
 ## Can I talk to someone instead?
 
 Yes. Book the free consultation, and the brief opens with it already picked. The email addresses are on
-zaions.com/contact (opens in a new tab) . Or call +92 304 6619706 .
+zaions.com/contact (opens in a new tab) . Or email hi@zaions.com .
 
 Next: How a project runs : what happens between the brief and the handover.
 
 Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
 
-Page updated October 9, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -449,7 +449,7 @@ Product What it does Open Rent Party Pause a property game and return to the sam
 
 Start a project (opens in a new tab) with the Zaions team.
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -469,7 +469,7 @@ Anonymous rooms can be opened without an account.
 
 Open AchatAI (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -489,7 +489,7 @@ One React and TypeScript codebase becomes a web app, an Android app and a browse
 
 Open aoneahsan.com (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -509,7 +509,7 @@ Recordings stay on the phone unless the user enables private cloud backup.
 
 Open CallVault (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -529,7 +529,7 @@ It does not need Firebase. Google is the only provider enabled in version 4.
 
 Open Capacitor Auth Manager (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -549,7 +549,7 @@ There are more than 50 career tools, from bullet writing to ATS checks. A past e
 
 Open ClearHire (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -569,7 +569,7 @@ It identifies a cheap pick and when a question belongs with a doctor.
 
 Open Eat This (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -589,7 +589,7 @@ Its web dashboard handles licences and optional store connections.
 
 Open Empora (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -609,7 +609,7 @@ Friends, challenges and a leaderboard you can leave. Web and Android, from one a
 
 Open HabitForge (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -629,7 +629,7 @@ Validation workflow from draft to released. Billing, inventory and quality contr
 
 Open LabFlow (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -649,7 +649,7 @@ Photos and notes stay with their people and days. The everyday, health, mind and
 
 Open LifeWell (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -669,7 +669,7 @@ A desktop app for x86_64 Linux (AppImage and .deb) with a dry run before every r
 
 Open linux-cleanup (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -689,7 +689,7 @@ Sections that delete files ask first by default. Some move files to the Trash an
 
 Open macleanup (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -709,7 +709,7 @@ Updates come from the hosted service, or from your own server that implements th
 
 Open Native Update (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -729,7 +729,7 @@ Profiles can group apps and apply rules on chosen days and times.
 
 Open NetCage (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -749,7 +749,7 @@ The Plus and Family plans add a one-page report for a doctor's visit and a PDF o
 
 Open PregnancyPal (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -769,7 +769,7 @@ The game handles the bank and keeps deeds in place when play resumes.
 
 Open Rent Party (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -789,7 +789,7 @@ Every Slack permission it asks for is read-only, so it can't post, edit or delet
 
 Open SlackVault (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -809,7 +809,7 @@ The phone leaves gaps between messages, and you can pause, resume or cancel. It 
 
 Open SMS App (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -829,7 +829,7 @@ Values that must stay secret go to the iOS Keychain or to Android's encrypted pr
 
 Open Strata Storage (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -849,7 +849,7 @@ It offers live one-on-one recitation sessions booked in the learner’s timezone
 
 Open Tilawah (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -869,7 +869,7 @@ It also has link-in-bio pages, a QR code on every link, and its own best-effort 
 
 Open Trizlink (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -889,7 +889,7 @@ Audio boost to 400%, filters and color correction. Screenshots, timestamped note
 
 Open Video Controls Plus (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -909,7 +909,7 @@ A planned control holds a chosen stop in place while the others are reordered ar
 
 Open Waylock (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -929,7 +929,7 @@ It has 33 numbered sections and a dry run that removes nothing. The cleanup itse
 
 Open windowsweep (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -949,7 +949,7 @@ Many tools run in your browser. Others send your file or text to a server, and e
 
 Open ZTools (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 19, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -1023,8 +1023,8 @@ Open-source tools
 ## Where is Zaions based?
 
 Lahore, Pakistan, on Pakistan Standard Time (UTC+5). We work remotely with clients worldwide, and we arrange
-call times with you. You can call +92 304 6619706 , and the email addresses are on
-Contact (opens in a new tab) .
+call times with you. Email hi@zaions.com , or use the
+contact page (opens in a new tab) .
 
 ## How do I pay an invoice?
 
@@ -1063,7 +1063,7 @@ Next: Writing your brief : every project starts there.
 
 Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
 
-Page updated October 9, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -1212,7 +1212,7 @@ everything you need.
 ## See it on a real product
 
 Our own products are the clearest example of what a milestone link feels like. The example on the home page
-opens ZTools on the web, the FilesHub product site and ZTools on Google Play, each one live today.
+opens ZTools on the web, the LifeWell product site and ZTools on Google Play, each one live today.
 
 See the example (opens in a new tab)
 
@@ -1220,7 +1220,7 @@ Next: Packages explained : which package fits your project, and what gets its ow
 
 Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
 
-Page updated October 9, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -1429,7 +1429,7 @@ it adds to the price and to the milestones before you agree and before we build 
 
 ## What if the page shows no methods?
 
-Then payment details come with your invoice. Call +92 304 6619706 if you need them again.
+Then payment details come with your invoice. Email hi@zaions.com if you need them again.
 
 ## I'm not a client yet. Where do I start?
 
@@ -1443,7 +1443,7 @@ we work.
 
 Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
 
-Page updated October 9, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
@@ -1517,7 +1517,7 @@ Writing your brief first.
 Next: Getting around zaions.com : the phone layout, the Appearance panel and the
 notice bar.
 
-Page updated November 27, 2026 .
+Page updated December 21, 2026 .
 
 ---
 
