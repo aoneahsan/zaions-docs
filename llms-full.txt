@@ -1,0 +1,1579 @@
+# Zaions docs
+
+> Zaions is a software agency. We build web and Android apps, browser extensions and desktop apps, and we do the design, video, QA and AI work around them.
+
+# What you'll see, and what you'll own
+
+Source: https://docs.zaions.com/
+
+Hiring a team to build software usually means trusting a process you can't see. These pages show every step
+of how we work, and list what moves into your name at the end, so you know both before you send a word.
+
+Zaions is a software agency. We build web and Android apps, browser extensions and desktop apps, and we do
+the design, video, QA and AI work around them. We also built and still run 15+ products of our own.
+
+Get Zaions: zaions.com (opens in a new tab) · the Android app on Google Play (opens in a new tab) · all apps
+
+Four steps, every project. You send the brief. You get a written plan and estimate before we write a line of
+code. Every milestone ends with a link to the working build, so you click through progress instead of
+reading a status report, and at handover the code, the design files, the accounts and every credential
+move into your name.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+## Who are these docs for?
+
+You, if you're thinking about hiring us, or you already have.
+
+They're written for founders and small-business owners who know what the business needs and don't want to
+babysit developers to get it. We assume no technical background. Where a technical word is unavoidable, it
+comes with its meaning in the same sentence, like a code repository, where all your source code lives.
+
+## How do these docs relate to zaions.com?
+
+zaions.com is the short version. These pages are the long one.
+
+The agency site tells you what we do and shows the products we run. The docs explain how each part of a
+project works: what a good brief contains, what a milestone link opens, what moves into your name at
+handover, and how to pay an invoice once you're a client.
+
+These pages quote a few figures, like the package prices and the phone number. zaions.com is the authority
+for them, and where the two differ, zaions.com wins:
+
+- the current package prices, on Pricing (opens in a new tab)
+
+- the payment methods, which only zaions.com lists, on Payments (opens in a new tab)
+
+- the phone number and email addresses, on Contact (opens in a new tab)
+
+If a figure here differs from your written estimate, the figures in your estimate are the ones for your
+project. These pages are written for everyone.
+
+## What's in here?
+
+Read them in order if you're starting out and haven't sent a brief yet, or jump straight to the one you need
+if you're already a client with a project running.
+
+- Writing your brief : what to put in it, with an example, and what happens after you send it.
+
+- How a project runs : from the brief to the written plan, through every milestone
+link, to the handover.
+
+- Packages explained : the free consultation, Launch, Build and Team, plus add-ons and the
+work that gets its own estimate.
+
+- What you own at handover : the checklist, by kind of project.
+
+- Paying an invoice : where the methods are and which reference to add.
+
+- Open-source tools : windowsweep, macleanup and linux-cleanup, with their public
+repositories.
+
+- Questions : short answers to what people ask before they hire us.
+
+Next: Writing your brief : what to put in it, and what happens after you send it.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated November 20, 2026 .
+
+---
+
+# Built by Ahsan Mahmood
+
+Source: https://docs.zaions.com/about-developer/
+
+Ahsan Mahmood, known online as aoneahsan, leads the Zaions team. We built this site to show both sides of our work: the software we make for others and the products we keep running ourselves.
+
+Visit Ahsan's portfolio (opens in a new tab) · Start a project (opens in a new tab)
+
+## The vision
+
+Zaions is a software agency first. If you need an app, a website, design, video, QA or AI work, you can bring the brief to one team. Our own products show what that team has shipped and continues to run.
+
+## The journey
+
+- October 12, 2026: The rebuilt zaions.com went live. It put the agency, its services and its work on one site.
+
+- November 5, 2026: The public site moved to Cloudflare Pages.
+
+- November 24, 2026: The web update path was checked live, and the release notice path was checked on the test channel.
+
+These are milestones for this site, not claims about when Zaions began.
+
+## How we build
+
+The public site runs on React and its data lives in hosted Supabase. The Android app uses the same web interface inside Capacitor. Clients see a working build at each milestone, then receive the repository, design files and accounts in their name.
+
+## More from Ahsan and Zaions
+
+The product index collects the other software we run. Ahsan's project list (opens in a new tab) , our GitHub repositories (opens in a new tab) and his LinkedIn profile (opens in a new tab) offer other ways to check the work.
+
+Start a project (opens in a new tab) with the Zaions team.
+
+Page updated November 27, 2026 .
+
+---
+
+# Get Zaions
+
+Source: https://docs.zaions.com/apps/
+
+The website, the same site as an Android app, and these pages on how we work.
+
+zaions.com
+
+## The website
+
+Our services, the packages, the products we run, and where to start a project.
+Open zaions.com
+
+---
+
+# Writing your brief
+
+Source: https://docs.zaions.com/brief/
+
+A good brief says what the product must do, who will use it, and roughly what you can spend. That's
+enough for us to reply with questions or a time for the free call. Only your name and email are required.
+
+The brief is the form at zaions.com/start-a-project (opens in a new tab) . It has three
+short steps.
+
+## What should the brief include?
+
+Three things matter most. Everything else helps.
+
+- What it must do. The jobs a person gets done with it, in your words. "Customers book a table and get
+a reminder" beats "a booking platform".
+
+- Who will use it. Your customers, your staff, or both. On a phone, a computer, or each.
+
+- Your budget range. A rough range is enough. It helps us shape the estimate.
+
+If your idea is still a napkin sketch, that's a fine place to start. Send it as it is.
+
+## The form, step by step
+
+Skip any field you're unsure of. It can wait for the free call or the written plan.
+
+Step Field What to put there 1 · Your project Services Pick any that fit: web apps, mobile apps, browser extensions, desktop apps, graphic design, video editing, QA testing and automation, AI features and automation. Not sure? Skip it. 1 · Your project What you need What it must do and who will use it. You can bold a line or make a bulleted list of features. Links to examples go here too. 2 · Budget and timing Package The package closest to your budget; Packages explained covers each one. Arriving from a package's button picks it for you; change it any time. 2 · Budget and timing Budget range One of five bands, from under $1,000 to $5,000 or more, or "Not sure yet". No band is too small to send. The bands follow the package floors on Pricing (opens in a new tab) . 2 · Budget and timing Your target date A launch, event or deadline you're working toward. It's your date, and it helps the plan. 3 · About you Your name, Email, Company We reply to the email you type, so check it once. Company is optional.
+
+There's no upload field. Put links to sketches, documents, a shared folder or a competitor you like inside
+"What you need", and they reach us along with the brief.
+
+## An example of a good brief
+
+Example, not a client. An illustration of the shape, written for these docs.
+
+Services: Web apps, Mobile apps
+
+What you need: I run a small bakery. Customers should be able to order a cake online, pick a pickup
+day and pay a deposit, and my two staff need one screen showing tomorrow's orders before they open. Most
+customers order from their phones, and most of them use Android.
+
+Package: Build · Budget range: $3,000 to $5,000 · Target date: a date before the holiday season
+
+Why it works: it names the people (customers and two staff), the jobs (order, pick a day, pay a deposit,
+see tomorrow's orders) and the device. It doesn't name a framework, a database or a feature list copied from
+someone else's app. That part's our job. The written plan shows you what we chose and why.
+
+## What if I'm not sure what I need?
+
+Say so in the brief, or pick the free consultation.
+
+A short brief is fine. "I need customers to book appointments, and I don't know if that's an app or a
+website" is a brief we can answer. On the free call we'll tell you which one costs you less, and the written
+estimate says so too if a cheaper package covers the job.
+
+## What happens after I send it?
+
+You'll see "Brief sent" with the email address you typed, so a typo shows at once. Then:
+
+- We read it and reply, either with questions or with a time for the free call.
+
+- You get a written plan and estimate.
+
+- You decide. Nothing is built until you say go.
+
+If the send fails or you're offline, your answers stay on the page. Try again, or call +92 304 6619706 .
+
+## Can I talk to someone instead?
+
+Yes. Book the free consultation, and the brief opens with it already picked. The email addresses are on
+zaions.com/contact (opens in a new tab) . Or call +92 304 6619706 .
+
+Next: How a project runs : what happens between the brief and the handover.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated October 9, 2026 .
+
+---
+
+# Other ways to get it built, compared
+
+Source: https://docs.zaions.com/compare/
+
+Last checked December 20, 2026.
+
+Hiring us is one way to get a product built. There are five others founders usually weigh, and each one is the
+better choice for some jobs. These pages walk through how a Zaions project runs next to each of them, so you
+can tell which one fits yours.
+
+If you're weighing Read It's the better choice when A big agency A big agency the work needs a lot of people at the same hour One freelancer A solo freelancer it's one small job with a clear finish line An AI app builder or no-code tool Building it yourself with AI you want to test an idea before you spend on it Your own developers Hiring your own team the software is the business for years to come Developers billed by the hour Developers by the hour you already have someone to direct them
+
+## What stays the same in every Zaions project?
+
+Four steps, whatever the route you're comparing against:
+
+- The brief. You say what it must do, who uses it and your budget range.
+
+- A written plan and price , before anyone writes code.
+
+- Milestones , each ending with a link to the working build.
+
+- The handover , where the repository, the design files and the accounts move into your name.
+
+AI agents write most of our code now. A person on the team decides what they build, reads what comes back and
+runs it before a milestone link reaches you. The same comparison, with dated examples from our own projects, is
+on zaions.com/compare (opens in a new tab) .
+
+Next: A big agency : the route most often weighed against ours.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated December 20, 2026 .
+
+---
+
+# Coming from an AI app builder
+
+Source: https://docs.zaions.com/compare/ai-builder/
+
+Last checked December 20, 2026.
+
+AI app builders and no-code tools can put a working screen in front of you in an afternoon. We use AI agents
+too, so this comparison comes down to one thing: who checks the work.
+
+## Build it yourself first, if you're testing an idea
+
+Spending real money before you know the idea works makes little sense. A prototype to show investors, an
+internal tool for five colleagues, a weekend experiment: build those yourself. If it works, you'll know what to
+put in a brief.
+
+## Where the two part ways
+
+The first version is cheap either way. The hard parts come later, and that's where the difference shows.
+
+Step Building it yourself With Zaions Who writes the code the tool, from your prompts AI agents, directed and reviewed by a person on the team Data and payments whatever the tool sets up access rules in the database and payment checks on the server Progress you see it as you go a link to the working build at every milestone The end it lives where the tool runs it the handover : repository and accounts in your name
+
+## Your prototype is the brief
+
+A rough version you built yourself is one of the clearest briefs we get. Put its link and a few screenshots in
+your brief , then list what it must do that it doesn't do yet. We take it from there. For the
+website's version of this comparison, see
+zaions.com/compare/ai-builder (opens in a new tab) .
+
+Next: Hiring your own team : when the software is the business.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated December 20, 2026 .
+
+---
+
+# Coming from a big agency
+
+Source: https://docs.zaions.com/compare/big-agency/
+
+Last checked December 20, 2026.
+
+A big agency sells a large bench of people under one contract, usually with an account manager between you
+and the people building. For some projects, that bench is exactly what you're paying for.
+
+## What the bench is for
+
+Many specialists working at the same hour. If you're building a large platform on a fixed launch date, running
+a brand campaign beside the build, or need support with round-the-clock cover written into the contract, that's
+what an agency's size is for. Go with them. The same goes if your procurement asks for a large vendor with a
+long client list: that's a fair requirement, and a big agency meets it.
+
+## One brief, followed through both
+
+Step With a big agency With Zaions Your first question goes to an account manager goes to the people who'll build it The plan often after a discovery phase a written plan and price against your brief Progress status reports and meetings a link to the working build at every milestone The end set by the contract the handover : everything in your name, a standard term
+
+The last row is the one to read twice. With us, the repository, the design files and the accounts moving into
+your name isn't something you negotiate; every package has it.
+
+## Holding an agency quote already?
+
+Send us the brief you sent them, unchanged. Our estimate names the package that fits, and if a cheaper one
+covers the job, it says so. Packages lists what each one covers. On the website, the same two
+routes sit side by side at zaions.com/compare/big-agency (opens in a new tab) .
+
+Next: A solo freelancer : the other end of the size scale.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated December 20, 2026 .
+
+---
+
+# Coming from hourly developers
+
+Source: https://docs.zaions.com/compare/hourly-developers/
+
+Last checked December 20, 2026.
+
+Some firms rent out developers by the hour or the month and leave the direction to you. With the right lead on
+your side, that's flexible and quick to scale.
+
+## Do you have someone to direct them?
+
+That's the whole question. If a technical lead on your side writes the tasks and reviews the code, and you need
+more hands for a stretch of work, rent them. It's also a good way to add one skill your team lacks for a few
+months without changing how your team runs.
+
+## Who carries what
+
+Without that lead, the plan, the priorities and the quality checks still land on you. Here's how the load
+shifts:
+
+Step Developers by the hour With Zaions Who plans the work you we do, in a written plan against your brief What sets the price the hours the written estimate A change in scope more hours estimated in writing first; the price moves only when you agree Progress tasks closed on your board a link to the working build at every milestone
+
+## Halfway through with hourly developers?
+
+Send the brief and, if work has started, the repository. We estimate what's left from where the code stands,
+and the project ends with the handover . Both routes are compared on the website at
+zaions.com/compare/hourly-developers (opens in a new tab) .
+
+Next: Writing your brief : every project starts there.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated December 20, 2026 .
+
+---
+
+# Hiring your own team instead
+
+Source: https://docs.zaions.com/compare/in-house/
+
+Last checked December 20, 2026.
+
+Your own developers learn the business from the inside and stay as long as you employ them. That takes
+recruiting, salaries and someone who can judge technical work, all before the first release pays any of it back.
+
+## If the software is the company
+
+Then hire. A product you'll change every week for years, with decisions that need someone in the room every
+day, belongs with your own team. And if you already have a technical lead who can hire and review, building
+in-house keeps the knowledge where you'll need it.
+
+## Before you've hired anyone
+
+Step Your own team With Zaions Starting recruiting first a free consultation, then a package Ongoing work salaries every month the Team package, a monthly mix of development, design, video, QA and AI work Judging progress you need someone technical a link to the working build at every milestone Later the knowledge stays with them the handover moves everything into your name
+
+## Us first, your team later
+
+The two routes aren't either-or. We can build the first version and hand it to the people you hire. The
+handover is written for exactly that day: your new team starts from what we had, with the repository, the
+design files and the accounts already in your name. The website's comparison is at
+zaions.com/compare/in-house (opens in a new tab) .
+
+Next: Developers by the hour : the route in between.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated December 20, 2026 .
+
+---
+
+# Coming from a solo freelancer
+
+Source: https://docs.zaions.com/compare/solo-freelancer/
+
+Last checked December 20, 2026.
+
+One person, hired directly, is often the cheapest way to get a small job done. There's no company around them
+to pay for, and a good one starts quickly.
+
+## Jobs one person covers
+
+A bug in software you already have. A landing page. A logo. A small script. If one skill covers the job, you
+can describe the finish line in two sentences, and you have the time to check what comes back, hire the
+freelancer. One good person may be all you need.
+
+## When the job needs more than one skill
+
+Most products do. Here's where the two routes split:
+
+- Skills. A freelancer brings whatever that person does. With us, design, code, testing, store graphics and
+video sit under one plan.
+
+- Testing. With one person, it's up to them. With us, it's in every milestone .
+
+- Progress. Messages, versus a link to the working build at every milestone.
+
+- The end. Whatever they hand over, versus the handover checklist, where every item is
+listed by name.
+
+## Taking over from your freelancer
+
+- Before anything else, ask them for the repository, the accounts and the passwords, and make sure each one is
+in your name.
+
+- Write a brief that says what already exists and what comes next.
+
+- We estimate the work from where the code stands today, not from zero.
+
+The website puts the two side by side at
+zaions.com/compare/solo-freelancer (opens in a new tab) .
+
+Next: Building it yourself with AI : the cheapest route of all, and its limits.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated December 20, 2026 .
+
+---
+
+# Products from Zaions
+
+Source: https://docs.zaions.com/ecosystem/
+
+The Zaions team builds software for clients and keeps its own products running. Open a product for its own site, or read what it does here.
+
+Product What it does Open Rent Party Pause a property game and return to the same deeds. Open Rent Party (opens in a new tab) LifeWell Write down what people told you, and find it on the next visit. Open LifeWell (opens in a new tab) Native Update Deliver a Capacitor bundle update without a store wait. Open Native Update (opens in a new tab) Ahsan Mahmood See what the agency's founder has shipped under his own name. Open aoneahsan.com (opens in a new tab) LabFlow Follow a lab result from order to release in one system. Open LabFlow (opens in a new tab) Video Controls Plus Step through a video frame by frame and keep timestamped notes. Open Video Controls Plus (opens in a new tab) ZTools Format, convert or generate something without installing a program. Open ZTools (opens in a new tab) windowsweep See each Windows cleanup path in a dry run first. Open windowsweep (opens in a new tab) AchatAI A conversation can begin from an invite link without a phone number. Open AchatAI (opens in a new tab) ClearHire Build a structured resume, then check it for application systems. Open ClearHire (opens in a new tab) NetCage Set Wi-Fi or mobile rules for one Android app. Open NetCage (opens in a new tab) HabitForge Every check-in changes the rope that shows your consistency. Open HabitForge (opens in a new tab) Empora Choose the WooCommerce modules your store needs. Open Empora (opens in a new tab) Trizlink Print a link once and still change where it goes next month. Open Trizlink (opens in a new tab) CallVault Search, note and export a call recording from its phone library. Open CallVault (opens in a new tab) PregnancyPal Follow a pregnancy week by week, with appointments alongside it. Open PregnancyPal (opens in a new tab) Tilawah Work through recorded lessons at your own pace. Open Tilawah (opens in a new tab) macleanup Take a Mac cleanup one numbered section at a time. Open macleanup (opens in a new tab) linux-cleanup Inspect the Linux paths before a cleanup runs. Open linux-cleanup (opens in a new tab) Waylock Keep the stops you promised first while the rest of the drive is reordered. Open Waylock (opens in a new tab) Capacitor Auth Manager One Google sign-in call serves a Capacitor app on three platforms. Open Capacitor Auth Manager (opens in a new tab) Eat This Compare a food by the nutrients in one serving. Open Eat This (opens in a new tab) SlackVault Keep reading a Slack conversation after the free plan hides it. Open SlackVault (opens in a new tab) SMS App Text a whole customer list from the SIM in your own phone. Open SMS App (opens in a new tab) Strata Storage Use one storage interface across web and native layers. Open Strata Storage (opens in a new tab)
+
+Start a project (opens in a new tab) with the Zaions team.
+
+Page updated December 19, 2026 .
+
+---
+
+# AchatAI
+
+Source: https://docs.zaions.com/ecosystem/achat/
+
+A conversation can begin from an invite link without a phone number.
+
+## An invitation to a conversation without a phone number
+
+AChat is a messaging app on the web and Android for chosen people. People can find a user by username, invite link or QR code without a phone number.
+
+## What else does it do?
+
+Anonymous rooms can be opened without an account.
+
+Open AchatAI (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Ahsan Mahmood
+
+Source: https://docs.zaions.com/ecosystem/aoneahsan-portfolio/
+
+See what the agency's founder has shipped under his own name.
+
+## The person who runs the projects here
+
+Ahsan Mahmood is a full-stack developer in Lahore, Pakistan, who works with clients worldwide. His site lists 29 products live on the web, Google Play and the Chrome, Firefox and Edge extension stores, each one designed, built and shipped by him.
+
+## What can you hire him for?
+
+One React and TypeScript codebase becomes a web app, an Android app and a browser extension. He offers nine engineering services, each scoped on a call before it is quoted. Small, well-defined features start at $800.
+
+Open aoneahsan.com (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# CallVault
+
+Source: https://docs.zaions.com/ecosystem/callvault/
+
+Search, note and export a call recording from its phone library.
+
+## A searchable library for a call already recorded
+
+CallVault records calls on Android through the audio source a phone makes available. Its phone library supports playback, search, notes and export.
+
+## What else does it do?
+
+Recordings stay on the phone unless the user enables private cloud backup.
+
+Open CallVault (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Capacitor Auth Manager
+
+Source: https://docs.zaions.com/ecosystem/capacitor-auth-manager/
+
+One Google sign-in call serves a Capacitor app on three platforms.
+
+## A single Google sign-in call across three app platforms
+
+Capacitor Auth Manager gives a Capacitor app one Google sign-in call for web, Android and iOS.
+
+## What else does it do?
+
+It does not need Firebase. Google is the only provider enabled in version 4.
+
+Open Capacitor Auth Manager (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# ClearHire
+
+Source: https://docs.zaions.com/ecosystem/clearhire/
+
+Build a structured resume, then check it for application systems.
+
+## The resume before it reaches an application system
+
+ClearHire puts career tools, a resume builder and employment history in one place. The resume builder uses structured profiles that application systems can read.
+
+## What else does it do?
+
+There are more than 50 career tools, from bullet writing to ATS checks. A past employer can confirm the company, the job title and the dates, and the answer shows beside that line.
+
+Open ClearHire (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Eat This
+
+Source: https://docs.zaions.com/ecosystem/eatthis/
+
+Compare a food by the nutrients in one serving.
+
+## A food choice grounded in one serving
+
+Eat This lets a person look for food by nutrient, feeling or time of day. It shows how much of a nutrient one serving gives.
+
+## What else does it do?
+
+It identifies a cheap pick and when a question belongs with a doctor.
+
+Open Eat This (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Empora
+
+Source: https://docs.zaions.com/ecosystem/empora/
+
+Choose the WooCommerce modules your store needs.
+
+## A merchant choosing only the store modules needed
+
+Empora puts WooCommerce store modules in one WordPress plugin. A merchant chooses which modules to switch on.
+
+## What else does it do?
+
+Its web dashboard handles licences and optional store connections.
+
+Open Empora (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# HabitForge
+
+Source: https://docs.zaions.com/ecosystem/habitforge/
+
+Every check-in changes the rope that shows your consistency.
+
+## A check-in made visible as a rope
+
+Turns consistency into a rope you can see. A rope that thickens with every check-in and frays where you stopped.
+
+## What else does it do?
+
+Friends, challenges and a leaderboard you can leave. Web and Android, from one account.
+
+Open HabitForge (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# LabFlow
+
+Source: https://docs.zaions.com/ecosystem/labflow/
+
+Follow a lab result from order to release in one system.
+
+## A laboratory order carried through result release
+
+Run your diagnostic lab end to end. Patients, orders, samples and results in one system.
+
+## What else does it do?
+
+Validation workflow from draft to released. Billing, inventory and quality control built in.
+
+Open LabFlow (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# LifeWell
+
+Source: https://docs.zaions.com/ecosystem/lifewell/
+
+Write down what people told you, and find it on the next visit.
+
+## A page for each person, and the tree they belong to
+
+LifeWell keeps the people and moments of your life in one place. Each person who matters gets a page for what they told you and what they like, and the family tree grows across generations.
+
+## What else does it do?
+
+Photos and notes stay with their people and days. The everyday, health, mind and life stages are there if you want them. It runs on the web and on Android.
+
+Open LifeWell (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# linux-cleanup
+
+Source: https://docs.zaions.com/ecosystem/linux-cleanup/
+
+Inspect the Linux paths before a cleanup runs.
+
+## The path inspection before Linux cleanup
+
+See what stays before anything goes. Preview the cache paths it can remove, inspect the limits and run a dry run before a real removal.
+
+## What else does it do?
+
+A desktop app for x86_64 Linux (AppImage and .deb) with a dry run before every real run and a receipt after it. The MIT-licensed command line runs with npx; scan and dry run never delete.
+
+Open linux-cleanup (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# macleanup
+
+Source: https://docs.zaions.com/ecosystem/macleanup/
+
+Take a Mac cleanup one numbered section at a time.
+
+## 28 sections you can look at before you run one
+
+macleanup splits a Mac cleanup into 28 numbered sections. A dry run shows what would go and deletes nothing.
+
+## What else does it do?
+
+Sections that delete files ask first by default. Some move files to the Trash and some delete for good.
+
+Open macleanup (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Native Update
+
+Source: https://docs.zaions.com/ecosystem/native-update/
+
+Deliver a Capacitor bundle update without a store wait.
+
+## The bundle delivery after a Capacitor app ships
+
+Native Update ships changes to a Capacitor app without the store wait: live over-the-air bundle updates, with store-update and review prompts inside the app.
+
+## What else does it do?
+
+Updates come from the hosted service, or from your own server that implements the documented HTTP contract.
+
+Open Native Update (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# NetCage
+
+Source: https://docs.zaions.com/ecosystem/netcage/
+
+Set Wi-Fi or mobile rules for one Android app.
+
+## A network rule scoped to one Android app
+
+NetCage can refuse Wi-Fi and mobile connections for a selected Android app while the rest of the phone stays online. A rule can target Wi-Fi, mobile data or both.
+
+## What else does it do?
+
+Profiles can group apps and apply rules on chosen days and times.
+
+Open NetCage (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# PregnancyPal
+
+Source: https://docs.zaions.com/ecosystem/pregnancypal/
+
+Follow a pregnancy week by week, with appointments alongside it.
+
+## A weekly pregnancy record with appointments beside it
+
+PregnancyPal tracks a pregnancy week by week, with nutrition and exercise beside it. You can log blood pressure, symptoms, kicks and visits.
+
+## What else does it do?
+
+The Plus and Family plans add a one-page report for a doctor's visit and a PDF of the record.
+
+Open PregnancyPal (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Rent Party
+
+Source: https://docs.zaions.com/ecosystem/rentparty/
+
+Pause a property game and return to the same deeds.
+
+## A property game that can resume with its deeds
+
+Rent Party is a property-trading game that can be paused. Players can pass one phone around, play against CPU characters or open an online room.
+
+## What else does it do?
+
+The game handles the bank and keeps deeds in place when play resumes.
+
+Open Rent Party (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# SlackVault
+
+Source: https://docs.zaions.com/ecosystem/slackvault/
+
+Keep reading a Slack conversation after the free plan hides it.
+
+## A Slack archive your own team holds
+
+SlackVault copies the messages, threads and reactions that your Slack plan still returns into a Firebase project your team owns. It syncs every 15 minutes while the browser is open, and picks up what it missed on the next run.
+
+## What else does it do?
+
+Every Slack permission it asks for is read-only, so it can't post, edit or delete anything. It exports a channel or the whole archive as JSON, CSV, HTML or Markdown, and imports an official Slack export.
+
+Open SlackVault (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# SMS App
+
+Source: https://docs.zaions.com/ecosystem/smsapp/
+
+Text a whole customer list from the SIM in your own phone.
+
+## One message to many Pakistani numbers
+
+SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone. Build the job from your contacts, a CSV file or typed numbers. Nothing sends until you release it.
+
+## What else does it do?
+
+The phone leaves gaps between messages, and you can pause, resume or cancel. It is an Android app with a web dashboard.
+
+Open SMS App (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Strata Storage
+
+Source: https://docs.zaions.com/ecosystem/strata-storage/
+
+Use one storage interface across web and native layers.
+
+## One call over the web and native storage layers
+
+Strata Storage puts localStorage, IndexedDB, cookies and native storage behind one interface. It has no dependencies, and runs on the web, iOS and Android.
+
+## What else does it do?
+
+Values that must stay secret go to the iOS Keychain or to Android's encrypted preferences.
+
+Open Strata Storage (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Tilawah
+
+Source: https://docs.zaions.com/ecosystem/tilawah/
+
+Work through recorded lessons at your own pace.
+
+## Recorded lessons at the learner’s own pace
+
+Tilawah offers recorded Tajweed and Tafseer lessons. Learners can track progress through self-paced lessons.
+
+## What else does it do?
+
+It offers live one-on-one recitation sessions booked in the learner’s timezone.
+
+Open Tilawah (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Trizlink
+
+Source: https://docs.zaions.com/ecosystem/trizlink/
+
+Print a link once and still change where it goes next month.
+
+## A link that can change its destination
+
+Trizlink makes short links with a slug you choose. Change where one goes, and the link stays the same.
+
+## What else does it do?
+
+It also has link-in-bio pages, a QR code on every link, and its own best-effort click count. You can draft social posts in it, but publishing them isn't switched on.
+
+Open Trizlink (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Video Controls Plus
+
+Source: https://docs.zaions.com/ecosystem/video-controls-plus/
+
+Step through a video frame by frame and keep timestamped notes.
+
+## Frame-by-frame playback with timestamped notes
+
+Take complete control of any HTML5 video. Speed 0.1×–16×, A–B loop and frame-step.
+
+## What else does it do?
+
+Audio boost to 400%, filters and color correction. Screenshots, timestamped notes and 40+ shortcuts.
+
+Open Video Controls Plus (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# Waylock
+
+Source: https://docs.zaions.com/ecosystem/waylock/
+
+Keep the stops you promised first while the rest of the drive is reordered.
+
+## A stop you have fixed stays where it is
+
+Waylock is an Android route planner. It puts your stops in order and opens them in Google Maps. It is in internal testing, with no public install yet.
+
+## What else does it do?
+
+A planned control holds a chosen stop in place while the others are reordered around it. After a wrong turn, the plan is for your route to stay on the map beside the choice to return to it or take a new one.
+
+Open Waylock (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# windowsweep
+
+Source: https://docs.zaions.com/ecosystem/windowsweep/
+
+See each Windows cleanup path in a dry run first.
+
+## A Windows path named before cleanup
+
+windowsweep is a Windows cleanup tool that names every path before it touches one. Personal files are chosen row by row.
+
+## What else does it do?
+
+It has 33 numbered sections and a dry run that removes nothing. The cleanup itself makes no network calls. Run it as npx windowsweep , or as a Windows desktop app.
+
+Open windowsweep (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# ZTools
+
+Source: https://docs.zaions.com/ecosystem/ztools/
+
+Format, convert or generate something without installing a program.
+
+## Small tools for the five minutes between two jobs
+
+ZTools keeps formatters, converters, encoders and generators in one place.
+
+## What else does it do?
+
+Many tools run in your browser. Others send your file or text to a server, and each tool says which. It is on the web, on Google Play and in the Chrome Web Store.
+
+Open ZTools (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
+
+Page updated December 19, 2026 .
+
+---
+
+# What people ask before they hire us
+
+Source: https://docs.zaions.com/faq/
+
+Each one gets a short answer here, and a link where a page covers it in full.
+
+## Who owns the code when you build my app?
+
+You do. At handover we transfer the repository, the design files, the store and hosting accounts, and every
+credential into your name, as a standard term in every package. The repository moves into your own
+code-hosting account (GitHub, for example), and an Android app's signing key moves with its Play Console
+account. What you own at handover
+
+## How much does it cost to build an app?
+
+A first app falls under Build, from $3,000: a web app, or a web and Android app built once for both, with
+its admin panel. Launch, from $1,000, covers one website, brand kit, video set or QA audit; Team, from $5,000
+per month, is a dedicated team. Your brief gets its own written estimate. Current prices are on
+Pricing (opens in a new tab) . Packages explained
+
+## How will I know you're making progress?
+
+Every milestone ends with a link to the working build. You click through progress instead of reading about
+it. What the link opens depends on the work: a web build in your browser, an Android build on your own
+phone, an installer on your own machine, or the current cut of a video.
+How a project runs
+
+## What happens if the scope changes halfway?
+
+We re-estimate the change in writing before building it, so the price never moves without you agreeing. The
+new estimate shows what the change adds to the price and to the milestones. Changing your mind after you've
+clicked through a milestone is normal; it's usually what the link is for.
+How a project runs
+
+## Do you maintain the app after launch?
+
+Yes: ongoing maintenance and updates are available as a monthly add-on, priced in your estimate. Ask for it
+in the brief, and the estimate lists it next to your running costs, so you see the whole monthly figure in
+one place. If you'd rather take it from here yourself, or hand it to another team, the handover already gave
+you everything you need. How a project runs
+
+## What will it cost to run my app after launch?
+
+We list hosting and third-party costs in the estimate, and we design for free tiers where your product
+allows; that list runs from the domain and an email service to the Google Play registration for an Android
+app. Those costs are billed to your own accounts. Packages explained
+
+## Do you build iPhone apps?
+
+No. We ship to Android and the web. An iPhone user can still open your web app in the browser. Mobile apps
+here mean a web app and its Android app from the same code.
+
+## Can you build a desktop app?
+
+Yes. We build software that installs on Windows, Linux and macOS, with an installer at every milestone and
+the code repository in your name at handover. The estimate names how signing is arranged for your project,
+along with any code-signing certificate or store fee your installers need.
+Open-source tools shows our own Windows app.
+
+## Is Zaions open source?
+
+Some of it. Our tools windowsweep, macleanup and linux-cleanup sit in public repositories under the MIT
+license. Before deleting anything, windowsweep and macleanup name every path; linux-cleanup asks before each
+category, and --scan prints every target first. Client work stays private unless the client asks us to
+show it.
+Open-source tools
+
+## Where is Zaions based?
+
+Lahore, Pakistan, on Pakistan Standard Time (UTC+5). We work remotely with clients worldwide, and we arrange
+call times with you. You can call +92 304 6619706 , and the email addresses are on
+Contact (opens in a new tab) .
+
+## How do I pay an invoice?
+
+Pick a method on zaions.com/payments (opens in a new tab) , copy its details, and add the reference
+from your invoice or estimate to the payment note. Use the details on your invoice; they were written for your
+payment. Paying an invoice
+
+## Whose accounts do you build on?
+
+Yours, if you like: you can bring your own hosting and service accounts from the start. Otherwise we set up
+test accounts and share their logins with you from day one, and you can replace any of them with your own at
+any point. A store listing always ships from your own developer account. What you own at handover
+
+## What's in the written estimate?
+
+The plan, split into milestones; the price, with the package it falls under; the payment schedule; and the
+running costs, listed apart from the price. How a project runs
+
+## Do I need a full spec before I send the brief?
+
+No. If your idea is still a napkin sketch, that's a fine place to start, and only your name and email are
+required. Writing your brief
+
+## What does a software agency do?
+
+It plans, builds, tests and ships software for you. Zaions also handles the design, video and AI work
+around it. We also built and still run 15+ products of our own.
+
+## How do I hire a software development agency?
+
+Start with a brief that says what it must do, who uses it and your budget range, then ask for a written plan
+and a price before anyone writes code. With us, nothing is built until you say go.
+Writing your brief
+
+Next: Writing your brief : every project starts there.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated October 9, 2026 .
+
+---
+
+# What you own at handover
+
+Source: https://docs.zaions.com/handover/
+
+You own everything you paid for. The code repository moves into your own code-hosting account (GitHub, for
+example), the design files move into your ownership, and every account the product runs on ends in your
+name. It's a standard term in every package, not an extra.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+## The checklist
+
+Every handover covers these five, wherever they apply to your project:
+
+- The code repository , where all your source code lives
+
+- The design files , editable, so the next designer starts from ours
+
+- The store accounts : Google Play, the Chrome Web Store, or whichever your product ships to
+
+- The hosting accounts , along with the domain settings
+
+- Every credential and password the product needs to run
+
+Nothing stays on our side that you'd need to keep running it, change it or hand it to another team.
+
+## Whose accounts do we build on?
+
+For hosting and services, yours if you like. Otherwise, test accounts.
+
+You can bring your own hosting and service accounts from the start, so they sit in your name from the first
+milestone. If you'd rather not, we set up test accounts for your project and share them with you from day
+one, logins included. You can replace any of them with your own at any point.
+
+Either way, there's no password exchange to arrange at the end: test-account logins are yours from day one,
+and your own accounts were yours all along.
+
+## Whose store account does the app ship from?
+
+Yours, always.
+
+An Android app ships from your own Play Console account, and an extension ships from your own Chrome Web
+Store developer account. There's no test account for a public listing, so the listing your customers find is
+never ours to give back, and nobody has to move it later. Before an Android app goes public, it's tested on
+Google Play's internal testing track, where only the testers you name can install it.
+
+## What moves, by kind of project
+
+The checklist stays the same. What fills it depends on the work.
+
+Project What ends up in your name Web apps the repository, the hosting account, the domain settings and every password Mobile apps the repository, the Play Console account, the signing key and every password Browser extensions the repository, the store developer account and every password Desktop apps the repository, the release accounts and every password Graphic design every source file and export, including the SVG masters Video editing the final files, the project files and the footage, with the licenses for any music and footage QA testing and automation the tests, the test plan and the accounts they run under AI features and automation the repository, the service accounts and every key
+
+Running costs are billed to your own accounts; Packages explained covers what they include.
+
+## Why does the signing key matter?
+
+Google Play only accepts an update to your app when it's signed with the app's upload key and sent from the
+Play Console account the app belongs to. That's why the key is on the list, and why it ends in your name with
+that Play Console account.
+
+## What if I want another team to take over?
+
+You can. That's the point of the handover. The repository, the accounts and the passwords are all yours, so
+another team starts from exactly what we had.
+
+Next: Paying an invoice : where the payment methods are, and the reference to add.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated October 9, 2026 .
+
+---
+
+# How a project runs
+
+Source: https://docs.zaions.com/how-a-project-runs/
+
+Every project runs in four steps: the brief, a written plan and estimate, milestones that each end with a
+link to the working build, and the handover. You can see each one.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+## 1. The brief
+
+You tell us what it must do and who will use it ( Writing your brief covers the form field by
+field), and we reply with questions or a time for the free call.
+
+## 2. The written plan and estimate
+
+You'll see the plan, the price and the first milestone before we write a line of code.
+
+The estimate is a written document, in plain words. It covers:
+
+- The plan: what we'll build, split into milestones.
+
+- The price: for the whole job, with the package it falls under.
+
+- The payment schedule: when each payment is due.
+
+- The running costs: what the product costs to run after launch, listed apart from the price.
+Packages explained covers what they include.
+
+Every brief gets its own plan and estimate, written after we've read it, so the milestones in it are the
+ones your project needs.
+
+Then you decide. Nothing is built until you say go.
+
+## 3. Milestones, each with a link
+
+A status report tells you what happened. A link lets you check.
+
+Each milestone ends with the build itself, working, so you open it, sign in, tap through the new screens,
+and tell us what feels wrong while it's still cheap to change. What the link opens depends on the work:
+
+Work What a milestone ends with Web apps a link to the web build, live in your browser Mobile apps a link to the web build, plus an Android build you install on your own phone Browser extensions a build you load into your own browser, then try on your sites Desktop apps an installer you run on your own machine Graphic design a link to the files, shown on real screens, like a phone home screen or a store page Video editing a link to the current cut, so you watch it where it'll play QA testing and automation a link to the results, where every failure links to the screen that failed AI features and automation a link to the working feature, tried on your own examples
+
+On software we build, testing happens inside every milestone, not as a phase at the end. It's part of the
+price.
+
+## 4. Handover
+
+Everything you paid for moves into your name at the end: the code repository, the design files, the store
+and hosting accounts, and every credential the product needs. It's a standard term in every package, and
+the accounts can be yours from day one, or test accounts you replace. What you own at handover
+lists it all by kind of project.
+
+## What if the scope changes halfway?
+
+We re-estimate the change in writing before we build it, so the price never moves without you agreeing. The
+new estimate shows what the change adds to the price and to the milestones.
+
+Changing your mind isn't a failure. It's usually what a milestone link is for. A screen you've clicked
+through tells you more than a spec you've only read, so expect to want something different once you've used
+it yourself.
+
+## And after launch?
+
+You choose. Maintenance and updates come as a monthly add-on, priced in your estimate. Ask for it in the
+brief, and the estimate lists it next to your running costs, so you see the whole monthly figure in one
+place. If you'd rather take it from here yourself, or hand it to another team, the handover already gave you
+everything you need.
+
+## See it on a real product
+
+Our own products are the clearest example of what a milestone link feels like. The example on the home page
+opens ZTools on the web, the FilesHub product site and ZTools on Google Play, each one live today.
+
+See the example (opens in a new tab)
+
+Next: Packages explained : which package fits your project, and what gets its own estimate.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated October 9, 2026 .
+
+---
+
+# Open-source tools
+
+Source: https://docs.zaions.com/open-source/
+
+Three of our tools are open source, one per operating system: windowsweep for Windows, macleanup for macOS
+and linux-cleanup for Linux. Each reclaims disk space a developer's machine loses to caches and build
+leftovers, and each is MIT-licensed in a public repository you can read line by line. Both windowsweep and
+macleanup name every path before touching it. On Linux, linux-cleanup asks before each category, and
+--scan prints every target first.
+
+Client work stays private unless the client asks us to show it. These three are our own.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+## Why do these tools exist?
+
+To clear the places a system cleaner doesn't know about: package caches, build caches, emulator images,
+node_modules for a project you finished months ago. Clearing them by hand means keeping your own list of
+paths and remembering which ones are safe. These tools carry that list, and they're careful by design: each
+one deletes files, and each README says plainly which deletions can't be undone.
+
+## For Windows: windowsweep
+
+A developer-aware cleanup tool for Windows 10 (1809 and later) and Windows 11. It runs with nothing to
+install through npx windowsweep , refuses personal folders outright, never follows a junction (a folder shortcut that points elsewhere on the
+disk), and by default
+keeps any cache you've used in the last 100 days. Start with npx windowsweep --scan , which deletes nothing.
+The command-line tool makes no network calls at all.
+
+It also ships as a Windows desktop app: a window that drives the same engine, released as .exe and .msi
+installers.
+
+Two limits.
+
+The installer isn't signed with a paid code-signing certificate, so Windows SmartScreen warns the first time
+it runs; every release carries a signature the app's own updater checks, plus a SHA-256 checksum, a
+fingerprint of the file that shows it hasn't changed. And unlike
+the command line, the window sends usage and crash reports, with no switch to turn them off; its README lists
+what's never sent, including file paths, folder names and your user name.
+
+Repository and README (opens in a new tab) ·
+Releases (opens in a new tab)
+
+## For macOS: macleanup
+
+A cleanup tool for macOS 11 Big Sur or later, on Apple Silicon and Intel, covering 28 sections from developer
+caches to unused apps. Every destructive section asks first by default, and --dry-run never touches the
+disk. The whole tool is two readable files you can inspect before running it. No telemetry, and no network
+call unless you ask it to check for an update. Some sections delete permanently, emptying the Trash among
+them, and the README marks each one.
+
+Repository and README (opens in a new tab)
+
+## For Linux: linux-cleanup
+
+A Bash cleanup tool for Linux, including WSL2 (Windows Subsystem for Linux, which runs Linux inside
+Windows). You run it with npx linux-cleanup . By default it deletes only files
+untouched for 100+ days, refuses to work inside your personal directories, and makes no network calls of any
+kind. Deletion is permanent. There's no undo, so start with npx linux-cleanup --scan , which prints what it
+would reclaim and deletes nothing.
+
+Repository and README (opens in a new tab)
+
+## What do they show about how we work?
+
+The same habits run through client work. The windowsweep repository runs its checks on every change, and you
+can open the check history (opens in a new tab) to see what ran and whether it
+passed. Its Windows app is live. It's our one desktop app today. If you need a desktop app or a command-line tool of
+your own, it goes through the same four steps as any project, and its brief gets its own written estimate.
+
+Desktop apps on zaions.com (opens in a new tab)
+
+Next: Questions : short answers to what people ask before they hire us.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated October 9, 2026 .
+
+---
+
+# Packages explained
+
+Source: https://docs.zaions.com/packages/
+
+Four ways to start: a free consultation, then Launch from $1,000, Build from $3,000 and Team from $5,000 per
+month. Every price is a "from" price. Your brief gets its own written estimate, and that estimate sets your
+price.
+
+Current prices are always on Pricing (opens in a new tab) .
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+## What does each package cover?
+
+Package From Pick it when What it covers Free consultation $0 You have an idea and a question about money. a call, then a written estimate against your brief with the running costs listed Launch from $1,000 You need one thing done, not a whole product. one of a marketing website, a brand kit (logo and graphics), a video set, or a QA and automation audit Build from $3,000 You need the whole product, not one piece. a web app, or a web app and its Android app from the same code, with its admin panel, testing in every milestone and deployment Team from $5,000 per month Your product is getting bigger, or the work won't stop at launch. a dedicated mix of development, design, video, QA and AI work, every month
+
+Every package ends each milestone with a link to the working build and finishes with the full handover.
+
+Mobile means Android. We don't build iPhone apps; an iPhone user can still open your web app in the browser.
+
+Team: Cancel any time; the package runs to the end of the month you paid for.
+
+## Which package fits my project?
+
+Two questions usually settle it. One deliverable, or a whole product? One project, or month after month?
+
+Three sketches, one per paid package:
+
+- Example, not a client. A local business needs a site customers can find and call from: Launch, a
+marketing website.
+
+- Example, not a client. The bakery from Writing your brief , with online cake orders, a pickup
+day, deposits and a staff screen for tomorrow's orders: Build.
+
+- Example, not a client. A product that needs new work every month, from new screens to new videos,
+with the same team picking up where the last month stopped: Team.
+
+Not sure which fits? Ask on the free call, and we'll tell you which one costs you less.
+
+## What's in the written estimate?
+
+The plan, the price, the payment schedule and the running costs, before we write a line of code.
+How a project runs walks through each part.
+
+## What isn't in any package?
+
+Some work is priced alone.
+
+- Maintenance and updates. A monthly add-on after launch, priced in your estimate.
+
+- Browser extensions and desktop apps. No package names them, so your brief gets its own written
+estimate. A popup that works on one site and an extension that syncs settings to an account are different
+jobs. Desktop apps install on Windows, Linux or macOS, and the estimate names how signing is arranged for
+your project, along with any code-signing certificate or store fee your installers need.
+
+## What about running costs?
+
+They're listed in your estimate, separate from the price. That list runs from the domain and an email
+service to the Google Play registration for an Android app, plus hosting and any third-party service your
+product uses. We design for free tiers where your product allows. They continue after handover.
+They're billed to your own accounts.
+
+## Does the price change after the estimate?
+
+Not unless you agree to a change. We re-estimate a change in scope in writing before we build it, and you
+see what it adds to the price and to the milestones.
+
+Next: What you own at handover : everything that ends up in your name, by kind of project.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated October 9, 2026 .
+
+---
+
+# Paying an invoice
+
+Source: https://docs.zaions.com/paying-an-invoice/
+
+Open zaions.com/payments (opens in a new tab) , pick a method, copy its details, and add the
+reference from your invoice or estimate to the payment note. That reference is how we match the payment to
+your project.
+
+Open the payment methods (opens in a new tab)
+
+## Where are the payment methods?
+
+On zaions.com, not here.
+
+We keep the methods and their account details in one place, the Payments (opens in a new tab)
+page, so a detail is never out of date on a second copy. Each method is a card with its details listed, and
+every detail has a Copy button beside it. Copying keeps each detail exactly as it's written. The button says
+"Copied" once it has worked, and a screen reader hears which detail it copied.
+
+Old links still work. An address ending in /pay, /payment or /payment-details opens the same page.
+
+## Step by step
+
+- Open zaions.com/payments (opens in a new tab) .
+
+- Pick a method.
+
+- Copy each detail with the button beside it.
+
+- Add the reference from your invoice or estimate to the payment note, so we can match it to your project.
+
+## What does my invoice carry?
+
+Every invoice and estimate carries two things you need here: the payment details, and a reference you can
+quote in the payment note so the payment lands on the right project. Use the details on your invoice; they
+were written for your payment.
+
+## When is each payment due?
+
+Your written estimate sets the schedule. You agree to it before any work starts, so there's no payment you
+haven't already seen in writing.
+
+Team is paid monthly. The package runs to the end of the month you paid for, and the
+maintenance add-on is monthly too, priced in your estimate.
+
+A change in scope never adds a payment you haven't agreed to. We re-estimate it in writing, and you see what
+it adds to the price and to the milestones before you agree and before we build it.
+
+## What if the page shows no methods?
+
+Then payment details come with your invoice. Call +92 304 6619706 if you need them again.
+
+## I'm not a client yet. Where do I start?
+
+Nothing on this page applies to you yet. Every project starts with the brief, and the written estimate you
+get back names the price and when each payment is due, so you'll have seen all of it in writing before you
+need this page. Packages start from $1,000, and your brief tells us which one fits; current prices are on
+Pricing (opens in a new tab) . Start with Writing your brief .
+
+Next: Open-source tools : the three tools we run in public, and what they show about how
+we work.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated October 9, 2026 .
+
+---
+
+# Page tours and how working with Zaions works
+
+Source: https://docs.zaions.com/tours-and-how-it-works/
+
+zaions.com shows you around in two ways: a short tour of the page you're on, and one page that walks
+through how working with Zaions works, from the first look to handover.
+
+## How do I take a tour of a page?
+
+Press Take a tour of this page , the button beside Appearance at the top of the page. On a phone it
+sits in the top bar, next to Menu . The tour points at each part of the page in turn.
+
+The tour runs on six pages: the home page (opens in a new tab) , Services (opens in a new tab) ,
+Our work (opens in a new tab) , Pricing (opens in a new tab) ,
+Start a project (opens in a new tab) and Get Zaions (opens in a new tab) .
+
+The first time you open one of these pages, a small note says "New here? Take a quick tour of this page."
+Choose Show me to start, or Dismiss . The note shows once per page on your device. On your very first
+visit it waits until the notice bar at the bottom has gone, so only one of them is on screen at a time.
+
+## What can I do during a tour?
+
+Control What it does Step 2 of 6 Where you are in the tour All steps The list of steps; pick one to jump to it Back · Next · Done Move through the steps Skip tour Stop the tour at any step Close the tour Close it; Escape does the same
+
+Each step scrolls the page so the part it points at sits fully on screen, below the top bar and clear of
+the step card, whether you press Next, Back or pick a step from the list. If you've set Motion to
+Reduced under Appearance , or your device asks for less motion, it moves there in one jump instead
+of scrolling.
+
+On a phone the step card sits at the bottom of the screen. Only when the part it points at can't fit above
+the card does the card move to the top. Back and Next always stay on screen, even with All steps open.
+
+## What does each tour show?
+
+Page Steps Home Who we are · What we do · How we work · What you own · Proof · Packages Services Services · Pick a service · How every service runs · Proof you can open Our work Our work · Every product, live · Earlier projects · Case studies Pricing Three packages · What every package includes · Add-ons and separate estimates · Find your package Start a project Send us the brief · Three short steps · Tell us the idea Get Zaions Where to find us · Pick one · From any page (the last step only on a wide screen, where the header shows Get Zaions )
+
+## What is "How working with Zaions works"?
+
+How working with Zaions works (opens in a new tab) is six steps, from the first look to
+handover. Each one shows the page where it happens.
+
+Three ways in: See how it works under the buttons at the top of the home page, How it works in the
+footer's Company column, and the same row under Company in the phone Menu .
+
+- See what we build. Eight services, one team.
+
+- Check our work. Products we built and still run. Open any of them and judge.
+
+- Pick a package. Three packages, and the first call is free. Find yours in two questions.
+
+- Send the brief. Three steps, two required fields. If your idea is still a napkin sketch, that's a
+fine place to start.
+
+- Say it instead of typing. Tell us the idea the way you'd tell a friend, typed or by voice. We draft
+the fields from it; you change anything before you send.
+
+- Plan, milestones, handover. You'll see the plan, the price and the first milestone before we write a
+line of code. Each milestone ends with a link to the build. Everything you paid for moves into your name.
+
+To open a step directly, add ?step= and its number, for example
+zaions.com/how-zaions-works?step=4 (opens in a new tab) . The arrow keys move between
+steps, and so does a swipe on a phone. Each step opens with its heading just under the top bar, and on a
+phone Back and Next stay above the tab bar, so you never scroll to reach them.
+
+Ready to begin? Start a project (opens in a new tab) , or read
+Writing your brief first.
+
+Next: Getting around zaions.com : the phone layout, the Appearance panel and the
+notice bar.
+
+Page updated November 27, 2026 .
+
+---
+
+# Getting around zaions.com
+
+Source: https://docs.zaions.com/using-zaions-com/
+
+zaions.com has two layouts. A phone gets one built for a thumb; a desktop browser keeps the website you'd
+expect. This page covers both, plus the settings and notices you'll meet on the way.
+
+## What does zaions.com look like on a phone?
+
+Open it in a phone browser and it lays itself out like an app. That happens when the screen is narrow and
+you're using touch, so a narrowed desktop window still gets the web layout.
+
+Where What's there Top bar Zaions, Take a tour of this page , Appearance and Menu Bottom tabs Services · Work · Packages · Team · FAQ Above the tabs Start a project , within reach of your thumb. It steps aside while the page's own Start a project button is on screen. Card rows Swipe sideways, or tap a dot under the row to jump to a card Footer Folded into one button. Tap it for every footer link.
+
+Menu opens a sheet with the main pages, Start a project and Book a free consultation . Below them
+sit two groups: Company (About, Compare, Blog, Contact and more) and Legal (the policies, the
+sitemap (opens in a new tab) and the feed (opens in a new tab) ).
+
+Turn the phone sideways and the layout follows. No reload.
+
+## What can I change in the Appearance panel?
+
+Press Appearance at the top of any page.
+
+Setting Choices Mode Dark · Light · System Color Orchid · Ion · Forge Corners Square · Small · Medium · Large · Round Spacing Compact · Comfortable · Spacious Text size Small · Medium · Large Typeface Studio · Readable Motion System · Full · Reduced
+
+Choices are saved in this browser, not on our servers. Reset to defaults puts everything back. If your
+browser blocks storage, your choices last until you close the page.
+
+## What is the bar at the bottom on my first visit?
+
+It's the notice bar. It says: "By using Zaions, you agree to our Privacy Policy and Terms of Service. We
+count how zaions.com gets used, so we know what to fix next."
+
+Press Okay or Escape to close it. Otherwise it leaves after 10 seconds; hover over it or focus it and it
+waits. It shows once in each browser.
+
+The counting is three analytics tools, and they're always on. There's no switch for them. The
+Privacy Policy (opens in a new tab) says what each one receives, and the
+Cookie Policy (opens in a new tab) lists the cookies they set. Block cookies in your browser
+if you'd rather; the site still works.
+
+## What is "Our own products" above the footer?
+
+Four cards for other products the Zaions team makes and runs. We choose them. No ad network is involved, and
+nothing about you is sent to those products.
+
+A card opens that product's own site in a new tab, under its own policy. See every product goes to
+Products (opens in a new tab) . The cards don't appear on Start a project, where you're writing a
+brief, or on Products, which already lists them all.
+
+Next: How a project runs : what happens between the brief and the handover.
+
+Start a project (opens in a new tab) Book a free consultation (opens in a new tab)
+
+Page updated November 27, 2026 .
