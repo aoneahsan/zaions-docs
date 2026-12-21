@@ -1,5 +1,5 @@
 import React, {type ReactNode} from 'react';
-import {formatFloor, phone, productCount, type PackageKey} from '@site/src/data/site';
+import {companyEmail, formatFloor, productCount, type PackageKey} from '@site/src/data/site';
 
 /**
  * A package floor from `src/data/site.ts`, formatted as US dollars.
@@ -11,13 +11,13 @@ export function Price({pkg}: {pkg: PackageKey}): ReactNode {
 }
 
 /**
- * The public phone number as a dialable link.
- * @returns the phone link
+ * The company mailbox as a mail link.
+ * @returns the email link
  */
-export function Phone(): ReactNode {
+export function Email(): ReactNode {
   return (
-    <a href={phone.href} className="z-nowrap">
-      {phone.display}
+    <a href={`mailto:${companyEmail}`} className="z-nowrap">
+      {companyEmail}
     </a>
   );
 }

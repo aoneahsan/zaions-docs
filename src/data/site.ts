@@ -2,7 +2,7 @@
  * Every changeable figure the docs quote lives here, once.
  *
  * zaions.com renders the same figures from its admin records; this site cannot read them, so when a
- * price, the phone number or the product count changes there, change it here too. zaions.com stays the
+ * price, the company email or the product count changes there, change it here too. zaions.com stays the
  * authority (its Pricing, Payments and Contact pages).
  */
 
@@ -16,11 +16,8 @@ export const packageFloors = {
 
 export type PackageKey = keyof typeof packageFloors;
 
-/** The public phone number, as displayed and as a dialable `tel:` target. */
-export const phone = {
-  display: '+92 304 6619706',
-  href: 'tel:+923046619706',
-} as const;
+/** The mailbox a client writes to, as zaions.com prints it on /contact. */
+export const companyEmail = 'hi@zaions.com';
 
 /** Products Zaions built and still runs. Rendered as a floor, e.g. "15+". */
 export const productCount = 15;

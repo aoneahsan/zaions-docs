@@ -6,7 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import faqSchemaPlugin from './src/plugins/faq-schema';
 import rehypeTableLabels from './src/plugins/rehype-table-labels';
 import {BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE} from './src/data/blog';
-import {agency, phone} from './src/data/site';
+import {agency, companyEmail} from './src/data/site';
 import {OTHER_PLATFORMS} from './src/data/platforms';
 
 // Public site. Nothing here may carry a secret, a private repository or an internal tool name.
@@ -261,7 +261,7 @@ const config: Config = {
             {label: 'Start a project', href: agency.startProject},
             {label: 'Book a free consultation', href: agency.consultation},
             {label: 'Contact', href: agency.contact},
-            {html: `<a class="footer__link-item" href="${phone.href}">${phone.display}</a>`},
+            {html: `<a class="footer__link-item" href="mailto:${companyEmail}">${companyEmail}</a>`},
           ],
         },
         {

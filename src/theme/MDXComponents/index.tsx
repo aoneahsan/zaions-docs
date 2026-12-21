@@ -2,7 +2,7 @@ import React, {type ComponentProps, type ReactNode} from 'react';
 import MDXComponents from '@theme-original/MDXComponents';
 import StartProject from '@site/src/components/StartProject';
 import ExternalSuffix, {isExternal} from '@site/src/components/ExternalSuffix';
-import {Phone, Price, ProductCount} from '@site/src/components/SiteData';
+import {Email, Price, ProductCount} from '@site/src/components/SiteData';
 
 const OriginalA = MDXComponents.a;
 
@@ -28,7 +28,7 @@ export default {
   ...MDXComponents,
   a: A,
   StartProject,
+  Email,
   Price,
-  Phone,
   ProductCount,
 };
