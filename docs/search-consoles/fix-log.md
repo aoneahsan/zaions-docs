@@ -46,3 +46,10 @@ for p in /PACKAGES/ /tags/phone/ /faq; do printf '%s %s\n' "$p" "$(curl -s -o /d
 curl -s "$H/" | grep -oE '"@type":"FAQPage"|"sameAs"|"founder"' | sort | uniq -c
 curl -s "$H/sitemap.xml" | grep -oE '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 0
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 46 addresses, 200
+- Google sitemap: sc-domain:zaions.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)

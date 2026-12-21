@@ -6,12 +6,12 @@ import type {LoadContext, Plugin} from '@docusaurus/types';
 
 /**
  * The pages that show questions and answers, and how many each carries; a different count fails the build.
- * `/faq` asks at every `##`. The docs home asks three of its section headings (zaions-docs#1, AEO 3), answered by the
+ * `/faq` asks at every `##`. The docs home asks five of its section headings (zaions-docs#1, AEO 3), answered by the
  * paragraphs and lists under them, so only headings ending in `?` count there.
  */
 const FAQ_PAGES = [
   {route: 'faq', expected: 16, questionsOnly: false, answerBlocks: 'p'},
-  {route: '', expected: 3, questionsOnly: true, answerBlocks: 'p, ul, ol'},
+  {route: '', expected: 5, questionsOnly: true, answerBlocks: 'p, ul, ol'},
 ] as const;
 
 /** Squeezes whitespace (and the zero-width space Docusaurus puts in hash links) to single spaces. */
