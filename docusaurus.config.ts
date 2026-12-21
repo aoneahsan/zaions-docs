@@ -64,6 +64,11 @@ const config: Config = {
   headTags: [
     {tagName: 'link', attributes: {rel: 'icon', type: 'image/svg+xml', href: '/img/favicon.svg'}},
     {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon.png'}},
+    // The site's own RSS feed (src/plugins/site-pages.ts), so readers and crawlers find it from any page.
+    {
+      tagName: 'link',
+      attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Zaions docs', href: `${SITE_URL}/feed.xml`},
+    },
     {
       tagName: 'link',
       attributes: {

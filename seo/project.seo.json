@@ -1,0 +1,92 @@
+{
+  "id": "zaions-portfolio",
+  "name": "Zaions",
+  "alternateNames": [
+    "zaions.com",
+    "Zaions docs"
+  ],
+  "kind": "portfolio",
+  "tagline": "The software agency behind 15+ products still running.",
+  "definition": "Zaions is a software agency. We build web and Android apps, browser extensions and desktop apps, and we do the design, video, QA and AI work around them.",
+  "description": "Zaions is a software agency for apps, design, video, QA and AI work, from brief to handover. The same team built and runs 15+ products of its own.",
+  "primaryKeyword": "software agency",
+  "secondaryKeywords": [
+    "Zaions",
+    "zaions.com",
+    "web app development",
+    "Android app development",
+    "browser extension development"
+  ],
+  "audience": "Founders and small-business owners who want an app, a website, design, video, QA or AI work built and handed over in their name.",
+  "category": "BusinessApplication",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "pages": {
+    "pricing": "/pricing",
+    "features": "/services",
+    "download": "/apps",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": null,
+    "compare": "/compare",
+    "faq": "/#faq"
+  },
+  "pricing": [],
+  "releaseDate": "2026-10-12",
+  "version": "",
+  "themeColor": "#151119",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512x512.png",
+    "og": "/og/default.png",
+    "screenshots": []
+  },
+  "alternatives": [],
+  "facts": [],
+  "related": [
+    "aoneahsan-portfolio",
+    "ztools",
+    "native-update"
+  ],
+  "retired": [],
+  "privatePaths": [
+    "/admin",
+    "/login"
+  ],
+  "locales": [
+    "en"
+  ],
+  "socials": [
+    "https://play.google.com/store/apps/details?id=com.zaions.app"
+  ],
+  "sites": {
+    "product": {
+      "origin": "https://zaions.com",
+      "indexNowKey": "611c46ffabed82673c80afe93df0e465",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://docs.zaions.com",
+      "indexNowKey": "611c46ffabed82673c80afe93df0e465",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

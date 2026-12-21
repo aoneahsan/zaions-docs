@@ -14,7 +14,7 @@ export function sitemapWords(withPosts = false) {
     metaDescription: translate({
       id: 'docs.sitemap.meta.description',
       message:
-        'Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice and how we compare.',
+        'Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice, how we compare and the products we run.',
     }),
     intro: translate({
       id: 'docs.sitemap.intro',

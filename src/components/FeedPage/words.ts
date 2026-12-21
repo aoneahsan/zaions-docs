@@ -20,7 +20,8 @@ export function feedWords(withPosts = false) {
         })
       : translate({
           id: 'docs.feed.meta.description',
-          message: 'Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader.',
+          message:
+            'Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader, so you can see what changed in how we work.',
         }),
     intro: withPosts
       ? translate({

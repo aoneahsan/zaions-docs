@@ -1,0 +1,20 @@
+{
+  "project": "zaions-portfolio",
+  "note": "Pages outside docs.zaions.com that link to it. `live` means the link was read in the page's HTML on `checked`. Nothing here is bought or exchanged.",
+  "links": [
+    {
+      "source": "https://zaions.com/",
+      "target": "https://docs.zaions.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://zaions.com/apps",
+      "target": "https://docs.zaions.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    }
+  ]
+}
