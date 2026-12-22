@@ -151,7 +151,7 @@ const config: Config = {
         },
         pages: false,
         theme: {
-          customCss: ['./src/css/custom.css', ...(HAS_SCRIPT_FACE ? [SCRIPT_FACE] : [])],
+          customCss: ['./src/css/custom.css', ...(LOCALE.dir === 'rtl' ? ['./src/css/right-to-left.css'] : []), ...(HAS_SCRIPT_FACE ? [SCRIPT_FACE] : [])],
         },
         sitemap: {
           lastmod: 'date',

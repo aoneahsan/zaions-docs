@@ -373,19 +373,6 @@ h3,
   }
 }
 
-/*
- * Docusaurus mirrors every left and right of this file in a right-to-left build. The search theme flips its key hints
- * itself as well, which puts them back under the glass: this side is written for the mirror to turn.
- */
-html[dir='rtl'] .navbar__search [class*='searchHintContainer'] {
-  left: auto;
-  right: 0.625rem;
-}
-
-[dir='rtl'] [class*='iconExternalLink'] {
-  scale: -1 1;
-}
-
 @media (max-width: 400px) {
   .navbar__brand .navbar__title {
     display: none;

@@ -1,0 +1,27 @@
+/* The Arabic and Urdu builds only (docusaurus.config.ts). */
+
+/*
+ * Docusaurus mirrors every left and right of this file here. The search theme flips its key hints
+ * itself as well, which puts them back under the glass: this side is written for the mirror to turn.
+ */
+html[dir='rtl'] .navbar__search.navbar__search [class*='searchHintContainer'],
+html[dir='rtl'] .navbar__search.navbar__search [class*='searchClearButton'] {
+  left: auto;
+  right: 0.625rem;
+}
+
+html[dir='rtl'] .navbar__search.navbar__search [class*='searchBarLoadingRing'] {
+  left: 0.625rem;
+  right: auto;
+}
+
+/* The theme fixes its search box left-to-right; the words typed here, and the placeholder, start beside the glass. */
+html[dir='rtl'] .navbar__search.navbar__search .navbar__search-input {
+  /*rtl:ignore*/
+  direction: rtl;
+  padding-inline: 2.25rem 0.5rem;
+}
+
+[class*='iconExternalLink'] {
+  scale: -1 1;
+}

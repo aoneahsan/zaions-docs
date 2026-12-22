@@ -10,3 +10,5 @@
 /* Joined and stacked scripts take no tracking, and need the line's full height on headings and on wrapped labels. */
 h1, h2, h3, .navbar__title, .markdown h1:first-child { letter-spacing: 0; }
 .markdown h1:first-child, .menu__link, .button { line-height: var(--ifm-heading-line-height); }
+/* A Nastaliq title rises above its line; give it room under the breadcrumb and the page's contents button. */
+.theme-doc-breadcrumbs, .theme-doc-toc-mobile { margin-bottom: 1.5rem; }
