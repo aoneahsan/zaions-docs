@@ -248,13 +248,13 @@
     "message": "Buscar una página"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "Pruebe con \"entrega\" o \"factura\""
+    "message": "Pruebe con “entrega” o “factura”"
   },
   "docs.sitemap.search.count": {
     "message": "1 página|{count} de páginas|{count} páginas"
   },
   "docs.sitemap.search.count_query": {
-    "message": "1 página coincide con \"{query}\"|{count} de páginas coinciden con \"{query}\"|{count} páginas coinciden con \"{query}\""
+    "message": "1 página coincide con “{query}”|{count} de páginas coinciden con “{query}”|{count} páginas coinciden con “{query}”"
   },
   "docs.sitemap.group.docs": {
     "message": "Cómo avanza un proyecto"
@@ -266,7 +266,7 @@
     "message": "Este sitio"
   },
   "docs.sitemap.empty.title": {
-    "message": "Nada coincide con \"{query}\""
+    "message": "Nada coincide con “{query}”"
   },
   "docs.sitemap.empty.body": {
     "message": "Pruebe con una palabra más corta. O borre la búsqueda y lea la lista completa."
@@ -573,16 +573,16 @@
     "message": "Sin resultados"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "Ver todos los resultados fuera de \"{context}\""
+    "message": "Ver todos los resultados fuera de “{context}”"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "Ver todos los resultados en \"{context}\""
+    "message": "Ver todos los resultados en “{context}”"
   },
   "theme.SearchBar.seeAll": {
     "message": "Ver todos los resultados"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "Resultados de \"{query}\"",
+    "message": "Resultados de “{query}”",
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
