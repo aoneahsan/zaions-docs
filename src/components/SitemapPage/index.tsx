@@ -162,9 +162,10 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
           <ul className={styles.fileList}>
             {files.map((file) => (
               <li key={file.path}>
-                <Link to={`pathname://${file.path}`} target="_self" className={styles.fileLink}>
+                {/* A plain link: `Link` would put the reader's language in front, and the sitemap is one file for all ten. */}
+                <a href={file.path} className={styles.fileLink}>
                   {file.label}
-                </Link>
+                </a>
                 <span className={styles.fileHint}>{file.hint}</span>
               </li>
             ))}
