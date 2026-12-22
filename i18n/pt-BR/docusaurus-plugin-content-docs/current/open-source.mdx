@@ -1,0 +1,53 @@
+---
+title: 'Ferramentas de limpeza de código aberto para desenvolvedores'
+sidebar_label: 'Ferramentas de código aberto'
+description: 'Três ferramentas de limpeza de disco com licença MIT, da equipe da Zaions: windowsweep para Windows, macleanup para macOS e linux-cleanup para Linux.'
+slug: /open-source
+sidebar_position: 7
+---
+
+# Ferramentas de código aberto
+
+Três das nossas ferramentas são de código aberto, uma por sistema operacional: windowsweep para Windows, macleanup para macOS e linux-cleanup para Linux. Cada uma recupera o espaço em disco que o computador de um desenvolvedor perde com caches e restos de compilação, e cada uma tem licença MIT em um repositório público que você pode ler linha por linha. Tanto o windowsweep quanto o macleanup dizem cada caminho antes de tocar nele. No Linux, o linux-cleanup pergunta antes de cada categoria, e `--scan` mostra primeiro todos os alvos.
+
+O trabalho dos clientes é privado, a menos que o cliente nos peça para mostrar. Estas três são nossas.
+
+<StartProject />
+
+## Por que estas ferramentas existem?
+
+Para limpar os lugares que um limpador de sistema não conhece: caches de pacotes, caches de compilação, imagens de emulador, o `node_modules` de um projeto que você terminou meses atrás. Limpar à mão exige manter sua própria lista de caminhos e lembrar quais são seguros. Estas ferramentas carregam essa lista e são cuidadosas desde o projeto: cada uma apaga arquivos, e cada README diz com clareza quais exclusões não têm volta.
+
+## Para Windows: windowsweep
+
+Uma ferramenta de limpeza para Windows 10 (1809 e posteriores) e Windows 11 que conhece as pastas de desenvolvimento. Roda sem instalar nada com `npx windowsweep`, recusa pastas pessoais por completo, nunca segue uma junção (um atalho de pasta que aponta para outro lugar do disco) e, por padrão, mantém qualquer cache que você usou nos últimos 100 dias. Comece com `npx windowsweep --scan`, que não apaga nada. A ferramenta de linha de comando não faz nenhuma chamada de rede.
+
+Ela também existe como aplicativo para desktop no Windows: uma janela que comanda o mesmo motor, publicada em instaladores `.exe` e `.msi`.
+
+Dois limites.
+
+O instalador não é assinado com um certificado de assinatura de código pago, então o SmartScreen do Windows avisa na primeira vez que ele roda; toda versão traz uma assinatura que o próprio atualizador do aplicativo confere, mais uma soma SHA-256, uma impressão digital do arquivo que mostra que ele não mudou. E, ao contrário da linha de comando, a janela envia relatórios de uso e de falhas, sem um botão para desligá-los; o README lista o que nunca é enviado, incluindo caminhos de arquivos, nomes de pastas e o seu nome de usuário.
+
+[Repositório e README](https://github.com/aoneahsan/windowsweep#readme) · [Versões](https://github.com/aoneahsan/windowsweep/releases)
+
+## Para macOS: macleanup
+
+Uma ferramenta de limpeza para macOS 11 Big Sur ou posterior, em Apple Silicon e Intel, com 28 seções, de caches de desenvolvimento a aplicativos sem uso. Por padrão, toda seção que apaga pergunta antes, e `--dry-run` nunca toca no disco. A ferramenta inteira são dois arquivos legíveis que você pode examinar antes de rodar. Sem telemetria e sem chamada de rede, a menos que você peça para procurar uma atualização. Algumas seções apagam de forma permanente, entre elas esvaziar a Lixeira, e o README marca cada uma.
+
+[Repositório e README](https://github.com/aoneahsan/macleanup#readme)
+
+## Para Linux: linux-cleanup
+
+Uma ferramenta de limpeza em Bash para Linux, incluindo o WSL2 (Windows Subsystem for Linux, que roda Linux dentro do Windows). Você a executa com `npx linux-cleanup`. Por padrão, ela apaga só arquivos sem uso há mais de 100 dias, recusa trabalhar dentro das suas pastas pessoais e não faz chamadas de rede de nenhum tipo. A exclusão é permanente. Não há como desfazer, então comece com `npx linux-cleanup --scan`, que mostra o que recuperaria e não apaga nada.
+
+[Repositório e README](https://github.com/aoneahsan/linux-cleanup#readme)
+
+## O que elas mostram do nosso jeito de trabalhar?
+
+Os mesmos hábitos valem no trabalho para clientes. O repositório do windowsweep roda suas verificações a cada mudança, e você pode abrir [o histórico de verificações](https://github.com/aoneahsan/windowsweep/actions) para ver o que rodou e se passou. O aplicativo dele para Windows está no ar. Hoje é o nosso único aplicativo para desktop. Se você precisa de um aplicativo para desktop ou de uma ferramenta de linha de comando própria, ele passa pelos mesmos quatro passos de qualquer projeto, e o briefing recebe seu próprio orçamento por escrito.
+
+[Aplicativos para desktop no zaions.com](https://zaions.com/services/desktop-apps)
+
+**A seguir:** [Perguntas](./faq.mdx): respostas curtas ao que as pessoas perguntam antes de nos contratar.
+
+<StartProject />

@@ -24,7 +24,7 @@
     "description": "Navbar item with label Google Play"
   },
   "item.label.All apps": {
-    "message": "All apps",
+    "message": "Todos os aplicativos",
     "description": "Navbar item with label All apps"
   }
 }
