@@ -150,6 +150,11 @@ h3,
   letter-spacing: -0.035em;
 }
 
+/* Nastaliq strokes rise far above the line: a page with no breadcrumb would run them under the header. */
+:lang(ur) .markdown h1:first-child {
+  padding-block-start: 0.5em;
+}
+
 .markdown h2 {
   --ifm-h2-font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem);
 }
