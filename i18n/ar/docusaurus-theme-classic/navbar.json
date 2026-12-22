@@ -1,6 +1,6 @@
 {
   "title": {
-    "message": "توثيق Zaions",
+    "message": "وثائق Zaions",
     "description": "The title in the navbar"
   },
   "logo.alt": {
@@ -24,7 +24,7 @@
     "description": "Navbar item with label Google Play"
   },
   "item.label.All apps": {
-    "message": "All apps",
+    "message": "كل التطبيقات",
     "description": "Navbar item with label All apps"
   }
 }

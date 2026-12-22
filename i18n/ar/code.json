@@ -1,6 +1,6 @@
 {
   "common.updatedOn": {
-    "message": "Page updated {date}.",
+    "message": "حُدّثت هذه الصفحة في {date}.",
     "description": "Page footer line naming the date the page last changed"
   },
   "common.newTab": {
@@ -45,7 +45,7 @@
     "description": "The ARIA label and placeholder for search button"
   },
   "docs.site.title": {
-    "message": "توثيق Zaions",
+    "message": "وثائق Zaions",
     "description": "The site name, after every page title"
   },
   "docs.site.tagline": {
@@ -57,7 +57,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.lifewell": {
-    "message": "Write down what people told you, and find it on the next visit.",
+    "message": "ما أخبرك به أحدهم محفوظ، ويسهل إيجاده قبل اللقاء التالي.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.native-update": {
@@ -65,7 +65,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.aoneahsan-portfolio": {
-    "message": "See what the agency's founder has shipped under his own name.",
+    "message": "ما أطلقه مؤسس الشركة باسمه.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.labflow": {
@@ -77,7 +77,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.ztools": {
-    "message": "Format, convert or generate something without installing a program.",
+    "message": "تنسيق وتحويل وتوليد، دون تثبيت أي شيء.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.windowsweep": {
@@ -105,7 +105,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.trizlink": {
-    "message": "Print a link once and still change where it goes next month.",
+    "message": "يُطبع الرابط مرة واحدة، وتتغير وجهته الشهر القادم.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.callvault": {
@@ -121,7 +121,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.macleanup": {
-    "message": "Take a Mac cleanup one numbered section at a time.",
+    "message": "تنظيف جهاز Mac قسمًا مرقّمًا بعد آخر.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.linux-cleanup": {
@@ -129,65 +129,65 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.waylock": {
-    "message": "Keep the stops you promised first while the rest of the drive is reordered.",
+    "message": "المحطات الموعودة أولًا، ثم إعادة ترتيب بقية الطريق.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.apps.web.title": {
-    "message": "The website"
+    "message": "الموقع"
   },
   "docs.apps.web.text": {
-    "message": "Our services, the packages, the products we run, and where to start a project."
+    "message": "خدماتنا وباقاتنا والمنتجات التي نديرها، ومنه يبدأ المشروع."
   },
   "docs.apps.web.cta": {
     "message": "فتح zaions.com"
   },
   "docs.apps.android.title": {
-    "message": "The Android app"
+    "message": "تطبيق Android"
   },
   "docs.apps.android.text": {
-    "message": "The same Zaions site on your phone."
+    "message": "موقع Zaions نفسه على هاتفك."
   },
   "docs.apps.android.cta": {
     "message": "متوفر على Google Play"
   },
   "docs.apps.docs.kicker": {
-    "message": "Documentation"
+    "message": "الوثائق"
   },
   "docs.apps.docs.title": {
-    "message": "These pages"
+    "message": "هذه الوثائق"
   },
   "docs.apps.docs.text": {
-    "message": "How a Zaions project runs, step by step, and what moves into your name at the end."
+    "message": "كيف يسير المشروع في Zaions، وما يصبح باسمك في النهاية."
   },
   "docs.apps.docs.here": {
-    "message": "You're reading them"
+    "message": "هذا مكانك الآن"
   },
   "docs.feed.item.updated": {
-    "message": "Updated {updated_date}"
+    "message": "حُدّثت في {updated_date}"
   },
   "docs.feed.title": {
-    "message": "What changed in the docs"
+    "message": "ما تغيّر في الوثائق"
   },
   "docs.feed.meta.description.with_posts": {
-    "message": "Every Zaions docs page with the day we last changed it, and every post on the day we published it, newest first, plus an RSS link for your feed reader."
+    "message": "كل صفحة في وثائق Zaions مع تاريخ آخر تعديل، وكل مقال بتاريخه، من الأحدث إلى الأقدم، مع رابط RSS للمتابعة من قارئ الخلاصات."
   },
   "docs.feed.meta.description": {
-    "message": "Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader, so you can see what changed in how we work."
+    "message": "كل صفحة في وثائق Zaions مع تاريخ آخر تعديل، من الأحدث إلى الأقدم، مع رابط RSS للمتابعة من قارئ الخلاصات الذي تستخدمه."
   },
   "docs.feed.intro.with_posts": {
-    "message": "When we change how a project runs, the page that explains it changes the same week, and our posts show up here the day they go out. Newest first."
+    "message": "حين تتغير طريقة سير المشروع، تتغير الصفحة التي تشرحها في الأسبوع نفسه، وتظهر مقالاتنا هنا يوم نشرها. الأحدث أولًا."
   },
   "docs.feed.intro": {
-    "message": "When we change how a project runs, the page that explains it changes the same week. Newest first."
+    "message": "حين تتغير طريقة سير المشروع، تتغير الصفحة التي تشرحها في الأسبوع نفسه. الأحدث أولًا."
   },
   "docs.feed.rss.heading": {
-    "message": "Get changes in your feed reader"
+    "message": "التغييرات في قارئ الخلاصات"
   },
   "docs.feed.rss.body": {
-    "message": "Paste this link into any feed reader. When we change a page, it shows up there on its own. It's the same list as this page."
+    "message": "يوضع هذا الرابط في أي قارئ خلاصات. وعندما نغيّر صفحة تظهر هناك تلقائيًا، بالقائمة نفسها الموجودة في هذه الصفحة."
   },
   "docs.feed.rss.link_label": {
-    "message": "RSS link"
+    "message": "رابط RSS"
   },
   "docs.feed.copy": {
     "message": "نسخ الرابط"
@@ -196,101 +196,101 @@
     "message": "تم النسخ"
   },
   "docs.feed.copy_failed": {
-    "message": "We couldn't copy it. The link is selected, so copy it yourself."
+    "message": "لم ينجح النسخ. الرابط محدد الآن ويمكن نسخه يدويًا."
   },
   "docs.feed.item.read": {
-    "message": "Read the page"
+    "message": "قراءة الصفحة"
   },
   "docs.feed.empty.title": {
-    "message": "No pages yet"
+    "message": "لا توجد صفحات بعد"
   },
   "docs.feed.empty.body": {
-    "message": "The first page shows up here, and in your feed reader, the day we publish it."
+    "message": "ستظهر الصفحة الأولى هنا وفي قارئ الخلاصات يوم نشرها."
   },
   "docs.language.current": {
-    "message": "Language: {language}",
+    "message": "اللغة: {language}",
     "description": "The accessible name of the header and footer language controls; {language} is the language in use"
   },
   "docs.sitemap.title": {
-    "message": "Every page of the Zaions docs"
+    "message": "كل صفحات وثائق Zaions"
   },
   "docs.sitemap.meta.description": {
-    "message": "Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice, how we compare and the products we run."
+    "message": "كل صفحات وثائق Zaions في قائمة واحدة: الموجز وعروض السعر والمراحل والباقات والتسليم والفواتير ومنتجاتنا. كلمة واحدة تكفي للبحث."
   },
   "docs.sitemap.intro": {
-    "message": "Looking for one answer? Type a word below. The list narrows as you type, and a typo won't stop it."
+    "message": "للبحث عن إجابة واحدة تكفي كتابة كلمة في الأسفل. تقصر القائمة مع الكتابة، ولا مشكلة في الأخطاء الإملائية."
   },
   "docs.sitemap.files.label": {
-    "message": "Files for machines"
+    "message": "ملفات للبرامج"
   },
   "docs.sitemap.file.sitemap_xml.label": {
     "message": "sitemap.xml"
   },
   "docs.sitemap.file.sitemap_xml.hint": {
-    "message": "This list, for search engines."
+    "message": "هذه القائمة لمحركات البحث."
   },
   "docs.sitemap.file.feed_xml.label": {
     "message": "feed.xml"
   },
   "docs.sitemap.file.feed_xml.hint.with_posts": {
-    "message": "Pages we changed and posts we published, newest first, for a feed reader."
+    "message": "الصفحات المتغيرة والمقالات المنشورة، من الأحدث، لقارئ الخلاصات."
   },
   "docs.sitemap.file.feed_xml.hint": {
-    "message": "Pages we changed, newest first, for a feed reader."
+    "message": "الصفحات المتغيرة، من الأحدث، لقارئ الخلاصات."
   },
   "docs.sitemap.file.llms.label": {
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "The docs in plain text for AI assistants, with a link to every page."
+    "message": "الوثائق نصًا عاديًا لمساعدات الذكاء الاصطناعي، مع رابط لكل صفحة."
   },
   "docs.sitemap.search.label": {
-    "message": "Find a page"
+    "message": "البحث عن صفحة"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "Try \"handover\" or \"invoice\""
+    "message": "مثل «التسليم» أو «الفاتورة»"
   },
   "docs.sitemap.search.count": {
-    "message": "1 page|{count} pages"
+    "message": "لا صفحات|صفحة واحدة|صفحتان|{count} صفحات|{count} صفحة|{count} صفحة"
   },
   "docs.sitemap.search.count_query": {
-    "message": "1 page matches \"{query}\"|{count} pages match \"{query}\""
+    "message": "لا صفحات تطابق «{query}»|صفحة واحدة تطابق «{query}»|صفحتان تطابقان «{query}»|{count} صفحات تطابق «{query}»|{count} صفحة تطابق «{query}»|{count} صفحة تطابق «{query}»"
   },
   "docs.sitemap.group.docs": {
-    "message": "How a project runs"
+    "message": "سير المشروع"
   },
   "docs.sitemap.group.compare": {
     "message": "مقارنتنا بغيرنا"
   },
   "docs.sitemap.group.site": {
-    "message": "This site"
+    "message": "هذا الموقع"
   },
   "docs.sitemap.empty.title": {
-    "message": "Nothing matches \"{query}\""
+    "message": "لا شيء يطابق «{query}»"
   },
   "docs.sitemap.empty.body": {
-    "message": "Try one shorter word. Or clear the search and read the whole list."
+    "message": "تفيد تجربة كلمة واحدة أقصر، أو مسح البحث لرؤية القائمة كاملة."
   },
   "docs.sitemap.empty.action": {
-    "message": "Clear the search"
+    "message": "مسح البحث"
   },
   "docs.band.title": {
     "message": "المزيد من Zaions"
   },
   "docs.band.intro": {
-    "message": "The team behind these docs runs other software too. Open a product, or read why it exists."
+    "message": "الفريق الذي كتب هذه الوثائق يدير برامج أخرى أيضًا. يمكن فتح أحد المنتجات أو قراءة سبب وجوده."
   },
   "docs.band.previous": {
     "message": "السابق"
   },
   "docs.band.previous.label": {
-    "message": "Previous product"
+    "message": "المنتج السابق"
   },
   "docs.band.next": {
     "message": "التالي"
   },
   "docs.band.next.label": {
-    "message": "Next product"
+    "message": "المنتج التالي"
   },
   "docs.band.play": {
     "message": "تشغيل"
@@ -299,13 +299,13 @@
     "message": "إيقاف مؤقت"
   },
   "docs.band.visit": {
-    "message": "Visit {name}"
+    "message": "زيارة {name}"
   },
   "docs.band.details": {
     "message": "التفاصيل"
   },
   "docs.band.details.label": {
-    "message": "Details about {name}"
+    "message": "تفاصيل {name}"
   },
   "docs.band.all": {
     "message": "كل منتجات Zaions"
@@ -355,7 +355,7 @@
     "description": "The label of the link targeting the tag list page"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
-    "message": "system mode",
+    "message": "حسب النظام",
     "description": "The name for the system color mode"
   },
   "theme.colorToggle.ariaLabel.mode.light": {
@@ -387,7 +387,7 @@
     "description": "The label used to navigate to the next doc"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "مستند موسوم واحد|{count} مستندات موسومة",
+    "message": "مستند موسوم واحد|{count} مستندات موسومة|{count} مستندات موسومة|{count} مستندات موسومة|{count} مستندات موسومة|{count} مستندات موسومة",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
@@ -466,7 +466,7 @@
     "description": "The default label used for the Tip admonition (:::tip)"
   },
   "theme.admonition.warning": {
-    "message": "warning",
+    "message": "تحذير",
     "description": "The default label used for the Warning admonition (:::warning)"
   },
   "theme.blog.sidebar.navAriaLabel": {
@@ -474,11 +474,11 @@
     "description": "The ARIA label for recent posts in the blog sidebar"
   },
   "theme.DocSidebarItem.expandCategoryAriaLabel": {
-    "message": "Expand sidebar category '{label}'",
+    "message": "فتح قسم '{label}'",
     "description": "The ARIA label to expand the sidebar category"
   },
   "theme.DocSidebarItem.collapseCategoryAriaLabel": {
-    "message": "Collapse sidebar category '{label}'",
+    "message": "طي قسم '{label}'",
     "description": "The ARIA label to collapse the sidebar category"
   },
   "theme.NavBar.navAriaLabel": {
@@ -506,7 +506,7 @@
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
   "theme.blog.post.readingTime.plurals": {
-    "message": "{readingTime} دقائق قراءة|{readingTime} دقائق قراءة",
+    "message": "{readingTime} دقائق قراءة|{readingTime} دقائق قراءة|{readingTime} دقائق قراءة|{readingTime} دقائق قراءة|{readingTime} دقائق قراءة|{readingTime} دقائق قراءة",
     "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.CodeBlock.wordWrapToggle": {
@@ -538,11 +538,11 @@
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.navAriaLabel": {
-    "message": "Docs sidebar",
+    "message": "القائمة الجانبية للوثائق",
     "description": "The ARIA label for the sidebar navigation"
   },
   "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
-    "message": "Close navigation bar",
+    "message": "إغلاق شريط التنقل",
     "description": "The ARIA label for close button of mobile sidebar"
   },
   "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
@@ -550,15 +550,15 @@
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Expand the dropdown",
+    "message": "فتح القائمة",
     "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Collapse the dropdown",
+    "message": "طي القائمة",
     "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
-    "message": "Toggle navigation bar",
+    "message": "فتح شريط التنقل أو إغلاقه",
     "description": "The ARIA label for hamburger menu button of mobile navigation"
   },
   "theme.docs.sidebar.expandButtonTitle": {
@@ -573,35 +573,35 @@
     "message": "لا توجد نتائج"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "عرض النتائج خارج \"{context}\""
+    "message": "كل النتائج خارج «{context}»"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "عرض النتائج ضمن \"{context}\""
+    "message": "كل النتائج في «{context}»"
   },
   "theme.SearchBar.seeAll": {
-    "message": "عرض كل النتائج"
+    "message": "كل النتائج"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "النتائج لـ \"{query}\"",
+    "message": "نتائج البحث عن «{query}»",
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "ابحث في المستندات",
+    "message": "البحث في الوثائق",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
-    "message": "كل الأماكن"
+    "message": "في كل مكان"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "{count} نتيجة",
+    "message": "لم يُعثر على صفحات|عُثر على صفحة واحدة|عُثر على صفحتين|عُثر على {count} صفحات|عُثر على {count} صفحة|عُثر على {count} صفحة",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "لا توجد نتائج",
+    "message": "لم يُعثر على صفحات",
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {
-    "message": "مقالة واحدة|{count} مقالات",
+    "message": "مقالة واحدة|{count} مقالات|{count} مقالات|{count} مقالات|{count} مقالات|{count} مقالات",
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
@@ -613,7 +613,7 @@
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
-    "message": "Authors",
+    "message": "الكتّاب",
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {
@@ -621,27 +621,27 @@
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {
-    "message": "This author has not written any posts yet.",
+    "message": "لا توجد مقالات لهذا الكاتب بعد.",
     "description": "The text for authors with 0 blog post"
   },
   "theme.contentVisibility.unlistedBanner.title": {
-    "message": "Unlisted page",
+    "message": "صفحة غير مدرجة",
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "message": "هذه الصفحة غير مدرجة. لن تفهرسها محركات البحث، ولا يصل إليها إلا من لديه رابطها المباشر.",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {
-    "message": "Draft page",
+    "message": "مسودة",
     "description": "The draft content banner title"
   },
   "theme.contentVisibility.draftBanner.message": {
-    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "message": "هذه الصفحة مسودة. تظهر أثناء التطوير فقط ولا تدخل في النسخة المنشورة.",
     "description": "The draft content banner message"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "{count} مواد",
+    "message": "{count} مواد|{count} مواد|{count} مواد|{count} مواد|{count} مواد|{count} مواد",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
   "theme.ErrorPageContent.tryAgain": {
