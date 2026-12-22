@@ -1,6 +1,6 @@
 {
   "common.updatedOn": {
-    "message": "Page updated {date}.",
+    "message": "Страница обновлена {date}.",
     "description": "Page footer line naming the date the page last changed"
   },
   "common.newTab": {
@@ -57,7 +57,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.lifewell": {
-    "message": "Write down what people told you, and find it on the next visit.",
+    "message": "Запишите, что вам рассказали люди, и найдите это к следующей встрече.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.native-update": {
@@ -65,7 +65,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.aoneahsan-portfolio": {
-    "message": "See what the agency's founder has shipped under his own name.",
+    "message": "Посмотрите, что основатель агентства выпустил под своим именем.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.labflow": {
@@ -77,7 +77,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.ztools": {
-    "message": "Format, convert or generate something without installing a program.",
+    "message": "Форматируйте, преобразуйте или создавайте, ничего не устанавливая.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.windowsweep": {
@@ -105,7 +105,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.trizlink": {
-    "message": "Print a link once and still change where it goes next month.",
+    "message": "Напечатайте ссылку один раз и смените её адрес в следующем месяце.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.callvault": {
@@ -121,7 +121,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.macleanup": {
-    "message": "Take a Mac cleanup one numbered section at a time.",
+    "message": "Очищайте Mac по одному пронумерованному разделу за раз.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.linux-cleanup": {
@@ -129,65 +129,65 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.waylock": {
-    "message": "Keep the stops you promised first while the rest of the drive is reordered.",
+    "message": "Обещанные остановки остаются первыми, пока переставляется остальной маршрут.",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.apps.web.title": {
-    "message": "The website"
+    "message": "Сайт"
   },
   "docs.apps.web.text": {
-    "message": "Our services, the packages, the products we run, and where to start a project."
+    "message": "Наши услуги, пакеты, продукты, которые мы поддерживаем, и форма, с которой начинается проект."
   },
   "docs.apps.web.cta": {
     "message": "Открыть zaions.com"
   },
   "docs.apps.android.title": {
-    "message": "The Android app"
+    "message": "Приложение для Android"
   },
   "docs.apps.android.text": {
-    "message": "The same Zaions site on your phone."
+    "message": "Тот же сайт Zaions на вашем телефоне."
   },
   "docs.apps.android.cta": {
     "message": "Доступно в Google Play"
   },
   "docs.apps.docs.kicker": {
-    "message": "Documentation"
+    "message": "Документация"
   },
   "docs.apps.docs.title": {
-    "message": "These pages"
+    "message": "Эти страницы"
   },
   "docs.apps.docs.text": {
-    "message": "How a Zaions project runs, step by step, and what moves into your name at the end."
+    "message": "Как проходит проект Zaions, шаг за шагом, и что в конце переходит на ваше имя."
   },
   "docs.apps.docs.here": {
-    "message": "You're reading them"
+    "message": "Вы здесь"
   },
   "docs.feed.item.updated": {
-    "message": "Updated {updated_date}"
+    "message": "Обновлено {updated_date}"
   },
   "docs.feed.title": {
-    "message": "What changed in the docs"
+    "message": "Что изменилось в документации"
   },
   "docs.feed.meta.description.with_posts": {
-    "message": "Every Zaions docs page with the day we last changed it, and every post on the day we published it, newest first, plus an RSS link for your feed reader."
+    "message": "Каждая страница документации Zaions с датой последнего изменения и каждая статья в свой день, от новых к старым, со ссылкой RSS."
   },
   "docs.feed.meta.description": {
-    "message": "Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader, so you can see what changed in how we work."
+    "message": "Каждая страница документации Zaions с датой последнего изменения, от новых к старым, со ссылкой RSS для вашей программы чтения лент."
   },
   "docs.feed.intro.with_posts": {
-    "message": "When we change how a project runs, the page that explains it changes the same week, and our posts show up here the day they go out. Newest first."
+    "message": "Когда меняется порядок работы над проектом, страница о нём меняется на той же неделе, а наши статьи появляются здесь в день выхода. Сначала новые."
   },
   "docs.feed.intro": {
-    "message": "When we change how a project runs, the page that explains it changes the same week. Newest first."
+    "message": "Когда меняется порядок работы над проектом, страница о нём меняется на той же неделе. Сначала новые."
   },
   "docs.feed.rss.heading": {
-    "message": "Get changes in your feed reader"
+    "message": "Получайте изменения в своей программе чтения лент"
   },
   "docs.feed.rss.body": {
-    "message": "Paste this link into any feed reader. When we change a page, it shows up there on its own. It's the same list as this page."
+    "message": "Вставьте эту ссылку в любую программу чтения лент. Когда мы изменим страницу, она появится там сама. Это тот же список, что и здесь."
   },
   "docs.feed.rss.link_label": {
-    "message": "RSS link"
+    "message": "Ссылка RSS"
   },
   "docs.feed.copy": {
     "message": "Скопировать ссылку"
@@ -196,101 +196,101 @@
     "message": "Скопировано"
   },
   "docs.feed.copy_failed": {
-    "message": "We couldn't copy it. The link is selected, so copy it yourself."
+    "message": "Скопировать не удалось. Ссылка выделена, можно скопировать её вручную."
   },
   "docs.feed.item.read": {
-    "message": "Read the page"
+    "message": "Читать страницу"
   },
   "docs.feed.empty.title": {
-    "message": "No pages yet"
+    "message": "Страниц пока нет"
   },
   "docs.feed.empty.body": {
-    "message": "The first page shows up here, and in your feed reader, the day we publish it."
+    "message": "Первая страница появится здесь и в вашей программе чтения лент в день выхода."
   },
   "docs.language.current": {
-    "message": "Language: {language}",
+    "message": "Язык: {language}",
     "description": "The accessible name of the header and footer language controls; {language} is the language in use"
   },
   "docs.sitemap.title": {
-    "message": "Every page of the Zaions docs"
+    "message": "Все страницы документации Zaions"
   },
   "docs.sitemap.meta.description": {
-    "message": "Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice, how we compare and the products we run."
+    "message": "Все страницы документации Zaions одним списком: бриф, смета, этапы, пакеты, передача проекта, счета и наши продукты."
   },
   "docs.sitemap.intro": {
-    "message": "Looking for one answer? Type a word below. The list narrows as you type, and a typo won't stop it."
+    "message": "Ищете один ответ? Введите слово ниже. Список сужается, пока вы печатаете, и опечатка ему не мешает."
   },
   "docs.sitemap.files.label": {
-    "message": "Files for machines"
+    "message": "Файлы для программ"
   },
   "docs.sitemap.file.sitemap_xml.label": {
     "message": "sitemap.xml"
   },
   "docs.sitemap.file.sitemap_xml.hint": {
-    "message": "This list, for search engines."
+    "message": "Этот список для поисковых систем."
   },
   "docs.sitemap.file.feed_xml.label": {
     "message": "feed.xml"
   },
   "docs.sitemap.file.feed_xml.hint.with_posts": {
-    "message": "Pages we changed and posts we published, newest first, for a feed reader."
+    "message": "Изменённые страницы и вышедшие статьи, от новых к старым, для программы чтения лент."
   },
   "docs.sitemap.file.feed_xml.hint": {
-    "message": "Pages we changed, newest first, for a feed reader."
+    "message": "Изменённые страницы, от новых к старым, для программы чтения лент."
   },
   "docs.sitemap.file.llms.label": {
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "The docs in plain text for AI assistants, with a link to every page."
+    "message": "Документация простым текстом для ИИ-помощников, со ссылкой на каждую страницу."
   },
   "docs.sitemap.search.label": {
-    "message": "Find a page"
+    "message": "Найти страницу"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "Try \"handover\" or \"invoice\""
+    "message": "Например, «передача» или «счёт»"
   },
   "docs.sitemap.search.count": {
-    "message": "1 page|{count} pages"
+    "message": "{count} страница|{count} страницы|{count} страниц|{count} страницы"
   },
   "docs.sitemap.search.count_query": {
-    "message": "1 page matches \"{query}\"|{count} pages match \"{query}\""
+    "message": "{count} страница по запросу «{query}»|{count} страницы по запросу «{query}»|{count} страниц по запросу «{query}»|{count} страницы по запросу «{query}»"
   },
   "docs.sitemap.group.docs": {
-    "message": "How a project runs"
+    "message": "Как проходит проект"
   },
   "docs.sitemap.group.compare": {
     "message": "Как мы сравниваемся"
   },
   "docs.sitemap.group.site": {
-    "message": "This site"
+    "message": "Этот сайт"
   },
   "docs.sitemap.empty.title": {
-    "message": "Nothing matches \"{query}\""
+    "message": "По запросу «{query}» ничего нет"
   },
   "docs.sitemap.empty.body": {
-    "message": "Try one shorter word. Or clear the search and read the whole list."
+    "message": "Попробуйте одно слово покороче. Или очистите поиск и просмотрите весь список."
   },
   "docs.sitemap.empty.action": {
-    "message": "Clear the search"
+    "message": "Очистить поиск"
   },
   "docs.band.title": {
     "message": "Ещё от Zaions"
   },
   "docs.band.intro": {
-    "message": "The team behind these docs runs other software too. Open a product, or read why it exists."
+    "message": "Команда, которая написала эту документацию, поддерживает и другие программы. Откройте продукт или прочитайте, зачем он нужен."
   },
   "docs.band.previous": {
     "message": "Назад"
   },
   "docs.band.previous.label": {
-    "message": "Previous product"
+    "message": "Предыдущий продукт"
   },
   "docs.band.next": {
-    "message": "Вперёд"
+    "message": "Дальше"
   },
   "docs.band.next.label": {
-    "message": "Next product"
+    "message": "Следующий продукт"
   },
   "docs.band.play": {
     "message": "Запустить"
@@ -299,13 +299,13 @@
     "message": "Пауза"
   },
   "docs.band.visit": {
-    "message": "Visit {name}"
+    "message": "Открыть {name}"
   },
   "docs.band.details": {
     "message": "Подробнее"
   },
   "docs.band.details.label": {
-    "message": "Details about {name}"
+    "message": "Подробнее о {name}"
   },
   "docs.band.all": {
     "message": "Все продукты Zaions"
@@ -355,7 +355,7 @@
     "description": "The label of the link targeting the tag list page"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
-    "message": "system mode",
+    "message": "как в системе",
     "description": "The name for the system color mode"
   },
   "theme.colorToggle.ariaLabel.mode.light": {
@@ -387,7 +387,7 @@
     "description": "The label used to navigate to the next doc"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "Одна страница|{count} страницы|{count} страниц",
+    "message": "Одна страница|{count} страницы|{count} страниц|{count} страниц",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
@@ -450,11 +450,11 @@
     "description": "The default label used for the Caution admonition (:::caution)"
   },
   "theme.admonition.danger": {
-    "message": "осторожно",
+    "message": "опасно",
     "description": "The default label used for the Danger admonition (:::danger)"
   },
   "theme.admonition.info": {
-    "message": "к сведению",
+    "message": "справка",
     "description": "The default label used for the Info admonition (:::info)"
   },
   "theme.admonition.note": {
@@ -466,7 +466,7 @@
     "description": "The default label used for the Tip admonition (:::tip)"
   },
   "theme.admonition.warning": {
-    "message": "warning",
+    "message": "внимание",
     "description": "The default label used for the Warning admonition (:::warning)"
   },
   "theme.blog.sidebar.navAriaLabel": {
@@ -474,11 +474,11 @@
     "description": "The ARIA label for recent posts in the blog sidebar"
   },
   "theme.DocSidebarItem.expandCategoryAriaLabel": {
-    "message": "Expand sidebar category '{label}'",
+    "message": "Развернуть раздел «{label}»",
     "description": "The ARIA label to expand the sidebar category"
   },
   "theme.DocSidebarItem.collapseCategoryAriaLabel": {
-    "message": "Collapse sidebar category '{label}'",
+    "message": "Свернуть раздел «{label}»",
     "description": "The ARIA label to collapse the sidebar category"
   },
   "theme.NavBar.navAriaLabel": {
@@ -506,7 +506,7 @@
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
   "theme.blog.post.readingTime.plurals": {
-    "message": "{readingTime} мин. чтения|{readingTime} мин. чтения|{readingTime} мин. чтения",
+    "message": "{readingTime} мин. чтения|{readingTime} мин. чтения|{readingTime} мин. чтения|{readingTime} мин. чтения",
     "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.CodeBlock.wordWrapToggle": {
@@ -538,7 +538,7 @@
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.navAriaLabel": {
-    "message": "Docs sidebar",
+    "message": "Меню документации",
     "description": "The ARIA label for the sidebar navigation"
   },
   "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
@@ -550,11 +550,11 @@
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Expand the dropdown",
+    "message": "Развернуть меню",
     "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Collapse the dropdown",
+    "message": "Свернуть меню",
     "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
@@ -570,38 +570,38 @@
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.SearchBar.noResultsText": {
-    "message": "No results"
+    "message": "Ничего не найдено"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "See all results outside \"{context}\""
+    "message": "Все результаты вне раздела «{context}»"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "See all results within \"{context}\""
+    "message": "Все результаты в разделе «{context}»"
   },
   "theme.SearchBar.seeAll": {
-    "message": "See all results"
+    "message": "Все результаты"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "Search results for \"{query}\"",
+    "message": "Результаты по запросу «{query}»",
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "Search the documentation",
+    "message": "Поиск по документации",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
-    "message": "Everywhere"
+    "message": "Везде"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "1 document found|{count} documents found",
+    "message": "Найден {count} документ|Найдено {count} документа|Найдено {count} документов|Найдено {count} документа",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "No documents were found",
+    "message": "Документы не найдены",
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {
-    "message": "{count} запись|{count} записи|{count} записей",
+    "message": "{count} запись|{count} записи|{count} записей|{count} записей",
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
@@ -613,7 +613,7 @@
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
-    "message": "Authors",
+    "message": "Авторы",
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {
@@ -621,27 +621,27 @@
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {
-    "message": "This author has not written any posts yet.",
+    "message": "У этого автора пока нет статей.",
     "description": "The text for authors with 0 blog post"
   },
   "theme.contentVisibility.unlistedBanner.title": {
-    "message": "Unlisted page",
+    "message": "Страница вне списка",
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "message": "Этой страницы нет в списках. Поисковые системы её не индексируют, открыть её можно только по прямой ссылке.",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {
-    "message": "Draft page",
+    "message": "Черновик страницы",
     "description": "The draft content banner title"
   },
   "theme.contentVisibility.draftBanner.message": {
-    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "message": "Это черновик. Он виден только при разработке и не попадает на опубликованный сайт.",
     "description": "The draft content banner message"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "{count} элемент|{count} элемента|{count} элементов",
+    "message": "{count} элемент|{count} элемента|{count} элементов|{count} элементов",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
   "theme.ErrorPageContent.tryAgain": {
@@ -649,7 +649,7 @@
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.tags.tagsPageTitle": {
-    "message": "Теги",
+    "message": "Метки",
     "description": "The title of the tag list page"
   }
 }
