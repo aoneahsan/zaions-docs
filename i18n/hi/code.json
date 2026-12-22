@@ -1,6 +1,6 @@
 {
   "common.updatedOn": {
-    "message": "Page updated {date}.",
+    "message": "यह पेज {date} को अपडेट हुआ।",
     "description": "Page footer line naming the date the page last changed"
   },
   "common.newTab": {
@@ -57,7 +57,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.lifewell": {
-    "message": "Write down what people told you, and find it on the next visit.",
+    "message": "किसी की बताई बात सहेज लें, अगली मुलाक़ात से पहले मिल जाएगी।",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.native-update": {
@@ -65,7 +65,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.aoneahsan-portfolio": {
-    "message": "See what the agency's founder has shipped under his own name.",
+    "message": "देखें कंपनी के फ़ाउंडर ने अपने नाम से क्या लॉन्च किया।",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.labflow": {
@@ -77,7 +77,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.ztools": {
-    "message": "Format, convert or generate something without installing a program.",
+    "message": "कुछ इंस्टॉल किए बिना फ़ॉर्मैट करें, बदलें या बनाएँ।",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.windowsweep": {
@@ -105,7 +105,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.trizlink": {
-    "message": "Print a link once and still change where it goes next month.",
+    "message": "लिंक एक बार छापें, मंज़िल अगले महीने बदल दें।",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.callvault": {
@@ -121,7 +121,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.macleanup": {
-    "message": "Take a Mac cleanup one numbered section at a time.",
+    "message": "Mac साफ़ करें, एक-एक नंबर वाला हिस्सा।",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.linux-cleanup": {
@@ -129,65 +129,65 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.waylock": {
-    "message": "Keep the stops you promised first while the rest of the drive is reordered.",
+    "message": "वादे वाले स्टॉप पहले रखें, फिर बाक़ी रास्ता क्रम में लगाएँ।",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.apps.web.title": {
-    "message": "The website"
+    "message": "वेबसाइट"
   },
   "docs.apps.web.text": {
-    "message": "Our services, the packages, the products we run, and where to start a project."
+    "message": "हमारी सेवाएँ, पैकेज, हमारे चलाए हुए प्रोडक्ट, और प्रोजेक्ट शुरू करने की जगह।"
   },
   "docs.apps.web.cta": {
     "message": "zaions.com खोलें"
   },
   "docs.apps.android.title": {
-    "message": "The Android app"
+    "message": "Android ऐप"
   },
   "docs.apps.android.text": {
-    "message": "The same Zaions site on your phone."
+    "message": "यही Zaions साइट, फ़ोन पर।"
   },
   "docs.apps.android.cta": {
     "message": "Google Play पर पाएँ"
   },
   "docs.apps.docs.kicker": {
-    "message": "Documentation"
+    "message": "डॉक्स"
   },
   "docs.apps.docs.title": {
-    "message": "These pages"
+    "message": "ये पेज"
   },
   "docs.apps.docs.text": {
-    "message": "How a Zaions project runs, step by step, and what moves into your name at the end."
+    "message": "Zaions का प्रोजेक्ट कैसे चलता है, और आख़िर में क्या आपके नाम होता है।"
   },
   "docs.apps.docs.here": {
-    "message": "You're reading them"
+    "message": "आप यहीं हैं"
   },
   "docs.feed.item.updated": {
-    "message": "Updated {updated_date}"
+    "message": "{updated_date} को अपडेट हुआ"
   },
   "docs.feed.title": {
-    "message": "What changed in the docs"
+    "message": "डॉक्स में क्या बदला"
   },
   "docs.feed.meta.description.with_posts": {
-    "message": "Every Zaions docs page with the day we last changed it, and every post on the day we published it, newest first, plus an RSS link for your feed reader."
+    "message": "Zaions के डॉक्स का हर पेज उसके आख़िरी बदलाव की तारीख़ के साथ, और हर लेख तारीख़ के साथ, नए से पुराने तक, RSS लिंक समेत।"
   },
   "docs.feed.meta.description": {
-    "message": "Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader, so you can see what changed in how we work."
+    "message": "Zaions के डॉक्स का हर पेज उसके आख़िरी बदलाव की तारीख़ के साथ, नए से पुराने तक, और अपने फ़ीड रीडर के लिए RSS लिंक।"
   },
   "docs.feed.intro.with_posts": {
-    "message": "When we change how a project runs, the page that explains it changes the same week, and our posts show up here the day they go out. Newest first."
+    "message": "जब प्रोजेक्ट का तरीक़ा बदलता है तो उसे समझाने वाला पेज उसी हफ़्ते बदलता है, और हमारे लेख प्रकाशित होने के दिन यहाँ आते हैं। नए पहले।"
   },
   "docs.feed.intro": {
-    "message": "When we change how a project runs, the page that explains it changes the same week. Newest first."
+    "message": "जब प्रोजेक्ट का तरीक़ा बदलता है तो उसे समझाने वाला पेज उसी हफ़्ते बदलता है। नए पहले।"
   },
   "docs.feed.rss.heading": {
-    "message": "Get changes in your feed reader"
+    "message": "बदलाव अपने फ़ीड रीडर में"
   },
   "docs.feed.rss.body": {
-    "message": "Paste this link into any feed reader. When we change a page, it shows up there on its own. It's the same list as this page."
+    "message": "यह लिंक किसी भी फ़ीड रीडर में डालें। जब हम कोई पेज बदलते हैं तो वह ख़ुद वहाँ आ जाता है, वही सूची जो इस पेज पर है।"
   },
   "docs.feed.rss.link_label": {
-    "message": "RSS link"
+    "message": "RSS लिंक"
   },
   "docs.feed.copy": {
     "message": "लिंक कॉपी करें"
@@ -196,101 +196,101 @@
     "message": "कॉपी हो गया"
   },
   "docs.feed.copy_failed": {
-    "message": "We couldn't copy it. The link is selected, so copy it yourself."
+    "message": "कॉपी नहीं हो सका। लिंक चुना हुआ है, इसे ख़ुद कॉपी करें।"
   },
   "docs.feed.item.read": {
-    "message": "Read the page"
+    "message": "पेज पढ़ें"
   },
   "docs.feed.empty.title": {
-    "message": "No pages yet"
+    "message": "अभी कोई पेज नहीं"
   },
   "docs.feed.empty.body": {
-    "message": "The first page shows up here, and in your feed reader, the day we publish it."
+    "message": "पहला पेज प्रकाशित होने के दिन यहाँ और आपके फ़ीड रीडर में आ जाएगा।"
   },
   "docs.language.current": {
-    "message": "Language: {language}",
+    "message": "भाषा: {language}",
     "description": "The accessible name of the header and footer language controls; {language} is the language in use"
   },
   "docs.sitemap.title": {
-    "message": "Every page of the Zaions docs"
+    "message": "Zaions के डॉक्स के सभी पेज"
   },
   "docs.sitemap.meta.description": {
-    "message": "Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice, how we compare and the products we run."
+    "message": "Zaions के डॉक्स का हर पेज एक सूची में: ब्रीफ़, एस्टिमेट, माइलस्टोन, पैकेज, हैंडओवर, इनवॉइस और हमारे अपने प्रोडक्ट। एक शब्द लिखकर ढूँढें।"
   },
   "docs.sitemap.intro": {
-    "message": "Looking for one answer? Type a word below. The list narrows as you type, and a typo won't stop it."
+    "message": "सिर्फ़ एक जवाब चाहिए? नीचे एक शब्द लिखें। लिखते ही सूची छोटी होती जाती है, और वर्तनी की ग़लती भी चल जाती है।"
   },
   "docs.sitemap.files.label": {
-    "message": "Files for machines"
+    "message": "मशीनों के लिए फ़ाइलें"
   },
   "docs.sitemap.file.sitemap_xml.label": {
     "message": "sitemap.xml"
   },
   "docs.sitemap.file.sitemap_xml.hint": {
-    "message": "This list, for search engines."
+    "message": "यही सूची, सर्च इंजन के लिए।"
   },
   "docs.sitemap.file.feed_xml.label": {
     "message": "feed.xml"
   },
   "docs.sitemap.file.feed_xml.hint.with_posts": {
-    "message": "Pages we changed and posts we published, newest first, for a feed reader."
+    "message": "बदले हुए पेज और प्रकाशित लेख, नए पहले, फ़ीड रीडर के लिए।"
   },
   "docs.sitemap.file.feed_xml.hint": {
-    "message": "Pages we changed, newest first, for a feed reader."
+    "message": "बदले हुए पेज, नए पहले, फ़ीड रीडर के लिए।"
   },
   "docs.sitemap.file.llms.label": {
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "The docs in plain text for AI assistants, with a link to every page."
+    "message": "AI असिस्टेंट के लिए सादे टेक्स्ट में डॉक्स, हर पेज के लिंक के साथ।"
   },
   "docs.sitemap.search.label": {
-    "message": "Find a page"
+    "message": "पेज ढूँढें"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "Try \"handover\" or \"invoice\""
+    "message": "जैसे “हैंडओवर” या “इनवॉइस”"
   },
   "docs.sitemap.search.count": {
-    "message": "1 page|{count} pages"
+    "message": "{count} पेज|{count} पेज"
   },
   "docs.sitemap.search.count_query": {
-    "message": "1 page matches \"{query}\"|{count} pages match \"{query}\""
+    "message": "“{query}” से मिलता {count} पेज|“{query}” से मिलते {count} पेज"
   },
   "docs.sitemap.group.docs": {
-    "message": "How a project runs"
+    "message": "प्रोजेक्ट कैसे चलता है"
   },
   "docs.sitemap.group.compare": {
     "message": "हम दूसरों से कैसे अलग हैं"
   },
   "docs.sitemap.group.site": {
-    "message": "This site"
+    "message": "यह साइट"
   },
   "docs.sitemap.empty.title": {
-    "message": "Nothing matches \"{query}\""
+    "message": "“{query}” से कुछ नहीं मिला"
   },
   "docs.sitemap.empty.body": {
-    "message": "Try one shorter word. Or clear the search and read the whole list."
+    "message": "कोई छोटा शब्द आज़माएँ, या खोज साफ़ करके पूरी सूची देखें।"
   },
   "docs.sitemap.empty.action": {
-    "message": "Clear the search"
+    "message": "खोज साफ़ करें"
   },
   "docs.band.title": {
     "message": "Zaions के और प्रोडक्ट"
   },
   "docs.band.intro": {
-    "message": "The team behind these docs runs other software too. Open a product, or read why it exists."
+    "message": "जिस टीम ने ये पेज लिखे हैं वह और सॉफ़्टवेयर भी चलाती है। कोई प्रोडक्ट खोलें, या पढ़ें कि वह क्यों बना।"
   },
   "docs.band.previous": {
     "message": "पिछला"
   },
   "docs.band.previous.label": {
-    "message": "Previous product"
+    "message": "पिछला प्रोडक्ट"
   },
   "docs.band.next": {
     "message": "अगला"
   },
   "docs.band.next.label": {
-    "message": "Next product"
+    "message": "अगला प्रोडक्ट"
   },
   "docs.band.play": {
     "message": "चलाएँ"
@@ -299,31 +299,31 @@
     "message": "रोकें"
   },
   "docs.band.visit": {
-    "message": "Visit {name}"
+    "message": "{name} देखें"
   },
   "docs.band.details": {
     "message": "विवरण"
   },
   "docs.band.details.label": {
-    "message": "Details about {name}"
+    "message": "{name} की जानकारी"
   },
   "docs.band.all": {
     "message": "Zaions के सभी प्रोडक्ट देखें"
   },
   "theme.ErrorPageContent.title": {
-    "message": "This page crashed.",
+    "message": "यह पेज खुलते समय रुक गया।",
     "description": "The title of the fallback page when the page crashed"
   },
   "theme.BackToTopButton.buttonAriaLabel": {
-    "message": "Scroll back to top",
+    "message": "पेज के ऊपर जाएँ",
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "Archive",
+    "message": "पुराने लेख",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "Archive",
+    "message": "पुराने लेख",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -355,23 +355,23 @@
     "description": "The label of the link targeting the tag list page"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
-    "message": "system mode",
+    "message": "सिस्टम मोड",
     "description": "The name for the system color mode"
   },
   "theme.colorToggle.ariaLabel.mode.light": {
-    "message": "light mode",
+    "message": "लाइट मोड",
     "description": "The name for the light color mode"
   },
   "theme.colorToggle.ariaLabel.mode.dark": {
-    "message": "dark mode",
+    "message": "डार्क मोड",
     "description": "The name for the dark color mode"
   },
   "theme.colorToggle.ariaLabel": {
-    "message": "Switch between dark and light mode (currently {mode})",
+    "message": "डार्क और लाइट मोड बदलें (अभी {mode})",
     "description": "The ARIA label for the color mode toggle"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
-    "message": "Breadcrumbs",
+    "message": "इस पेज का रास्ता",
     "description": "The ARIA label for the breadcrumbs"
   },
   "theme.docs.paginator.navAriaLabel": {
@@ -387,15 +387,15 @@
     "description": "The label used to navigate to the next doc"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "One doc tagged|{count} docs tagged",
+    "message": "{count} पेज|{count} पेज",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
-    "message": "{nDocsTagged} with \"{tagName}\"",
+    "message": "“{tagName}” टैग वाले {nDocsTagged}",
     "description": "The title of the page for a docs tag"
   },
   "theme.docs.versionBadge.label": {
-    "message": "Version: {versionLabel}"
+    "message": "वर्शन: {versionLabel}"
   },
   "theme.docs.versions.unreleasedVersionLabel": {
     "message": "यह {siteTitle} {versionLabel} वर्जन के लिए प्रकाशित डॉक्यूमेंटेशन है।",
@@ -434,7 +434,7 @@
     "description": "Title for link to heading"
   },
   "theme.navbar.mobileVersionsDropdown.label": {
-    "message": "Versions",
+    "message": "वर्शन",
     "description": "The label for the navbar versions dropdown on mobile view"
   },
   "theme.tags.tagsListLabel": {
@@ -446,27 +446,27 @@
     "description": "The ARIA label for close button of announcement bar"
   },
   "theme.admonition.caution": {
-    "message": "caution",
+    "message": "सावधान",
     "description": "The default label used for the Caution admonition (:::caution)"
   },
   "theme.admonition.danger": {
-    "message": "danger",
+    "message": "ख़तरा",
     "description": "The default label used for the Danger admonition (:::danger)"
   },
   "theme.admonition.info": {
-    "message": "info",
+    "message": "जानकारी",
     "description": "The default label used for the Info admonition (:::info)"
   },
   "theme.admonition.note": {
-    "message": "note",
+    "message": "ध्यान दें",
     "description": "The default label used for the Note admonition (:::note)"
   },
   "theme.admonition.tip": {
-    "message": "tip",
+    "message": "सुझाव",
     "description": "The default label used for the Tip admonition (:::tip)"
   },
   "theme.admonition.warning": {
-    "message": "warning",
+    "message": "चेतावनी",
     "description": "The default label used for the Warning admonition (:::warning)"
   },
   "theme.blog.sidebar.navAriaLabel": {
@@ -474,11 +474,11 @@
     "description": "The ARIA label for recent posts in the blog sidebar"
   },
   "theme.DocSidebarItem.expandCategoryAriaLabel": {
-    "message": "Expand sidebar category '{label}'",
+    "message": "'{label}' हिस्सा खोलें",
     "description": "The ARIA label to expand the sidebar category"
   },
   "theme.DocSidebarItem.collapseCategoryAriaLabel": {
-    "message": "Collapse sidebar category '{label}'",
+    "message": "'{label}' हिस्सा बंद करें",
     "description": "The ARIA label to collapse the sidebar category"
   },
   "theme.NavBar.navAriaLabel": {
@@ -490,7 +490,7 @@
     "description": "The 2nd paragraph of the 404 page"
   },
   "theme.navbar.mobileLanguageDropdown.label": {
-    "message": "Languages",
+    "message": "भाषाएँ",
     "description": "The label for the mobile language switcher dropdown"
   },
   "theme.TOCCollapsible.toggleButtonLabel": {
@@ -502,7 +502,7 @@
     "description": "The label used in blog post item excerpts to link to full blog posts"
   },
   "theme.blog.post.readMoreLabel": {
-    "message": "Read more about {title}",
+    "message": "{title} के बारे में और पढ़ें",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
   "theme.blog.post.readingTime.plurals": {
@@ -510,11 +510,11 @@
     "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.CodeBlock.wordWrapToggle": {
-    "message": "Toggle word wrap",
+    "message": "लंबी लाइनें मोड़ें या सीधी रखें",
     "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.docs.breadcrumbs.home": {
-    "message": "Home page",
+    "message": "होम पेज",
     "description": "The ARIA label for the home page in the breadcrumbs"
   },
   "theme.CodeBlock.copy": {
@@ -538,11 +538,11 @@
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.navAriaLabel": {
-    "message": "Docs sidebar",
+    "message": "डॉक्स का साइडबार",
     "description": "The ARIA label for the sidebar navigation"
   },
   "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
-    "message": "Close navigation bar",
+    "message": "नेविगेशन बंद करें",
     "description": "The ARIA label for close button of mobile sidebar"
   },
   "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
@@ -550,15 +550,15 @@
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Expand the dropdown",
+    "message": "सूची खोलें",
     "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Collapse the dropdown",
+    "message": "सूची बंद करें",
     "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
-    "message": "Toggle navigation bar",
+    "message": "नेविगेशन खोलें या बंद करें",
     "description": "The ARIA label for hamburger menu button of mobile navigation"
   },
   "theme.docs.sidebar.expandButtonTitle": {
@@ -570,34 +570,34 @@
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.SearchBar.noResultsText": {
-    "message": "No results"
+    "message": "कोई नतीजा नहीं"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "See all results outside \"{context}\""
+    "message": "“{context}” के बाहर के सभी नतीजे"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "See all results within \"{context}\""
+    "message": "“{context}” के सभी नतीजे"
   },
   "theme.SearchBar.seeAll": {
-    "message": "See all results"
+    "message": "सभी नतीजे"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "Search results for \"{query}\"",
+    "message": "“{query}” के नतीजे",
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "Search the documentation",
+    "message": "डॉक्स में खोजें",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
-    "message": "Everywhere"
+    "message": "हर जगह"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "1 document found|{count} documents found",
+    "message": "{count} पेज मिला|{count} पेज मिले",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "No documents were found",
+    "message": "कोई पेज नहीं मिला",
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {
@@ -613,7 +613,7 @@
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
-    "message": "Authors",
+    "message": "लेखक",
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {
@@ -621,27 +621,27 @@
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {
-    "message": "This author has not written any posts yet.",
+    "message": "इनका अभी कोई लेख नहीं है।",
     "description": "The text for authors with 0 blog post"
   },
   "theme.contentVisibility.unlistedBanner.title": {
-    "message": "Unlisted page",
+    "message": "सूची से बाहर का पेज",
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "message": "यह पेज सूची में नहीं है। सर्च इंजन इसे इंडेक्स नहीं करेंगे, और यह सिर्फ़ सीधे लिंक से खुलता है।",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {
-    "message": "Draft page",
+    "message": "ड्राफ़्ट",
     "description": "The draft content banner title"
   },
   "theme.contentVisibility.draftBanner.message": {
-    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "message": "यह पेज ड्राफ़्ट है। यह सिर्फ़ डेवलपमेंट में दिखता है और प्रकाशित साइट में शामिल नहीं होता।",
     "description": "The draft content banner message"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "1 item|{count} items",
+    "message": "{count} पेज|{count} पेज",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
   "theme.ErrorPageContent.tryAgain": {
