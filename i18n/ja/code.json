@@ -1,6 +1,6 @@
 {
   "common.updatedOn": {
-    "message": "Page updated {date}.",
+    "message": "{date}にこのページを更新しました。",
     "description": "Page footer line naming the date the page last changed"
   },
   "common.newTab": {
@@ -57,7 +57,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.lifewell": {
-    "message": "Write down what people told you, and find it on the next visit.",
+    "message": "話してくれたことを書き留め、次に会う前に見つけられます。",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.native-update": {
@@ -65,7 +65,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.aoneahsan-portfolio": {
-    "message": "See what the agency's founder has shipped under his own name.",
+    "message": "創業者が自分の名前で公開してきたものをご覧ください。",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.labflow": {
@@ -77,7 +77,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.ztools": {
-    "message": "Format, convert or generate something without installing a program.",
+    "message": "何もインストールせずに、整形、変換、生成ができます。",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.windowsweep": {
@@ -105,7 +105,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.trizlink": {
-    "message": "Print a link once and still change where it goes next month.",
+    "message": "リンクの印刷は一度だけ。行き先は来月でも変えられます。",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.callvault": {
@@ -121,7 +121,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.macleanup": {
-    "message": "Take a Mac cleanup one numbered section at a time.",
+    "message": "Macを、番号付きのセクション一つずつ片付けます。",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.linux-cleanup": {
@@ -129,65 +129,65 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.waylock": {
-    "message": "Keep the stops you promised first while the rest of the drive is reordered.",
+    "message": "約束した立ち寄り先を先に残し、残りの道順を並べ替えます。",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.apps.web.title": {
-    "message": "The website"
+    "message": "Webサイト"
   },
   "docs.apps.web.text": {
-    "message": "Our services, the packages, the products we run, and where to start a project."
+    "message": "サービス、パッケージ、運営している製品、そしてプロジェクトを始める場所。"
   },
   "docs.apps.web.cta": {
     "message": "zaions.comを開く"
   },
   "docs.apps.android.title": {
-    "message": "The Android app"
+    "message": "Androidアプリ"
   },
   "docs.apps.android.text": {
-    "message": "The same Zaions site on your phone."
+    "message": "同じZaionsのサイトを、スマートフォンで。"
   },
   "docs.apps.android.cta": {
     "message": "Google Playで入手"
   },
   "docs.apps.docs.kicker": {
-    "message": "Documentation"
+    "message": "ドキュメント"
   },
   "docs.apps.docs.title": {
-    "message": "These pages"
+    "message": "このドキュメント"
   },
   "docs.apps.docs.text": {
-    "message": "How a Zaions project runs, step by step, and what moves into your name at the end."
+    "message": "Zaionsのプロジェクトの進み方と、最後にお客さまの名義になるもの。"
   },
   "docs.apps.docs.here": {
-    "message": "You're reading them"
+    "message": "今ここです"
   },
   "docs.feed.item.updated": {
-    "message": "Updated {updated_date}"
+    "message": "{updated_date}に更新"
   },
   "docs.feed.title": {
-    "message": "What changed in the docs"
+    "message": "ドキュメントの変更点"
   },
   "docs.feed.meta.description.with_posts": {
-    "message": "Every Zaions docs page with the day we last changed it, and every post on the day we published it, newest first, plus an RSS link for your feed reader."
+    "message": "Zaionsのドキュメントの全ページを最終更新日とともに、記事を公開日とともに、新しい順に並べました。フィードリーダー用のRSSリンクもあります。"
   },
   "docs.feed.meta.description": {
-    "message": "Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader, so you can see what changed in how we work."
+    "message": "Zaionsのドキュメントの全ページを、最終更新日とともに新しい順に並べました。お使いのフィードリーダーで受け取れるRSSのリンクもあります。"
   },
   "docs.feed.intro.with_posts": {
-    "message": "When we change how a project runs, the page that explains it changes the same week, and our posts show up here the day they go out. Newest first."
+    "message": "プロジェクトの進め方が変わると、説明するページも同じ週に変わります。記事は公開した日にここに並びます。新しい順です。"
   },
   "docs.feed.intro": {
-    "message": "When we change how a project runs, the page that explains it changes the same week. Newest first."
+    "message": "プロジェクトの進め方が変わると、説明するページも同じ週に変わります。新しい順です。"
   },
   "docs.feed.rss.heading": {
-    "message": "Get changes in your feed reader"
+    "message": "変更をフィードリーダーで受け取る"
   },
   "docs.feed.rss.body": {
-    "message": "Paste this link into any feed reader. When we change a page, it shows up there on its own. It's the same list as this page."
+    "message": "このリンクをフィードリーダーに貼り付けてください。ページを変更すると、自動でそこに届きます。内容はこのページの一覧と同じです。"
   },
   "docs.feed.rss.link_label": {
-    "message": "RSS link"
+    "message": "RSSのリンク"
   },
   "docs.feed.copy": {
     "message": "リンクをコピー"
@@ -196,101 +196,101 @@
     "message": "コピーしました"
   },
   "docs.feed.copy_failed": {
-    "message": "We couldn't copy it. The link is selected, so copy it yourself."
+    "message": "コピーできませんでした。リンクを選択してあるので、ご自分でコピーできます。"
   },
   "docs.feed.item.read": {
-    "message": "Read the page"
+    "message": "ページを読む"
   },
   "docs.feed.empty.title": {
-    "message": "No pages yet"
+    "message": "まだページがありません"
   },
   "docs.feed.empty.body": {
-    "message": "The first page shows up here, and in your feed reader, the day we publish it."
+    "message": "最初のページは、公開した日にここと、お使いのフィードリーダーに表示されます。"
   },
   "docs.language.current": {
-    "message": "Language: {language}",
+    "message": "言語：{language}",
     "description": "The accessible name of the header and footer language controls; {language} is the language in use"
   },
   "docs.sitemap.title": {
-    "message": "Every page of the Zaions docs"
+    "message": "Zaionsのドキュメントの全ページ"
   },
   "docs.sitemap.meta.description": {
-    "message": "Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice, how we compare and the products we run."
+    "message": "Zaionsのドキュメントの全ページを一つの一覧に。依頼内容、見積もり、マイルストーン、パッケージ、引き渡し、請求書、自社製品まで、言葉を入れて探せます。"
   },
   "docs.sitemap.intro": {
-    "message": "Looking for one answer? Type a word below. The list narrows as you type, and a typo won't stop it."
+    "message": "答えを一つだけお探しですか？下に言葉を入力してください。入力に合わせて一覧が絞られ、打ち間違えても大丈夫です。"
   },
   "docs.sitemap.files.label": {
-    "message": "Files for machines"
+    "message": "機械が読むファイル"
   },
   "docs.sitemap.file.sitemap_xml.label": {
     "message": "sitemap.xml"
   },
   "docs.sitemap.file.sitemap_xml.hint": {
-    "message": "This list, for search engines."
+    "message": "検索エンジン用の、この一覧。"
   },
   "docs.sitemap.file.feed_xml.label": {
     "message": "feed.xml"
   },
   "docs.sitemap.file.feed_xml.hint.with_posts": {
-    "message": "Pages we changed and posts we published, newest first, for a feed reader."
+    "message": "変更したページと公開した記事を新しい順に。フィードリーダー用。"
   },
   "docs.sitemap.file.feed_xml.hint": {
-    "message": "Pages we changed, newest first, for a feed reader."
+    "message": "変更したページを新しい順に。フィードリーダー用。"
   },
   "docs.sitemap.file.llms.label": {
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "The docs in plain text for AI assistants, with a link to every page."
+    "message": "AIアシスタント用の、テキストだけのドキュメント。各ページへのリンク付き。"
   },
   "docs.sitemap.search.label": {
-    "message": "Find a page"
+    "message": "ページを探す"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "Try \"handover\" or \"invoice\""
+    "message": "例：「引き渡し」「請求書」"
   },
   "docs.sitemap.search.count": {
-    "message": "1 page|{count} pages"
+    "message": "{count}ページ"
   },
   "docs.sitemap.search.count_query": {
-    "message": "1 page matches \"{query}\"|{count} pages match \"{query}\""
+    "message": "「{query}」に合うページ：{count}件"
   },
   "docs.sitemap.group.docs": {
-    "message": "How a project runs"
+    "message": "プロジェクトの進み方"
   },
   "docs.sitemap.group.compare": {
     "message": "ほかの方法との比較"
   },
   "docs.sitemap.group.site": {
-    "message": "This site"
+    "message": "このサイト"
   },
   "docs.sitemap.empty.title": {
-    "message": "Nothing matches \"{query}\""
+    "message": "「{query}」に合うものはありません"
   },
   "docs.sitemap.empty.body": {
-    "message": "Try one shorter word. Or clear the search and read the whole list."
+    "message": "もっと短い言葉を一つだけ試すか、検索を消して一覧全体をご覧ください。"
   },
   "docs.sitemap.empty.action": {
-    "message": "Clear the search"
+    "message": "検索を消す"
   },
   "docs.band.title": {
     "message": "Zaionsのほかの製品"
   },
   "docs.band.intro": {
-    "message": "The team behind these docs runs other software too. Open a product, or read why it exists."
+    "message": "このドキュメントを書いたチームは、ほかのソフトウェアも運営しています。製品を開くか、なぜ作ったのかをお読みください。"
   },
   "docs.band.previous": {
     "message": "前へ"
   },
   "docs.band.previous.label": {
-    "message": "Previous product"
+    "message": "前の製品"
   },
   "docs.band.next": {
     "message": "次へ"
   },
   "docs.band.next.label": {
-    "message": "Next product"
+    "message": "次の製品"
   },
   "docs.band.play": {
     "message": "再生"
@@ -299,13 +299,13 @@
     "message": "一時停止"
   },
   "docs.band.visit": {
-    "message": "Visit {name}"
+    "message": "{name}を見る"
   },
   "docs.band.details": {
     "message": "詳細"
   },
   "docs.band.details.label": {
-    "message": "Details about {name}"
+    "message": "{name}の詳細"
   },
   "docs.band.all": {
     "message": "Zaionsの全製品を見る"
@@ -550,11 +550,11 @@
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Expand the dropdown",
+    "message": "メニューを開く",
     "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Collapse the dropdown",
+    "message": "メニューを閉じる",
     "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
@@ -570,34 +570,34 @@
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.SearchBar.noResultsText": {
-    "message": "結果が見つかりません。"
+    "message": "結果がありません"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "「{context}」以外のすべての結果を見る"
+    "message": "「{context}」以外の結果をすべて見る"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "「{context}」のすべての結果を見る"
+    "message": "「{context}」の結果をすべて見る"
   },
   "theme.SearchBar.seeAll": {
-    "message": "すべての結果を見る"
+    "message": "結果をすべて見る"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "検索：{query}",
+    "message": "「{query}」の検索結果",
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "検索したい語句を入力してください。",
+    "message": "ドキュメントを検索",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
-    "message": "すべての場所"
+    "message": "すべて"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "検索数：{count}件",
+    "message": "{count}件のページが見つかりました",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "結果が見つかりません。",
+    "message": "ページが見つかりませんでした",
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {

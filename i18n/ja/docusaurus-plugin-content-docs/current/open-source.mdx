@@ -1,0 +1,53 @@
+---
+title: '開発者のためのオープンソース片付けツール'
+sidebar_label: 'オープンソースのツール'
+description: 'ZaionsチームによるMITライセンスのディスク片付けツール3本。Windows用のwindowsweep、macOS用のmacleanup、Linux用のlinux-cleanupです。'
+slug: /open-source
+sidebar_position: 7
+---
+
+# オープンソースのツール
+
+私たちのツールのうち3本はオープンソースで、OSごとに1本ずつあります。Windows用のwindowsweep、macOS用のmacleanup、Linux用のlinux-cleanupです。開発者のパソコンでキャッシュやビルドの残りが占めているディスク容量を取り戻します。どれもMITライセンスで、公開リポジトリのコードを1行ずつ読めます。windowsweepとmacleanupは、触れる前にすべてのパスを表示します。Linuxでは、linux-cleanupが種類ごとに確認し、`--scan`で先にすべての対象を表示します。
+
+お客さまのための仕事は、公開を頼まれない限りお見せしません。この3本は私たち自身のものです。
+
+<StartProject />
+
+## なぜこのツールがあるのですか？
+
+一般的なクリーナーが知らない場所を片付けるためです。パッケージのキャッシュ、ビルドのキャッシュ、エミュレーターのイメージ、何か月も前に終わったプロジェクトの`node_modules`などです。手作業で片付けるには、自分でパスの一覧を管理し、どれが安全かを覚えておかなければなりません。このツールは、その一覧を代わりに持っています。そして、慎重に動くように設計しています。どれもファイルを削除するツールで、どのREADMEにも、元に戻せない削除がはっきり書かれています。
+
+## Windows：windowsweep
+
+開発用フォルダを知っている、Windows 10（1809以降）とWindows 11のための片付けツールです。`npx windowsweep`でインストールせずに動き、個人フォルダには決して触れず、ジャンクション（ディスクの別の場所を指すフォルダのショートカット）もたどりません。直近100日に使ったキャッシュは標準で残します。まず`npx windowsweep --scan`を実行してください。何も削除しません。コマンドライン版は、ネットワークに一切接続しません。
+
+Windows用のデスクトップアプリもあります。同じエンジンを操作するウィンドウで、`.exe`と`.msi`のインストーラーで公開しています。
+
+制限が2つあります。
+
+インストーラーには有料のコード署名証明書を使っていないので、初めて実行するときにWindows SmartScreenの警告が出ます。どのリリースにも、アプリの更新機能が確認する署名と、SHA-256チェックサム（ファイルが変わっていないことを示す指紋）が付いています。また、コマンドライン版と違い、デスクトップ版は使用状況とクラッシュの報告を送信し、オフにするスイッチはありません。ファイルのパス、フォルダ名、ユーザー名など、決して送らないものはREADMEに書いてあります。
+
+[リポジトリとREADME](https://github.com/aoneahsan/windowsweep#readme) · [リリース](https://github.com/aoneahsan/windowsweep/releases)
+
+## macOS：macleanup
+
+macOS 11 Big Sur以降のための片付けツールです。Apple SiliconとIntelに対応し、開発用キャッシュから使っていないアプリまで28のセクションがあります。標準では、削除するセクションは必ず先に確認し、`--dry-run`はディスクに一切触れません。ツール全体が読みやすい2つのファイルなので、実行する前に中身を確かめられます。利用データの送信はなく、更新の確認を頼んだとき以外はネットワークにも接続しません。ゴミ箱を空にするなど、完全に削除するセクションもあり、READMEにすべて印を付けています。
+
+[リポジトリとREADME](https://github.com/aoneahsan/macleanup#readme)
+
+## Linux：linux-cleanup
+
+LinuxのためのBash製の片付けツールで、WSL2（Windowsの中でLinuxを動かすWindows Subsystem for Linux）にも対応しています。`npx linux-cleanup`で動きます。標準では100日より長く使っていないファイルだけを削除し、個人フォルダの中では動かず、ネットワークにも接続しません。削除は完全で、元に戻せません。まず`npx linux-cleanup --scan`を実行してください。取り戻せる容量を表示し、何も削除しません。
+
+[リポジトリとREADME](https://github.com/aoneahsan/linux-cleanup#readme)
+
+## 仕事の仕方について何がわかりますか？
+
+お客さまのための仕事でも、同じ習慣を守っています。windowsweepのリポジトリは変更のたびにチェックを実行していて、[チェックの履歴](https://github.com/aoneahsan/windowsweep/actions)を開けば、何が動き、合格したかどうかがわかります。Windowsアプリも公開中で、現在、私たちの唯一のデスクトップアプリです。ご自身のデスクトップアプリやコマンドラインツールが必要なら、進め方はほかのプロジェクトと同じ4ステップで、依頼内容ごとに書面の見積もりをお作りします。
+
+[zaions.comのデスクトップアプリ](https://zaions.com/services/desktop-apps)
+
+**次へ：**[よくある質問](./faq.mdx)。依頼の前によく聞かれることへの短い答え。
+
+<StartProject />
