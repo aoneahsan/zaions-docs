@@ -1,0 +1,81 @@
+---
+title: Herramientas de limpieza de código abierto para desarrolladores
+sidebar_label: Herramientas de código abierto
+description: 'Tres herramientas de limpieza de disco con licencia MIT, hechas por el equipo de Zaions: windowsweep para Windows, macleanup para macOS y linux-cleanup para Linux.'
+slug: /open-source
+sidebar_position: 7
+---
+
+# Herramientas de código abierto
+
+Tres de nuestras herramientas son de código abierto, una por sistema operativo: windowsweep para Windows, macleanup para macOS
+y linux-cleanup para Linux. Cada una recupera el espacio de disco que la computadora de un desarrollador pierde en cachés y restos de
+compilación, y cada una tiene licencia MIT en un repositorio público que puede leer línea por línea. Tanto windowsweep como
+macleanup nombran cada ruta antes de tocarla. En Linux, linux-cleanup pregunta antes de cada categoría, y
+`--scan` muestra primero todo lo que borraría.
+
+El trabajo de los clientes es privado, salvo que el cliente nos pida mostrarlo. Estas tres son nuestras.
+
+<StartProject />
+
+## ¿Por qué existen estas herramientas?
+
+Para vaciar los lugares que un limpiador del sistema no conoce: cachés de paquetes, cachés de compilación, imágenes de emuladores,
+el `node_modules` de un proyecto que terminó hace meses. Hacerlo a mano exige llevar su propia lista de
+rutas y recordar cuáles son seguras. Estas herramientas llevan esa lista, y son cuidadosas por diseño: cada
+una borra archivos, y cada README dice con claridad qué borrados no se pueden deshacer.
+
+## Para Windows: windowsweep
+
+Una herramienta de limpieza para Windows 10 (1809 y posteriores) y Windows 11 que entiende las carpetas de desarrollo. Se ejecuta sin
+instalar nada con `npx windowsweep`, se niega por completo a tocar carpetas personales, nunca sigue un junction (un acceso directo de carpeta que apunta a otro lugar del
+disco) y, de forma predeterminada,
+conserva toda caché que haya usado en los últimos 100 días. Empiece con `npx windowsweep --scan`, que no borra nada.
+La herramienta de línea de comandos no hace ninguna llamada de red.
+
+También existe como aplicación de escritorio para Windows: una ventana que maneja el mismo motor, publicada con instaladores `.exe` y
+`.msi`.
+
+Dos límites.
+
+El instalador no está firmado con un certificado de firma de código de pago, así que SmartScreen de Windows avisa la primera vez
+que se ejecuta; cada versión lleva una firma que comprueba el propio actualizador de la aplicación, además de una suma SHA-256, una
+huella del archivo que demuestra que no ha cambiado. Y a diferencia de
+la línea de comandos, la ventana envía informes de uso y de fallos, sin un interruptor para desactivarlos; su README enumera
+lo que nunca se envía, incluidas las rutas de archivos, los nombres de carpetas y su nombre de usuario.
+
+[Repositorio y README](https://github.com/aoneahsan/windowsweep#readme) ·
+[Versiones](https://github.com/aoneahsan/windowsweep/releases)
+
+## Para macOS: macleanup
+
+Una herramienta de limpieza para macOS 11 Big Sur o posterior, en Apple Silicon e Intel, con 28 secciones que van de las cachés de
+desarrollo a las aplicaciones sin usar. De forma predeterminada, cada sección que borra pregunta antes, y `--dry-run` nunca toca el
+disco. Toda la herramienta son dos archivos legibles que puede revisar antes de ejecutarla. Sin telemetría y sin llamadas
+de red, salvo que le pida buscar una actualización. Algunas secciones borran de forma permanente, entre ellas vaciar la
+Papelera, y el README marca cada una.
+
+[Repositorio y README](https://github.com/aoneahsan/macleanup#readme)
+
+## Para Linux: linux-cleanup
+
+Una herramienta de limpieza en Bash para Linux, incluido WSL2 (Windows Subsystem for Linux, que ejecuta Linux dentro de
+Windows). Se ejecuta con `npx linux-cleanup`. De forma predeterminada borra solo archivos
+sin uso desde hace más de 100 días, se niega a trabajar dentro de sus carpetas personales y no hace llamadas de red de ningún
+tipo. El borrado es permanente. No se puede deshacer, así que empiece con `npx linux-cleanup --scan`, que muestra lo que
+recuperaría y no borra nada.
+
+[Repositorio y README](https://github.com/aoneahsan/linux-cleanup#readme)
+
+## ¿Qué muestran de nuestra forma de trabajar?
+
+Los mismos hábitos están en el trabajo para clientes. El repositorio de windowsweep ejecuta sus comprobaciones con cada cambio, y usted
+puede abrir [el historial de comprobaciones](https://github.com/aoneahsan/windowsweep/actions) para ver qué se ejecutó y si
+pasó. Su aplicación para Windows está publicada. Hoy es nuestra única aplicación de escritorio. Si necesita una aplicación de escritorio o una herramienta de línea de
+comandos propia, pasa por los mismos cuatro pasos que cualquier proyecto, y su brief recibe su propio presupuesto escrito.
+
+[Aplicaciones de escritorio en zaions.com](https://zaions.com/services/desktop-apps)
+
+**Siguiente:** [Preguntas](./faq.mdx): respuestas cortas a lo que preguntan antes de contratarnos.
+
+<StartProject />

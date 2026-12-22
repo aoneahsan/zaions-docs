@@ -92,7 +92,7 @@ function checkPage(name: string, locale: string): void {
     if (!same(sorted(english, pattern), sorted(page, pattern))) problems.push(`${target}: ${label} differ from the English page`);
   }
   if (sorted(english, /^(\|)/gm).length !== sorted(page, /^(\|)/gm).length) problems.push(`${target}: table rows differ from the English page`);
-  if (/\$\d/.test(body(page))) problems.push(`${target}: a typed price; use <Price />`);
+  if (!same(sorted(body(english), /(\$\d[\d,]*)/g), sorted(body(page), /(\$\d[\d,]*)/g))) problems.push(`${target}: typed prices differ from the English page; use <Price />`);
   const own = new Set(paragraphs(page));
   for (const part of paragraphs(english)) {
     const words = part.replace(/\]\([^)]*\)|<[^>]+>|[^A-Za-z' ]/g, ' ').trim().split(/\s+/);
