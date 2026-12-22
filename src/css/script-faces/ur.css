@@ -12,3 +12,11 @@ h1, h2, h3, .navbar__title, .markdown h1:first-child { letter-spacing: 0; }
 .markdown h1:first-child, .menu__link, .button { line-height: var(--ifm-heading-line-height); }
 /* A Nastaliq title rises above its line; give it room under the breadcrumb and the page's contents button. */
 .theme-doc-breadcrumbs, .theme-doc-toc-mobile { margin-bottom: 1.5rem; }
+
+/* The sidebar clips a label to its own box, which cut tall words at the top and the side: پیکیجز. Labels here are short, so they wrap freely. */
+.menu__link [class*='LinkLabel'],
+.menu__link [class*='linkLabel'] {
+  display: block;
+  overflow: visible;
+}
+.menu__link { padding-block: 0.7em 0.2em; }

@@ -4,6 +4,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import faqSchemaPlugin from './src/plugins/faq-schema';
+import noGlobalHighlighter from './src/plugins/no-global-highlighter';
 import rehypeTableLabels from './src/plugins/rehype-table-labels';
 import rehypeZaionsLinks from './src/plugins/rehype-zaions-links';
 import {resetSearchLanguage} from './src/plugins/search-per-language';
@@ -26,6 +27,16 @@ const WORDS = JSON.parse(readFileSync(fileURLToPath(new URL(`./i18n/${LOCALE.cod
 const TAGLINE =
   'How a Zaions project runs, step by step: writing the brief, the written estimate, milestone links, the packages, the handover and paying an invoice.';
 const HAS_SCRIPT_FACE = existsSync(fileURLToPath(new URL(SCRIPT_FACE, import.meta.url)));
+
+/**
+ * The site's two self-hosted OFL faces (static/fonts, licences beside them). They are declared in the head, not in
+ * custom.css: the bundler gives a stylesheet's font a second address, so the preloaded file was fetched twice and the
+ * page was laid out again when the late copy arrived.
+ */
+const FACES = [
+  {family: 'Mona Sans', file: 'MonaSans-wdth-wght', range: 'font-weight:200 900;font-stretch:75% 125%'},
+  {family: 'Atkinson Hyperlegible Next', file: 'AtkinsonHyperlegibleNext-wght', range: 'font-weight:200 800'},
+];
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with
@@ -86,15 +97,14 @@ const config: Config = {
       tagName: 'link',
       attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Zaions docs', href: `${SITE_URL}${LOCALE.code === DEFAULT_LOCALE ? '' : `/${LOCALE.code}`}/feed.xml`},
     },
-    {
+    ...FACES.map(({file}) => ({
       tagName: 'link',
-      attributes: {
-        rel: 'preload',
-        href: '/fonts/AtkinsonHyperlegibleNext-wght.ttf',
-        as: 'font',
-        type: 'font/ttf',
-        crossorigin: 'anonymous',
-      },
+      attributes: {rel: 'preload', href: `/fonts/${file}.woff2`, as: 'font', type: 'font/woff2', crossorigin: 'anonymous'},
+    })),
+    {
+      tagName: 'style',
+      attributes: {},
+      innerHTML: FACES.map(({family, file, range}) => `@font-face{font-family:'${family}';src:url('/fonts/${file}.woff2') format('woff2');${range};font-style:normal;font-display:swap}`).join(''),
     },
   ],
 
@@ -192,6 +202,7 @@ const config: Config = {
 
   plugins: [
     faqSchemaPlugin,
+    noGlobalHighlighter,
     // Search Console still requests /PACKAGES/ (zaions-docs#1).
     // Search Console still requests /PACKAGES/; the generated tag pages were retired (zaions-docs#1).
     ['@docusaurus/plugin-client-redirects', {
@@ -308,7 +319,6 @@ const config: Config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
-      additionalLanguages: ['bash'],
     },
   } satisfies Preset.ThemeConfig,
 };

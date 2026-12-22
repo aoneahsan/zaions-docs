@@ -4,7 +4,7 @@
  * mapped onto Infima variables. Components read the --z-* names, never a literal colour.
  */
 
-/* Self-hosted OFL faces (static/fonts, licences beside them). */
+/* The two self-hosted Latin faces are declared in the page head (docusaurus.config.ts `FACES`). */
 .zaions-ecosystem { background: var(--z-ink); color: var(--z-bg); padding-block: clamp(3rem, 7vw, 6rem); }
 .zaions-ecosystem .container { max-width: 1200px; }
 .zaions-ecosystem__head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; }
@@ -19,25 +19,8 @@
 .zaions-ecosystem__card h3 { margin: .9rem 0 .35rem; font-size: 1.05rem; }
 .zaions-ecosystem__card p { margin: 0 0 1rem; flex: 1; }
 .zaions-ecosystem__links { display: flex; flex-wrap: wrap; column-gap: 1rem; }
-.zaions-ecosystem__links a { display: inline-flex; align-items: center; min-height: var(--z-tap); }
+.zaions-ecosystem__links a { display: inline-flex; align-items: center; min-width: var(--z-tap); min-height: var(--z-tap); }
 .zaions-ecosystem__all { display: inline-flex; align-items: center; min-height: var(--z-tap); color: inherit; }
-
-@font-face {
-  font-family: 'Mona Sans';
-  src: url('/fonts/MonaSans-wdth-wght.ttf') format('truetype');
-  font-weight: 200 900;
-  font-stretch: 75% 125%;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Atkinson Hyperlegible Next';
-  src: url('/fonts/AtkinsonHyperlegibleNext-wght.ttf') format('truetype');
-  font-weight: 200 800;
-  font-style: normal;
-  font-display: swap;
-}
 
 /* ---------- tokens: light (default) ---------- */
 :root {
@@ -177,8 +160,19 @@ h3,
 
 .markdown > p,
 .markdown > ul,
-.markdown > ol {
-  max-width: 44rem;
+.markdown > ol,
+.markdown :is(blockquote, details, [class*='admonition']) p {
+  /* At most 80 characters a line, in the text's own size: the face runs 0.42em a character. */
+  max-width: min(44rem, 32em);
+}
+
+/* A table cell that is only a link is a target of its own. */
+@media (pointer: coarse) {
+  .markdown td > a:only-child {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--z-tap);
+  }
 }
 
 .markdown code {
@@ -209,67 +203,121 @@ h3,
  * header (data-label, added at build time by src/plugins/rehype-table-labels.ts). The header row stays in
  * the DOM, visually hidden, and the explicit ARIA roles keep the table semantics for screen readers.
  */
-@media (max-width: 640px) {
-  .markdown table.z-table,
-  .markdown table.z-table tbody,
-  .markdown table.z-table tr,
-  .markdown table.z-table td {
-    display: block;
-    width: 100%;
-  }
+.markdown table.z-table,
+.markdown table.z-table tbody,
+.markdown table.z-table tr,
+.markdown table.z-table td {
+  display: block;
+  width: 100%;
+}
 
+.markdown table.z-table {
+  overflow: visible;
+  border: 0;
+  font-size: 1em;
+}
+
+.markdown table.z-table thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.markdown table.z-table tr {
+  margin: 0 0 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--z-line);
+  border-radius: var(--z-radius-card);
+  background: var(--z-raised);
+}
+
+.markdown table.z-table tr:nth-child(2n) {
+  background: var(--z-raised);
+}
+
+.markdown table.z-table td {
+  border: 0;
+  padding: 0.4rem 0;
+  overflow-wrap: anywhere;
+}
+
+.markdown table.z-table td + td {
+  border-top: 1px solid var(--z-line);
+}
+
+.markdown table.z-table td:first-child {
+  font-family: var(--z-font-display);
+  font-weight: 700;
+}
+
+.markdown table.z-table td[data-label]::before {
+  display: block;
+  content: attr(data-label);
+  content: attr(data-label) / '';
+  margin-bottom: 0.15rem;
+  color: var(--z-muted);
+  font-family: var(--z-font-display);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 641px) {
   .markdown table.z-table {
-    overflow: visible;
-    border: 0;
-    font-size: 1em;
+    display: block;
+    max-width: 50rem;
+    overflow: auto;
+    font-size: 0.95em;
   }
 
   .markdown table.z-table thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+  }
+
+  .markdown table.z-table tbody {
+    display: table-row-group;
+    width: auto;
   }
 
   .markdown table.z-table tr {
-    margin: 0 0 0.75rem;
-    padding: 0.75rem 1rem;
-    border: 1px solid var(--z-line);
-    border-radius: var(--z-radius-card);
-    background: var(--z-raised);
+    display: table-row;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-top: var(--ifm-table-border-width) solid var(--ifm-table-border-color);
+    border-radius: 0;
+    background: var(--ifm-table-background);
   }
 
   .markdown table.z-table tr:nth-child(2n) {
-    background: var(--z-raised);
+    background: var(--ifm-table-stripe-background);
   }
 
-  .markdown table.z-table td {
-    border: 0;
-    padding: 0.4rem 0;
-    overflow-wrap: anywhere;
-  }
-
+  .markdown table.z-table td,
   .markdown table.z-table td + td {
-    border-top: 1px solid var(--z-line);
+    display: table-cell;
+    width: auto;
+    border: var(--ifm-table-border-width) solid var(--ifm-table-border-color);
+    padding: var(--ifm-table-cell-padding);
+    overflow-wrap: normal;
   }
 
   .markdown table.z-table td:first-child {
-    font-family: var(--z-font-display);
-    font-weight: 700;
+    font-family: inherit;
+    font-weight: inherit;
   }
 
   .markdown table.z-table td[data-label]::before {
-    display: block;
-    content: attr(data-label);
-    content: attr(data-label) / '';
-    margin-bottom: 0.15rem;
-    color: var(--z-muted);
-    font-family: var(--z-font-display);
-    font-size: 0.8125rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
+    content: none;
   }
 }
 
@@ -329,14 +377,38 @@ h3,
   display: inline-flex;
   align-items: center;
   min-height: var(--z-tap);
-  margin-inline-start: 0.5rem;
-  padding: 0.5rem 1rem;
+  /* The narrowest phones: a long label takes two lines instead of pushing the bar's controls together. */
+  max-width: 6.25rem;
+  margin-inline-start: 0.25rem;
+  padding: 0.25rem 0.6rem;
   border-radius: var(--z-radius-control);
   background: var(--z-accent);
   color: var(--z-on-accent);
   font-family: var(--z-font-display);
   font-weight: 640;
-  white-space: nowrap;
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  text-align: center;
+  white-space: normal;
+}
+
+@media (min-width: 381px) {
+  .navbar__items .navbar-cta {
+    max-width: none;
+    margin-inline-start: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9375rem;
+    line-height: inherit;
+    text-align: start;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 997px) {
+  .navbar__items .navbar-cta {
+    padding: 0.5rem 1rem;
+    font-size: inherit;
+  }
 }
 
 .navbar__items .navbar-cta:hover {
@@ -354,6 +426,14 @@ h3,
   display: none;
 }
 
+/* Infima's own buttons stop at 37px. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--z-tap);
+}
+
 .navbar__toggle,
 .clean-btn[class*='toggleButton'] {
   min-width: var(--z-tap);
@@ -366,33 +446,34 @@ h3,
     position: static;
     padding: 0;
   }
-
-  .navbar__items .navbar-cta {
-    padding: 0.5rem 0.75rem;
-    font-size: 0.9375rem;
-  }
 }
 
-@media (max-width: 400px) {
-  .navbar__brand .navbar__title {
-    display: none;
-  }
+.navbar {
+  padding-inline: 0.5rem;
+}
 
+/* The mark alone on a phone: it keeps its width and a full target. */
+.navbar__brand {
+  flex: none;
+  min-width: var(--z-tap);
+  min-height: var(--z-tap);
+}
+
+.navbar__brand .navbar__title {
+  display: none;
+}
+
+.navbar__search-input {
+  height: var(--z-tap);
+}
+
+@media (min-width: 401px) {
   .navbar {
-    padding-inline: 0.5rem;
+    padding-inline: var(--ifm-navbar-padding-horizontal);
   }
-}
 
-/* The narrowest phones: a long label takes two lines instead of pushing the bar's controls together. */
-@media (max-width: 380px) {
-  .navbar__items .navbar-cta {
-    max-width: 6.25rem;
-    margin-inline-start: 0.25rem;
-    padding: 0.25rem 0.6rem;
-    font-size: 0.8125rem;
-    line-height: 1.25;
-    text-align: center;
-    white-space: normal;
+  .navbar__brand .navbar__title {
+    display: inline;
   }
 }
 
@@ -409,10 +490,20 @@ h3,
   box-shadow: inset 3px 0 0 var(--z-accent);
 }
 
+.breadcrumbs__item {
+  vertical-align: middle;
+}
+
 .breadcrumbs__link {
+  min-width: var(--z-tap);
+  justify-content: center;
   min-height: var(--z-tap);
   display: inline-flex;
   align-items: center;
+}
+
+button.clean-btn[class*='tocCollapsibleButton'] {
+  min-height: var(--z-tap);
 }
 
 .pagination-nav__link {
@@ -448,6 +539,7 @@ h3,
   align-items: center;
   /* A long label (Russian) wraps inside its column; without this it widened the whole page on a phone. */
   max-width: 100%;
+  min-width: var(--z-tap);
   min-height: var(--z-tap);
   line-height: 1.5;
 }

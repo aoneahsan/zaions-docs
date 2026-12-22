@@ -36,8 +36,8 @@ each page's last git commit for its "Page updated" date, so it needs at least on
 <a id="deploy"></a>
 ## 🚢 Deploy&nbsp;[#](#deploy)
 
-Every push to `main` runs `.github/workflows/deploy-pages.yml`: type-check, build, then publish to GitHub
-Pages. `static/CNAME` pins the domain `docs.zaions.com`.
+Published by hand: `yarn build` checks the ten languages, builds them and runs the SEO contract, then the contents
+of `build/` go onto the `gh-pages` branch, which GitHub Pages serves. `static/CNAME` pins the domain `docs.zaions.com`.
 
 <a id="license"></a>
 ## 📄 License&nbsp;[#](#license)

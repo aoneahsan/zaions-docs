@@ -4,7 +4,7 @@
  "checklist": "1.0.0",
  "runs": {
   "docs-live": {
-   "verdict": "GATE SEO: FAIL (1 open, 0 waived, 3 not run, 10 waiting on consoles)",
+   "verdict": "GATE SEO: FAIL (1 open, 0 waived, 0 not run, 10 waiting on consoles)",
    "pages": 460,
    "of": 460,
    "results": [
@@ -83,6 +83,344 @@
     {
      "id": "SEO-13",
      "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-14",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-15",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-16",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-17",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-18",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-19",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-20",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-21",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-22",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-23",
+     "severity": "blocker",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "SEO-24",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-25",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-26",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-27",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-28",
+     "severity": "major",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "SEO-29",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-30",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-31",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-32",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-33",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-34",
+     "severity": "major",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://docs.zaions.com/",
+       "measured": "TBT 231",
+       "expected": "LCP 2.5 s, TBT 200 ms"
+      }
+     ]
+    },
+    {
+     "id": "SEO-35",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-36",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "SEO-37",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-38",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-01",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-02",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-03",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-04",
+     "severity": "major",
+     "status": "na",
+     "why": "aoneahsan.com only"
+    },
+    {
+     "id": "BL-05",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-06",
+     "severity": "minor",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "BL-07",
+     "severity": "minor",
+     "status": "na",
+     "why": "no posts"
+    },
+    {
+     "id": "BL-08",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-09",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-10",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-11",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-12",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-13",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-14",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-15",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-16",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    }
+   ]
+  },
+  "docs-build": {
+   "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 6 not run, 10 waiting on consoles)",
+   "pages": 460,
+   "of": 460,
+   "results": [
+    {
+     "id": "SEO-01",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-02",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-03",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-04",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-05",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-06",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-07",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-08",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-09",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-10",
+     "severity": "blocker",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-11",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-12",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-13",
+     "severity": "major",
      "status": "unmeasured",
      "why": "run with --live --lighthouse"
     },
@@ -131,55 +469,8 @@
     {
      "id": "SEO-21",
      "severity": "major",
-     "status": "fail",
-     "count": 9,
-     "evidence": [
-      {
-       "url": "https://docs.zaions.com/zh-Hans/sitemap/",
-       "measured": "links https://docs.zaions.com/zh-Hans/sitemap.xml: 404",
-       "expected": "200"
-      },
-      {
-       "url": "https://docs.zaions.com/hi/sitemap/",
-       "measured": "links https://docs.zaions.com/hi/sitemap.xml: 404",
-       "expected": "200"
-      },
-      {
-       "url": "https://docs.zaions.com/es/sitemap/",
-       "measured": "links https://docs.zaions.com/es/sitemap.xml: 404",
-       "expected": "200"
-      },
-      {
-       "url": "https://docs.zaions.com/ar/sitemap/",
-       "measured": "links https://docs.zaions.com/ar/sitemap.xml: 404",
-       "expected": "200"
-      },
-      {
-       "url": "https://docs.zaions.com/fr/sitemap/",
-       "measured": "links https://docs.zaions.com/fr/sitemap.xml: 404",
-       "expected": "200"
-      },
-      {
-       "url": "https://docs.zaions.com/pt-BR/sitemap/",
-       "measured": "links https://docs.zaions.com/pt-BR/sitemap.xml: 404",
-       "expected": "200"
-      },
-      {
-       "url": "https://docs.zaions.com/ru/sitemap/",
-       "measured": "links https://docs.zaions.com/ru/sitemap.xml: 404",
-       "expected": "200"
-      },
-      {
-       "url": "https://docs.zaions.com/ja/sitemap/",
-       "measured": "links https://docs.zaions.com/ja/sitemap.xml: 404",
-       "expected": "200"
-      },
-      {
-       "url": "https://docs.zaions.com/ur/sitemap/",
-       "measured": "links https://docs.zaions.com/ur/sitemap.xml: 404",
-       "expected": "200"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-22",
@@ -274,8 +565,8 @@
     {
      "id": "SEO-37",
      "severity": "major",
-     "status": "pass",
-     "count": 0
+     "status": "unmeasured",
+     "why": "runs after the deploy"
     },
     {
      "id": "SEO-38",

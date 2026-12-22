@@ -49,9 +49,14 @@
   text-decoration: none;
 }
 
-@media (max-width: 420px) {
+.primary,
+.secondary {
+  flex: 1 1 100%;
+}
+
+@media (min-width: 421px) {
   .primary,
   .secondary {
-    flex: 1 1 100%;
+    flex: 0 1 auto;
   }
 }

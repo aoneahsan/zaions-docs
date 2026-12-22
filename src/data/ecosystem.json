@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "c9741fb",
+  "sourceCommit": "e539a73",
   "vendored": "2026-12-20",
   "currentProductId": "zaions-portfolio",
   "products": [
@@ -201,7 +201,7 @@
       "visitName": "windowsweep",
       "mainOrder": 8,
       "liveUrl": "https://windowsweep.aoneahsan.com",
-      "docsUrl": "",
+      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "logo": "/ecosystem/windowsweep.svg",
       "facts": [
         {
@@ -461,7 +461,7 @@
       "visitName": "macleanup",
       "mainOrder": 18,
       "liveUrl": "https://macleanup.aoneahsan.com",
-      "docsUrl": "",
+      "docsUrl": "https://macleanup-docs.aoneahsan.com",
       "logo": "/ecosystem/macleanup.svg",
       "facts": [
         {
