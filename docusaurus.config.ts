@@ -1,16 +1,29 @@
-import {existsSync, readdirSync} from 'node:fs';
+import {existsSync, readFileSync, readdirSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import faqSchemaPlugin from './src/plugins/faq-schema';
 import rehypeTableLabels from './src/plugins/rehype-table-labels';
+import rehypeZaionsLinks from './src/plugins/rehype-zaions-links';
 import {BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE} from './src/data/blog';
-import {agency, companyEmail} from './src/data/site';
+import {DEFAULT_LOCALE, LOCALES, builtLocales, localeInfo, zaionsHref} from './src/data/locales';
+import {agencyIn, companyEmail} from './src/data/site';
 import {OTHER_PLATFORMS} from './src/data/platforms';
 
 // Public site. Nothing here may carry a secret, a private repository or an internal tool name.
 const SITE_URL = 'https://docs.zaions.com';
+
+/** Docusaurus loads this file once per language and names it here: its links, script font and search follow it. */
+const LOCALE = localeInfo(process.env.DOCUSAURUS_CURRENT_LOCALE ?? DEFAULT_LOCALE);
+const BUILT = builtLocales(process.env.DOCS_LOCALES);
+const agency = agencyIn(LOCALE.code);
+const SCRIPT_FACE = `./src/css/script-faces/${LOCALE.code}.css`;
+/** The language's code.json also holds the site's own name and tagline, which Docusaurus does not translate itself. */
+const WORDS = JSON.parse(readFileSync(fileURLToPath(new URL(`./i18n/${LOCALE.code}/code.json`, import.meta.url)), 'utf8')) as Record<string, {message: string} | undefined>;
+const TAGLINE =
+  'How a Zaions project runs, step by step: writing the brief, the written estimate, milestone links, the packages, the handover and paying an invoice.';
+const HAS_SCRIPT_FACE = existsSync(fileURLToPath(new URL(SCRIPT_FACE, import.meta.url)));
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with
@@ -21,9 +34,8 @@ const BLOG_DIR = fileURLToPath(new URL('./blog', import.meta.url));
 const HAS_POSTS = existsSync(BLOG_DIR) && readdirSync(BLOG_DIR).some((name) => name.endsWith('.md') || name.endsWith('.mdx'));
 
 const config: Config = {
-  title: 'Zaions docs',
-  tagline:
-    'How a Zaions project runs, step by step: writing the brief, the written estimate, milestone links, the packages, the handover and paying an invoice.',
+  title: WORDS['docs.site.title']?.message ?? 'Zaions docs',
+  tagline: WORDS['docs.site.tagline']?.message ?? TAGLINE,
   favicon: 'favicon.ico',
 
   future: {
@@ -52,13 +64,16 @@ const config: Config = {
     },
   },
 
-  // English only today; the i18n config is in place so a second locale is one folder away.
+  // The ten languages, their direction and their names: src/data/locales.ts.
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
-    localeConfigs: {
-      en: {htmlLang: 'en-US', label: 'English'},
-    },
+    defaultLocale: DEFAULT_LOCALE,
+    locales: BUILT,
+    localeConfigs: Object.fromEntries(
+      LOCALES.map((locale) => [
+        locale.code,
+        {label: locale.name, direction: locale.dir, htmlLang: locale.code},
+      ]),
+    ),
   },
 
   headTags: [
@@ -67,7 +82,7 @@ const config: Config = {
     // The site's own RSS feed (src/plugins/site-pages.ts), so readers and crawlers find it from any page.
     {
       tagName: 'link',
-      attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Zaions docs', href: `${SITE_URL}/feed.xml`},
+      attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Zaions docs', href: `${SITE_URL}${LOCALE.code === DEFAULT_LOCALE ? '' : `/${LOCALE.code}`}/feed.xml`},
     },
     {
       tagName: 'link',
@@ -90,7 +105,7 @@ const config: Config = {
           sidebarPath: './sidebars.ts',
           breadcrumbs: true,
           // Labels table cells with their column header, so phones can show each row as a card.
-          rehypePlugins: [rehypeTableLabels],
+          rehypePlugins: [rehypeTableLabels, [rehypeZaionsLinks, {locale: LOCALE.code}]],
           showLastUpdateTime: true,
           showLastUpdateAuthor: false,
           // `exclude` replaces the defaults, so they are restated. Internal records never publish.
@@ -134,7 +149,7 @@ const config: Config = {
         },
         pages: false,
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', ...(HAS_SCRIPT_FACE ? [SCRIPT_FACE] : [])],
         },
         sitemap: {
           lastmod: 'date',
@@ -142,7 +157,7 @@ const config: Config = {
           priority: null,
           // The blog's tag, author, archive and later list pages only repeat its posts; each post is listed once.
           // Slashed forms too: under `trailingSlash: true` routes end in `/`.
-          ignorePatterns: ['/search', '/search/', '/search/**', '/tags/**', '/blog/tags/**', '/blog/authors/**', '/blog/archive', '/blog/archive/', '/blog/page/**'],
+          ignorePatterns: ['/search', '/search/', '/search/**', ...BUILT.map((locale) => `/${locale}/search/**`), '/tags/**', '/blog/tags/**', '/blog/authors/**', '/blog/archive', '/blog/archive/', '/blog/page/**'],
           filename: 'sitemap.xml',
           // Every URL dated: a doc by its git date, /sitemap and /feed by the newest doc (src/plugins/site-pages.ts).
           createSitemapItems: async ({defaultCreateSitemapItems, ...params}) =>
@@ -164,7 +179,7 @@ const config: Config = {
         blogRouteBasePath: BLOG_PATH,
         indexPages: false,
         docsRouteBasePath: '/',
-        language: ['en'],
+        language: [...LOCALE.search],
         highlightSearchTermsOnTargetPage: true,
         searchResultLimits: 10,
         searchResultContextMaxLength: 60,
@@ -222,11 +237,12 @@ const config: Config = {
           label: 'Get Zaions',
           position: 'right',
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: platform.href})),
+            ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: zaionsHref(platform.href, LOCALE.code)})),
             {label: 'All apps', to: '/apps'},
           ],
         },
         {type: 'search', position: 'right'},
+        {type: 'localeDropdown', position: 'right'},
         {
           href: agency.startProject,
           label: 'Start a project',
@@ -241,7 +257,7 @@ const config: Config = {
         {
           title: 'Get Zaions',
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: platform.href})),
+            ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: zaionsHref(platform.href, LOCALE.code)})),
             {label: 'All apps', to: '/apps'},
           ],
         },
@@ -280,7 +296,8 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} Zaions · Zaions — developed with love by the Zaions team`,
+      // `{year}` is filled in by src/theme/Footer/Copyright, so the translations never carry a year.
+      copyright: '© {year} Zaions · Zaions — developed with love by the Zaions team',
     },
     tableOfContents: {
       minHeadingLevel: 2,

@@ -5,6 +5,7 @@ import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import Layout from '@theme-original/DocItem/Layout';
 import type LayoutType from '@theme/DocItem/Layout';
 import type {WrapperProps} from '@docusaurus/types';
+import {withoutLocale} from '@site/src/data/locales';
 import {agency} from '@site/src/data/site';
 
 type Props = WrapperProps<typeof LayoutType>;
@@ -12,7 +13,7 @@ type Props = WrapperProps<typeof LayoutType>;
 /**
  * The publisher and author of every page: the agency, referenced by its zaions.com id, and its founder with the
  * profiles aoneahsan.com publishes, so every site names the same people (zaions-docs#1, AEO 2). Values match
- * projects-finalization-record/ecosystem/owner-profile.json.
+ * the owner's own profile record.
  */
 const organization = {
   '@type': 'Organization',
@@ -47,13 +48,14 @@ const organization = {
  */
 export default function LayoutWrapper(props: Props): ReactNode {
   const {metadata, frontMatter} = useDoc();
-  const {siteConfig} = useDocusaurusContext();
+  const {siteConfig, i18n} = useDocusaurusContext();
   const url = `${siteConfig.url}${metadata.permalink}`;
-  const isHome = metadata.permalink === '/';
+  const isHome = withoutLocale(metadata.permalink) === '/';
   const dateModified = metadata.lastUpdatedAt
     ? new Date(metadata.lastUpdatedAt).toISOString()
     : undefined;
   const title = frontMatter.title ?? metadata.title;
+  const inLanguage = i18n.localeConfigs[i18n.currentLocale]?.htmlLang ?? i18n.currentLocale;
 
   const node = isHome
     ? {
@@ -62,6 +64,7 @@ export default function LayoutWrapper(props: Props): ReactNode {
         description: metadata.description,
         url,
         mainEntityOfPage: url,
+        inLanguage,
         ...(dateModified ? {dateModified} : {}),
         author: {'@id': agency.organizationId},
         publisher: {'@id': agency.organizationId},
@@ -72,6 +75,7 @@ export default function LayoutWrapper(props: Props): ReactNode {
         description: metadata.description,
         url,
         mainEntityOfPage: url,
+        inLanguage,
         ...(dateModified ? {dateModified} : {}),
         author: {'@id': agency.organizationId},
         publisher: {'@id': agency.organizationId},

@@ -1,3 +1,5 @@
+import {DEFAULT_LOCALE, localeInfo, zaionsHref} from './locales';
+
 /**
  * Every changeable figure the docs quote lives here, once.
  *
@@ -22,7 +24,7 @@ export const companyEmail = 'hi@zaions.com';
 /** Products Zaions built and still runs. Rendered as a floor, e.g. "15+". */
 export const productCount = 15;
 
-/** Agency URLs the docs link to. */
+/** Agency URLs the docs link to, in English. */
 export const agency = {
   home: 'https://zaions.com',
   startProject: 'https://zaions.com/start-a-project',
@@ -35,17 +37,28 @@ export const agency = {
   organizationId: 'https://zaions.com/#organization',
 } as const;
 
-const usd = new Intl.NumberFormat('en-US', {
-  style: 'currency',
-  currency: 'USD',
-  maximumFractionDigits: 0,
-});
+/**
+ * The agency's pages in the reader's language. The organization id names an entity, not a page, so it never changes.
+ * @param locale - the reader's locale code
+ * @returns the same keys as {@link agency}
+ */
+export function agencyIn(locale: string): Record<keyof typeof agency, string> {
+  const pages = Object.entries(agency).map(([key, href]) => [key, zaionsHref(href, locale)]);
+  return {...(Object.fromEntries(pages) as Record<keyof typeof agency, string>), organizationId: agency.organizationId};
+}
 
 /**
- * Formats a package floor as US dollars with no cents, e.g. 3000 → "$3,000".
+ * Formats a package floor as US dollars with no cents, e.g. 3000 → "$3,000". Arabic and Urdu print the figure the
+ * way the English page does, as zaions.com does.
  * @param key - the package whose floor to format
+ * @param locale - the reader's locale code
  * @returns the formatted amount
  */
-export function formatFloor(key: PackageKey): string {
-  return usd.format(packageFloors[key]);
+export function formatFloor(key: PackageKey, locale: string): string {
+  const {dir, intl} = localeInfo(locale);
+  return new Intl.NumberFormat(dir === 'rtl' ? localeInfo(DEFAULT_LOCALE).intl : intl, {
+    style: 'currency',
+    currency: 'USD',
+    maximumFractionDigits: 0,
+  }).format(packageFloors[key]);
 }

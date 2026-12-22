@@ -1,0 +1,655 @@
+{
+  "common.updatedOn": {
+    "message": "Page updated {date}.",
+    "description": "Page footer line naming the date the page last changed"
+  },
+  "common.newTab": {
+    "message": "（新しいタブで開きます）"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(opens in new tab)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "cta.start": {
+    "message": "プロジェクトを始める"
+  },
+  "cta.consult": {
+    "message": "無料相談を予約する"
+  },
+  "theme.NotFound.title": {
+    "message": "ページが見つかりません",
+    "description": "The title of the 404 page"
+  },
+  "theme.NotFound.p1": {
+    "message": "お探しのページが見つかりませんでした",
+    "description": "The first paragraph of the 404 page"
+  },
+  "states.notFound.linksLabel": {
+    "message": "次に見るページ"
+  },
+  "states.notFound.home": {
+    "message": "トップページに戻る"
+  },
+  "nav.packages": {
+    "message": "パッケージ"
+  },
+  "nav.services": {
+    "message": "サービス"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "メインコンテンツまでスキップ",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.SearchBar.label": {
+    "message": "検索",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "docs.site.title": {
+    "message": "Zaionsのドキュメント",
+    "description": "The site name, after every page title"
+  },
+  "docs.site.tagline": {
+    "message": "Zaionsのプロジェクトの進み方を順に説明します。依頼内容の書き方、書面の見積もり、マイルストーンのリンク、パッケージ、引き渡し、請求書のお支払いまで。",
+    "description": "The site description, in the feed and on the home card"
+  },
+  "docs.band.line.rentparty": {
+    "message": "不動産ゲームを中断し、同じ権利書のまま再開。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.lifewell": {
+    "message": "Write down what people told you, and find it on the next visit.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.native-update": {
+    "message": "ストアを待たずに、Capacitorのバンドルを更新。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.aoneahsan-portfolio": {
+    "message": "See what the agency's founder has shipped under his own name.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.labflow": {
+    "message": "検査結果を、依頼から公開まで一つのシステムで追う。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.video-controls-plus": {
+    "message": "動画を1コマずつ進め、時刻付きのメモを残す。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.ztools": {
+    "message": "Format, convert or generate something without installing a program.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.windowsweep": {
+    "message": "Windowsの掃除対象を、まずドライランで確認。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.achat": {
+    "message": "電話番号なしで、招待リンクから会話が始まる。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.clearhire": {
+    "message": "整った履歴書を作り、採用システムでの読まれ方を確認。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.netcage": {
+    "message": "Androidアプリ一つに、Wi-Fiやモバイル通信のルールを。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.habitforge": {
+    "message": "記録するたび、続けた日々を示す縄が変わる。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.empora": {
+    "message": "お店に必要なWooCommerceモジュールを選ぶ。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.trizlink": {
+    "message": "Print a link once and still change where it goes next month.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.callvault": {
+    "message": "通話録音を端末のライブラリで探し、メモを付け、書き出す。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.pregnancypal": {
+    "message": "妊娠を1週ずつ追い、健診の予定も一緒に。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.tilawah": {
+    "message": "録画レッスンを、自分のペースで。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.macleanup": {
+    "message": "Take a Mac cleanup one numbered section at a time.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.linux-cleanup": {
+    "message": "掃除の前に、Linuxのパスを確認。",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.waylock": {
+    "message": "Keep the stops you promised first while the rest of the drive is reordered.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.apps.web.title": {
+    "message": "The website"
+  },
+  "docs.apps.web.text": {
+    "message": "Our services, the packages, the products we run, and where to start a project."
+  },
+  "docs.apps.web.cta": {
+    "message": "zaions.comを開く"
+  },
+  "docs.apps.android.title": {
+    "message": "The Android app"
+  },
+  "docs.apps.android.text": {
+    "message": "The same Zaions site on your phone."
+  },
+  "docs.apps.android.cta": {
+    "message": "Google Playで入手"
+  },
+  "docs.apps.docs.kicker": {
+    "message": "Documentation"
+  },
+  "docs.apps.docs.title": {
+    "message": "These pages"
+  },
+  "docs.apps.docs.text": {
+    "message": "How a Zaions project runs, step by step, and what moves into your name at the end."
+  },
+  "docs.apps.docs.here": {
+    "message": "You're reading them"
+  },
+  "docs.feed.item.updated": {
+    "message": "Updated {updated_date}"
+  },
+  "docs.feed.title": {
+    "message": "What changed in the docs"
+  },
+  "docs.feed.meta.description.with_posts": {
+    "message": "Every Zaions docs page with the day we last changed it, and every post on the day we published it, newest first, plus an RSS link for your feed reader."
+  },
+  "docs.feed.meta.description": {
+    "message": "Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader, so you can see what changed in how we work."
+  },
+  "docs.feed.intro.with_posts": {
+    "message": "When we change how a project runs, the page that explains it changes the same week, and our posts show up here the day they go out. Newest first."
+  },
+  "docs.feed.intro": {
+    "message": "When we change how a project runs, the page that explains it changes the same week. Newest first."
+  },
+  "docs.feed.rss.heading": {
+    "message": "Get changes in your feed reader"
+  },
+  "docs.feed.rss.body": {
+    "message": "Paste this link into any feed reader. When we change a page, it shows up there on its own. It's the same list as this page."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSS link"
+  },
+  "docs.feed.copy": {
+    "message": "リンクをコピー"
+  },
+  "docs.feed.copied": {
+    "message": "コピーしました"
+  },
+  "docs.feed.copy_failed": {
+    "message": "We couldn't copy it. The link is selected, so copy it yourself."
+  },
+  "docs.feed.item.read": {
+    "message": "Read the page"
+  },
+  "docs.feed.empty.title": {
+    "message": "No pages yet"
+  },
+  "docs.feed.empty.body": {
+    "message": "The first page shows up here, and in your feed reader, the day we publish it."
+  },
+  "docs.language.current": {
+    "message": "Language: {language}",
+    "description": "The accessible name of the header and footer language controls; {language} is the language in use"
+  },
+  "docs.sitemap.title": {
+    "message": "Every page of the Zaions docs"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice, how we compare and the products we run."
+  },
+  "docs.sitemap.intro": {
+    "message": "Looking for one answer? Type a word below. The list narrows as you type, and a typo won't stop it."
+  },
+  "docs.sitemap.files.label": {
+    "message": "Files for machines"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "This list, for search engines."
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint.with_posts": {
+    "message": "Pages we changed and posts we published, newest first, for a feed reader."
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "Pages we changed, newest first, for a feed reader."
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "The docs in plain text for AI assistants, with a link to every page."
+  },
+  "docs.sitemap.search.label": {
+    "message": "Find a page"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "Try \"handover\" or \"invoice\""
+  },
+  "docs.sitemap.search.count": {
+    "message": "1 page|{count} pages"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "1 page matches \"{query}\"|{count} pages match \"{query}\""
+  },
+  "docs.sitemap.group.docs": {
+    "message": "How a project runs"
+  },
+  "docs.sitemap.group.compare": {
+    "message": "ほかの方法との比較"
+  },
+  "docs.sitemap.group.site": {
+    "message": "This site"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "Nothing matches \"{query}\""
+  },
+  "docs.sitemap.empty.body": {
+    "message": "Try one shorter word. Or clear the search and read the whole list."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "Clear the search"
+  },
+  "docs.band.title": {
+    "message": "Zaionsのほかの製品"
+  },
+  "docs.band.intro": {
+    "message": "The team behind these docs runs other software too. Open a product, or read why it exists."
+  },
+  "docs.band.previous": {
+    "message": "前へ"
+  },
+  "docs.band.previous.label": {
+    "message": "Previous product"
+  },
+  "docs.band.next": {
+    "message": "次へ"
+  },
+  "docs.band.next.label": {
+    "message": "Next product"
+  },
+  "docs.band.play": {
+    "message": "再生"
+  },
+  "docs.band.pause": {
+    "message": "一時停止"
+  },
+  "docs.band.visit": {
+    "message": "Visit {name}"
+  },
+  "docs.band.details": {
+    "message": "詳細"
+  },
+  "docs.band.details.label": {
+    "message": "Details about {name}"
+  },
+  "docs.band.all": {
+    "message": "Zaionsの全製品を見る"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "エラーが発生しました",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "先頭へ戻る",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "アーカイブ",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "アーカイブ",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "ブログ記事一覧のナビゲーション",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "新しい記事",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "過去の記事",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "ブログ記事のナビゲーション",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "新しい記事",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "過去の記事",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "全てのタグを見る",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "システムモード",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "ライトモード",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "ダークモード",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ダークモードを切り替える(現在は{mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "パンくずリストのナビゲーション",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "ドキュメントページ",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "前へ",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "次へ",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count}記事",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "「{tagName}」タグのついた{nDocsTagged}",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "バージョン: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "これはリリース前のバージョン{versionLabel}の{siteTitle}のドキュメントです。",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "これはバージョン{versionLabel}の{siteTitle}のドキュメントで現在はメンテナンスされていません",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "最新のドキュメントは{latestVersionLink} ({versionLabel}) を見てください",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新バージョン",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "このページを編集",
+    "description": "The link label to edit the current page"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "{date}に",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "{user}が",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "{atDate}{byUser}最終更新",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} への直接リンク",
+    "description": "Title for link to heading"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "他のバージョン",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "タグ:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "閉じる",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "注意",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "危険",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "備考",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "注記",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "ヒント",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "警告",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "最近のブログ記事のナビゲーション",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "'{label}'の目次を開く",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "'{label}'の目次を隠す",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "ナビゲーション",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p2": {
+    "message": "このページにリンクしているサイトの所有者にリンクが壊れていることを伝えてください",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "他の言語",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "このページの見出し",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "もっと見る",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title}についてもっと見る",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "約{readingTime}分",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "折り返し",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "ホームページ",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "コピー",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "コピーしました",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "クリップボードにコードをコピー",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "サイドバーを隠す",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "サイドバーを隠す",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "ドキュメントのサイドバー",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "ナビゲーションバーを閉じる",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← メインメニューに戻る",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expand the dropdown",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Collapse the dropdown",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "ナビゲーションバーを開く",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "サイドバーを開く",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "サイドバーを開く",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "結果が見つかりません。"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "「{context}」以外のすべての結果を見る"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "「{context}」のすべての結果を見る"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "すべての結果を見る"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "検索：{query}",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "検索したい語句を入力してください。",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "すべての場所"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "検索数：{count}件",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "結果が見つかりません。",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count}件",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "「{tagName}」タグの記事が{nPosts}件あります",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "著者一覧",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "すべての著者を見る",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "この著者による投稿はまだありません。",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "非公開のページ",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "このページは非公開です。 検索対象外となり、このページのリンクに直接アクセスできるユーザーのみに公開されます。",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "下書きのページ",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "このページは下書きです。開発環境でのみ表示され、本番環境のビルドには含まれません。",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count}項目",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "もう一度試してください",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "タグ",
+    "description": "The title of the tag list page"
+  }
+}

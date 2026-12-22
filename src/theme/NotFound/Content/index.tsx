@@ -5,7 +5,7 @@ import Translate, {translate} from '@docusaurus/Translate';
 import Heading from '@theme/Heading';
 import type {Props} from '@theme/NotFound/Content';
 import ExternalSuffix from '@site/src/components/ExternalSuffix';
-import {agency} from '@site/src/data/site';
+import {useAgency} from '@site/src/components/useAgency';
 import styles from './styles.module.css';
 
 /**
@@ -14,6 +14,7 @@ import styles from './styles.module.css';
  * @returns the not-found content
  */
 export default function NotFoundContent({className}: Props): ReactNode {
+  const agency = useAgency();
   return (
     <main className={clsx('container margin-vert--xl', className)}>
       <div className="row">

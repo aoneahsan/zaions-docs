@@ -1,0 +1,12 @@
+/* The zh-Hans build only (docusaurus.config.ts): its script's own face, self-hosted, after the site's Latin faces. */
+@import '@fontsource-variable/noto-sans-sc/wght.css';
+
+:root {
+  --z-script: 'Noto Sans SC Variable';
+  --ifm-line-height-base: 1.75;
+  --ifm-heading-line-height: 1.35;
+}
+
+/* Joined and stacked scripts take no tracking, and need the line's full height on headings and on wrapped labels. */
+h1, h2, h3, .navbar__title, .markdown h1:first-child { letter-spacing: 0; }
+.markdown h1:first-child, .menu__link, .button { line-height: var(--ifm-heading-line-height); }

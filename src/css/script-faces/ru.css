@@ -1,0 +1,8 @@
+/* The ru build only (docusaurus.config.ts): its script's own face, self-hosted, after the site's Latin faces. */
+@import '@fontsource-variable/noto-sans/wght.css';
+
+:root {
+  --z-script: 'Noto Sans Variable';
+  --ifm-line-height-base: 1.65;
+  --ifm-heading-line-height: 1.2;
+}

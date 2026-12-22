@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "Suivant",
+    "description": "The label for version current"
+  },
+  "sidebar.docs.category.Products from Zaions": {
+    "message": "Les produits de Zaions",
+    "description": "The label for category 'Products from Zaions' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.Compare": {
+    "message": "Comparer",
+    "description": "The label for category 'Compare' in sidebar 'docs'"
+  }
+}

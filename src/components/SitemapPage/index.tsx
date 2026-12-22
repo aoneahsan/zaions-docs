@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
 import { interpolate } from '@docusaurus/Interpolate';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import { usePluralForm, useQueryString } from '@docusaurus/theme-common';
 import Layout from '@theme/Layout';
 import type { SitePage, SitePagesData } from '@site/src/plugins/site-pages';
@@ -102,6 +103,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
   const [query, setQuery] = useQueryString(QUERY_PARAM);
   const [text, setText] = useState(query);
   const inputRef = useRef<HTMLInputElement>(null);
+  const feedFile = useBaseUrl('/feed.xml');
 
   // The address's query arrives after hydration (the prerendered page has none) and on Back or Forward. The address
   // holds the trimmed query, so while it matches what is typed, the field keeps its own spaces.
@@ -111,7 +113,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
 
   const files: readonly MachineFile[] = [
     { path: '/sitemap.xml', ...words.sitemapXml },
-    { path: '/feed.xml', ...words.feedXml },
+    { path: feedFile, ...words.feedXml },
     { path: '/llms.txt', ...words.llms },
   ];
   const feedPage: SitePage = { permalink: '/feed', title: feed.title, description: feed.metaDescription, tags: [] };

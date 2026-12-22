@@ -1,0 +1,86 @@
+{
+  "link.title.Get Zaions": {
+    "message": "الحصول على Zaions",
+    "description": "The title of the footer links column with title=Get Zaions in the footer"
+  },
+  "link.title.Company": {
+    "message": "الشركة",
+    "description": "The title of the footer links column with title=Company in the footer"
+  },
+  "link.title.Talk to us": {
+    "message": "للتواصل معنا",
+    "description": "The title of the footer links column with title=Talk to us in the footer"
+  },
+  "link.title.Legal": {
+    "message": "الشؤون القانونية",
+    "description": "The title of the footer links column with title=Legal in the footer"
+  },
+  "link.title.This site": {
+    "message": "This site",
+    "description": "The title of the footer links column with title=This site in the footer"
+  },
+  "link.item.label.zaions.com": {
+    "message": "zaions.com",
+    "description": "The label of footer link with label=zaions.com linking to https://zaions.com"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play",
+    "description": "The label of footer link with label=Google Play linking to https://play.google.com/store/apps/details?id=com.zaions.app"
+  },
+  "link.item.label.All apps": {
+    "message": "All apps",
+    "description": "The label of footer link with label=All apps linking to /apps"
+  },
+  "link.item.label.Zaions": {
+    "message": "Zaions",
+    "description": "The label of footer link with label=Zaions linking to https://zaions.com"
+  },
+  "link.item.label.Services": {
+    "message": "الخدمات",
+    "description": "The label of footer link with label=Services linking to https://zaions.com/services"
+  },
+  "link.item.label.Pricing": {
+    "message": "Pricing",
+    "description": "The label of footer link with label=Pricing linking to https://zaions.com/pricing"
+  },
+  "link.item.label.Products from Zaions": {
+    "message": "منتجات Zaions",
+    "description": "The label of footer link with label=Products from Zaions linking to /ecosystem"
+  },
+  "link.item.label.About the developer": {
+    "message": "عن المطوّر",
+    "description": "The label of footer link with label=About the developer linking to /about-developer"
+  },
+  "link.item.label.Start a project": {
+    "message": "بدء مشروع",
+    "description": "The label of footer link with label=Start a project linking to https://zaions.com/start-a-project"
+  },
+  "link.item.label.Book a free consultation": {
+    "message": "حجز استشارة مجانية",
+    "description": "The label of footer link with label=Book a free consultation linking to https://zaions.com/start-a-project?package=free-consultation"
+  },
+  "link.item.label.Contact": {
+    "message": "التواصل",
+    "description": "The label of footer link with label=Contact linking to https://zaions.com/contact"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "سياسة الخصوصية",
+    "description": "The label of footer link with label=Privacy Policy linking to https://zaions.com/privacy"
+  },
+  "link.item.label.Terms of Service": {
+    "message": "شروط الخدمة",
+    "description": "The label of footer link with label=Terms of Service linking to https://zaions.com/terms"
+  },
+  "link.item.label.Every page": {
+    "message": "Every page",
+    "description": "The label of footer link with label=Every page linking to /sitemap"
+  },
+  "link.item.label.What changed": {
+    "message": "ما الذي تغيّر",
+    "description": "The label of footer link with label=What changed linking to /feed"
+  },
+  "copyright": {
+    "message": "© {year} Zaions · Zaions — developed with love by the Zaions team",
+    "description": "The footer copyright"
+  }
+}

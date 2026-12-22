@@ -4,6 +4,7 @@ import Translate from '@docusaurus/Translate';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import { localeInfo } from '@site/src/data/locales';
 import type { SiteEntry, SitePagesData } from '@site/src/plugins/site-pages';
 import { feedWords } from './words';
 import styles from './styles.module.css';
@@ -28,9 +29,7 @@ interface FeedPageProps {
  */
 function useDateFormat(): Intl.DateTimeFormat {
   const { i18n } = useDocusaurusContext();
-  const locale = i18n.localeConfigs[i18n.currentLocale];
-  return new Intl.DateTimeFormat(locale?.htmlLang ?? i18n.currentLocale, {
-    calendar: locale?.calendar,
+  return new Intl.DateTimeFormat(localeInfo(i18n.currentLocale).intl, {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -44,6 +43,7 @@ function useDateFormat(): Intl.DateTimeFormat {
  */
 function CopyFeedLink({ url, words }: { readonly url: string; readonly words: Words }): ReactNode {
   const linkRef = useRef<HTMLAnchorElement>(null);
+  const feedFile = useBaseUrl(FEED_FILE);
   const [state, setState] = useState<'idle' | 'copied' | 'failed'>('idle');
 
   useEffect(() => {
@@ -73,7 +73,7 @@ function CopyFeedLink({ url, words }: { readonly url: string; readonly words: Wo
         {words.rssLinkLabel}
       </span>
       <div className={styles.copyLine}>
-        <Link ref={linkRef} to={`pathname://${FEED_FILE}`} target="_self" className={styles.url}>
+        <Link ref={linkRef} to={`pathname://${feedFile}`} target="_self" className={styles.url} dir="ltr">
           {url}
         </Link>
         <button type="button" className={styles.button} onClick={copy}>

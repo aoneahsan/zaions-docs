@@ -1,0 +1,655 @@
+{
+  "common.updatedOn": {
+    "message": "Page updated {date}.",
+    "description": "Page footer line naming the date the page last changed"
+  },
+  "common.newTab": {
+    "message": "(نئے ٹیب میں کھلتا ہے)"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(نئی ٹیب میں کھلتا ہے)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "cta.start": {
+    "message": "پروجیکٹ شروع کریں"
+  },
+  "cta.consult": {
+    "message": "مفت مشاورت بک کریں"
+  },
+  "theme.NotFound.title": {
+    "message": "صفحہ نہیں ملا",
+    "description": "The title of the 404 page"
+  },
+  "theme.NotFound.p1": {
+    "message": "ہم وہ تلاش نہیں کر سکے جو آپ ڈھونڈ رہے تھے۔",
+    "description": "The first paragraph of the 404 page"
+  },
+  "states.notFound.linksLabel": {
+    "message": "اب کہاں جائیں"
+  },
+  "states.notFound.home": {
+    "message": "ہوم پر واپس"
+  },
+  "nav.packages": {
+    "message": "پیکیجز"
+  },
+  "nav.services": {
+    "message": "سروسز"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "مین مواد پر جائیں",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.SearchBar.label": {
+    "message": "تلاش",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "docs.site.title": {
+    "message": "Zaions کی دستاویزات",
+    "description": "The site name, after every page title"
+  },
+  "docs.site.tagline": {
+    "message": "Zaions کا پروجیکٹ کیسے چلتا ہے، قدم بہ قدم: بریف لکھنا، تحریری تخمینہ، مرحلوں کے لنک، پیکیجز، حوالگی اور انوائس کی ادائیگی۔",
+    "description": "The site description, in the feed and on the home card"
+  },
+  "docs.band.line.rentparty": {
+    "message": "جائیداد کا کھیل روکیں اور انہی کاغذات پر واپس آئیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.lifewell": {
+    "message": "Write down what people told you, and find it on the next visit.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.native-update": {
+    "message": "اسٹور کے انتظار کے بغیر Capacitor بنڈل کی اپ ڈیٹ پہنچائیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.aoneahsan-portfolio": {
+    "message": "See what the agency's founder has shipped under his own name.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.labflow": {
+    "message": "لیب کا نتیجہ آرڈر سے اجرا تک ایک ہی سسٹم میں دیکھیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.video-controls-plus": {
+    "message": "ویڈیو ایک ایک فریم چلائیں اور وقت کے ساتھ نوٹس لکھیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.ztools": {
+    "message": "Format, convert or generate something without installing a program.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.windowsweep": {
+    "message": "Windows کی صفائی کا ہر پاتھ پہلے ڈرائی رن میں دیکھیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.achat": {
+    "message": "گفتگو دعوتی لنک سے شروع ہو سکتی ہے، فون نمبر کے بغیر۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.clearhire": {
+    "message": "ترتیب والا ریزیومے بنائیں، پھر دیکھیں کہ بھرتی کے سسٹم اسے کیسے پڑھتے ہیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.netcage": {
+    "message": "ایک Android ایپ کے لیے Wi-Fi یا موبائل ڈیٹا کا اصول طے کریں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.habitforge": {
+    "message": "ہر حاضری اس رسی کو بدلتی ہے جو آپ کا تسلسل دکھاتی ہے۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.empora": {
+    "message": "وہ WooCommerce ماڈیول چنیں جو آپ کے اسٹور کو چاہئیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.trizlink": {
+    "message": "Print a link once and still change where it goes next month.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.callvault": {
+    "message": "فون کی لائبریری سے کال ریکارڈنگ تلاش کریں، نوٹ لکھیں اور ایکسپورٹ کریں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.pregnancypal": {
+    "message": "حمل کو ہفتہ بہ ہفتہ دیکھیں، معائنے ساتھ ساتھ۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.tilawah": {
+    "message": "ریکارڈ شدہ اسباق اپنی رفتار سے پڑھیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.macleanup": {
+    "message": "Take a Mac cleanup one numbered section at a time.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.linux-cleanup": {
+    "message": "صفائی سے پہلے Linux کے پاتھ دیکھ لیں۔",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.band.line.waylock": {
+    "message": "Keep the stops you promised first while the rest of the drive is reordered.",
+    "description": "What the product is, under its name in the footer band"
+  },
+  "docs.apps.web.title": {
+    "message": "The website"
+  },
+  "docs.apps.web.text": {
+    "message": "Our services, the packages, the products we run, and where to start a project."
+  },
+  "docs.apps.web.cta": {
+    "message": "zaions.com کھولیں"
+  },
+  "docs.apps.android.title": {
+    "message": "The Android app"
+  },
+  "docs.apps.android.text": {
+    "message": "The same Zaions site on your phone."
+  },
+  "docs.apps.android.cta": {
+    "message": "Google Play سے حاصل کریں"
+  },
+  "docs.apps.docs.kicker": {
+    "message": "Documentation"
+  },
+  "docs.apps.docs.title": {
+    "message": "These pages"
+  },
+  "docs.apps.docs.text": {
+    "message": "How a Zaions project runs, step by step, and what moves into your name at the end."
+  },
+  "docs.apps.docs.here": {
+    "message": "You're reading them"
+  },
+  "docs.feed.item.updated": {
+    "message": "Updated {updated_date}"
+  },
+  "docs.feed.title": {
+    "message": "What changed in the docs"
+  },
+  "docs.feed.meta.description.with_posts": {
+    "message": "Every Zaions docs page with the day we last changed it, and every post on the day we published it, newest first, plus an RSS link for your feed reader."
+  },
+  "docs.feed.meta.description": {
+    "message": "Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader, so you can see what changed in how we work."
+  },
+  "docs.feed.intro.with_posts": {
+    "message": "When we change how a project runs, the page that explains it changes the same week, and our posts show up here the day they go out. Newest first."
+  },
+  "docs.feed.intro": {
+    "message": "When we change how a project runs, the page that explains it changes the same week. Newest first."
+  },
+  "docs.feed.rss.heading": {
+    "message": "Get changes in your feed reader"
+  },
+  "docs.feed.rss.body": {
+    "message": "Paste this link into any feed reader. When we change a page, it shows up there on its own. It's the same list as this page."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSS link"
+  },
+  "docs.feed.copy": {
+    "message": "لنک کاپی کریں"
+  },
+  "docs.feed.copied": {
+    "message": "کاپی ہو گیا"
+  },
+  "docs.feed.copy_failed": {
+    "message": "We couldn't copy it. The link is selected, so copy it yourself."
+  },
+  "docs.feed.item.read": {
+    "message": "Read the page"
+  },
+  "docs.feed.empty.title": {
+    "message": "No pages yet"
+  },
+  "docs.feed.empty.body": {
+    "message": "The first page shows up here, and in your feed reader, the day we publish it."
+  },
+  "docs.language.current": {
+    "message": "Language: {language}",
+    "description": "The accessible name of the header and footer language controls; {language} is the language in use"
+  },
+  "docs.sitemap.title": {
+    "message": "Every page of the Zaions docs"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice, how we compare and the products we run."
+  },
+  "docs.sitemap.intro": {
+    "message": "Looking for one answer? Type a word below. The list narrows as you type, and a typo won't stop it."
+  },
+  "docs.sitemap.files.label": {
+    "message": "Files for machines"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "This list, for search engines."
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint.with_posts": {
+    "message": "Pages we changed and posts we published, newest first, for a feed reader."
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "Pages we changed, newest first, for a feed reader."
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "The docs in plain text for AI assistants, with a link to every page."
+  },
+  "docs.sitemap.search.label": {
+    "message": "Find a page"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "Try \"handover\" or \"invoice\""
+  },
+  "docs.sitemap.search.count": {
+    "message": "1 page|{count} pages"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "1 page matches \"{query}\"|{count} pages match \"{query}\""
+  },
+  "docs.sitemap.group.docs": {
+    "message": "How a project runs"
+  },
+  "docs.sitemap.group.compare": {
+    "message": "دوسرے طریقوں سے موازنہ"
+  },
+  "docs.sitemap.group.site": {
+    "message": "This site"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "Nothing matches \"{query}\""
+  },
+  "docs.sitemap.empty.body": {
+    "message": "Try one shorter word. Or clear the search and read the whole list."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "Clear the search"
+  },
+  "docs.band.title": {
+    "message": "Zaions کی مزید پروڈکٹس"
+  },
+  "docs.band.intro": {
+    "message": "The team behind these docs runs other software too. Open a product, or read why it exists."
+  },
+  "docs.band.previous": {
+    "message": "پچھلا"
+  },
+  "docs.band.previous.label": {
+    "message": "Previous product"
+  },
+  "docs.band.next": {
+    "message": "اگلا"
+  },
+  "docs.band.next.label": {
+    "message": "Next product"
+  },
+  "docs.band.play": {
+    "message": "چلائیں"
+  },
+  "docs.band.pause": {
+    "message": "روکیں"
+  },
+  "docs.band.visit": {
+    "message": "Visit {name}"
+  },
+  "docs.band.details": {
+    "message": "تفصیل"
+  },
+  "docs.band.details.label": {
+    "message": "Details about {name}"
+  },
+  "docs.band.all": {
+    "message": "Zaions کی تمام پروڈکٹس دیکھیں"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "یہ صفحہ کریش ہو گیا ہے۔",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "واپس اوپر جائیں",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "آرکائیو",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "آرکائیو",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "بلاگ لسٹ پیج نیویگیشن",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "نئی تحریریں",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "پرانی تحریریں",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "بلاگ پوسٹ پیج نیویگیشن",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "نئی پوسٹ",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "پرانی پوسٹ",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "تمام ٹیگز دیکھیں",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "سسٹم موڈ",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "لائٹ موڈ",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "ڈارک موڈ",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ڈارک اور لائٹ موڈ کے درمیان تبدیل کریں (فی الحال {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "بریڈ کرمبز",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "ڈاکس کے صفحات",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "پچھلا",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "اگلا",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "ایک ڈاک ٹیگ کردہ|{count} ڈاکس ٹیگ کردہ",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "\"{tagName}\" کے ساتھ {nDocsTagged}",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "ورژن: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "یہ {siteTitle} {versionLabel} ورژن کی غیر جاری شدہ دستاویزات ہیں۔",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "یہ {siteTitle} {versionLabel} کی دستاویزات ہیں، جن کی اب فعال طور پر دیکھ بھال نہیں کی جاتی۔",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "تازہ ترین دستاویزات کے لیے، {latestVersionLink} ({versionLabel}) دیکھیں۔",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "تازہ ترین ورژن",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "اس صفحے کی تدوین کریں",
+    "description": "The link label to edit the current page"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " بتاریخ {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " از {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخری بار اپ ڈیٹ کیا گیا {atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} کا براہ راست لنک",
+    "description": "Title for link to heading"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "ورژنز",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "ٹیگز:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "بند کریں",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.caution": {
+    "message": "احتیاط",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "خطرہ",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "معلومات",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "نوٹ",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "ٹپ",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "انتباہ",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "بلاگ کی حالیہ پوسٹس کی نیویگیشن",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "سائڈبار کیٹیگری '{label}' کو پھیلائیں",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "سائڈبار کیٹیگری '{label}' کو سمیٹیں",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "مین",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p2": {
+    "message": "براہ کرم اس سائٹ کے مالک سے رابطہ کریں جس نے آپ کو اصل URL کا لنک دیا تھا اور انہیں بتائیں کہ ان کا لنک کام نہیں کر رہا۔",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "زبانیں",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "اس صفحے پر",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "مزید پڑھیں",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title} کے بارے میں مزید پڑھیں",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "ایک منٹ کا مطالعہ|{readingTime} منٹ کا مطالعہ",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "ورڈ ریپ تبدیل کریں",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "ہوم پیج",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "کاپی کریں",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "کاپی کر لیا گیا",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "کوڈ کلپ بورڈ پر کاپی کریں",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "سائڈبار سمیٹیں",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "سائڈبار سمیٹیں",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "ڈاکس سائڈبار",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "نیویگیشن بار بند کریں",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← مین مینو پر واپس جائیں",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "ڈراپ ڈاؤن پھیلائیں",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "ڈراپ ڈاؤن سمیٹیں",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "نیویگیشن بار تبدیل کریں",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "سائڈبار پھیلائیں",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "سائڈبار پھیلائیں",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "No results"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "See all results outside \"{context}\""
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "See all results within \"{context}\""
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "See all results"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Search results for \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Search the documentation",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Everywhere"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 document found|{count} documents found",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No documents were found",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.blog.post.plurals": {
+    "message": "ایک پوسٹ|{count} پوسٹس",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "\"{tagName}\" کے ساتھ ٹیگ کردہ {nPosts}",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "مصنفین",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "تمام مصنفین دیکھیں",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "اس مصنف نے ابھی تک کوئی پوسٹ نہیں لکھی۔",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "غیر فہرست شدہ صفحہ",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "یہ صفحہ غیر فہرست شدہ ہے۔ سرچ انجن اسے انڈیکس نہیں کریں گے، اور صرف وہ صارفین جن کے پاس براہ راست لنک ہے وہ اسے دیکھ سکتے ہیں۔",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "ڈرافٹ صفحہ",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "یہ صفحہ ایک ڈرافٹ ہے۔ یہ صرف ڈیولپمنٹ میں نظر آئے گا اور پروڈکشن بلڈ سے خارج کر دیا جائے گا۔",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 آئٹم|{count} آئٹمز",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "دوبارہ کوشش کریں",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "ٹیگز",
+    "description": "The title of the tag list page"
+  }
+}

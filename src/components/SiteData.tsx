@@ -1,4 +1,5 @@
 import React, {type ReactNode} from 'react';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {companyEmail, formatFloor, productCount, type PackageKey} from '@site/src/data/site';
 
 /**
@@ -7,7 +8,8 @@ import {companyEmail, formatFloor, productCount, type PackageKey} from '@site/sr
  * @returns the formatted amount, e.g. "$3,000"
  */
 export function Price({pkg}: {pkg: PackageKey}): ReactNode {
-  return <>{formatFloor(pkg)}</>;
+  const {i18n} = useDocusaurusContext();
+  return <bdi dir="ltr">{formatFloor(pkg, i18n.currentLocale)}</bdi>;
 }
 
 /**
@@ -16,7 +18,7 @@ export function Price({pkg}: {pkg: PackageKey}): ReactNode {
  */
 export function Email(): ReactNode {
   return (
-    <a href={`mailto:${companyEmail}`} className="z-nowrap">
+    <a href={`mailto:${companyEmail}`} className="z-nowrap" dir="ltr">
       {companyEmail}
     </a>
   );
@@ -27,5 +29,5 @@ export function Email(): ReactNode {
  * @returns the count followed by a plus sign
  */
 export function ProductCount(): ReactNode {
-  return <>{`${productCount}+`}</>;
+  return <bdi dir="ltr">{`${productCount}+`}</bdi>;
 }

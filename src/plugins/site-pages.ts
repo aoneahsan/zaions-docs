@@ -13,6 +13,7 @@ import { join, relative, sep } from 'node:path';
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
+import { withoutLocale } from '../data/locales';
 
 /**
  * Docusaurus writes every route module's path into the client bundle, so the absolute path createData returns
@@ -93,7 +94,7 @@ function sidebarOrder(): string[] {
   return Object.values(sidebars).flatMap(flat);
 }
 
-/** Each doc's date by served path, read by {@link withLastmod}. */
+/** Each doc's date by served path without its language prefix, read by {@link withLastmod}. */
 const datedPages = new Map<string, string>();
 
 /**
@@ -195,12 +196,13 @@ function blogEntries(allContent: AllContent): SiteEntry[] {
  *
  * @param allContent - every plugin's loaded content
  * @param posts - the blog's entries
+ * @param baseUrl - the language's root path (`/` or `/ar/`)
  * @returns no group, or the Blog group
  */
-function blogGroup(allContent: AllContent, posts: readonly SiteEntry[]): SiteGroup[] {
+function blogGroup(allContent: AllContent, posts: readonly SiteEntry[], baseUrl: string): SiteGroup[] {
   const blog = allContent['docusaurus-plugin-content-blog']?.['default'] as BlogContent | undefined;
   if (blog === undefined || posts.length === 0) return [];
-  const index: SitePage = { permalink: '/blog', title: blog.blogTitle, description: blog.blogDescription, tags: [] };
+  const index: SitePage = { permalink: `${baseUrl}blog`, title: blog.blogTitle, description: blog.blogDescription, tags: [] };
   return [{ key: 'blog', label: 'Blog', pages: [index, ...posts.map(({ date: _date, ...page }) => page)] }];
 }
 
@@ -223,16 +225,16 @@ function xml(value: string): string {
  * The RSS 2.0 document for the entries.
  *
  * @param entries - newest first
- * @param site - channel title, description and absolute site URL (with trailing slash)
+ * @param site - channel title, description, language and absolute site URL (with trailing slash)
  * @returns the XML
  */
-function renderFeed(entries: readonly SiteEntry[], site: { title: string; description: string; url: string }): string {
+function renderFeed(entries: readonly SiteEntry[], site: { title: string; description: string; url: string; language: string }): string {
   const newest = entries[0];
   if (newest === undefined) throw new Error('site-pages: refusing to write an empty feed.');
   const rfc822 = (date: string): string => new Date(`${date}T00:00:00Z`).toUTCString();
   const items = entries
     .map((entry) => {
-      const link = new URL(entry.permalink.replace(/^\//, ''), site.url).toString();
+      const link = new URL(entry.permalink, site.url).toString();
       const categories = entry.tags.map((tag) => `\n      <category>${xml(tag)}</category>`).join('');
       return `    <item>
       <title>${xml(entry.title)}</title>
@@ -249,7 +251,7 @@ function renderFeed(entries: readonly SiteEntry[], site: { title: string; descri
     <title>${xml(site.title)}</title>
     <link>${xml(site.url)}</link>
     <description>${xml(site.description)}</description>
-    <language>en</language>
+    <language>${xml(site.language)}</language>
     <lastBuildDate>${rfc822(newest.date)}</lastBuildDate>
     <atom:link href="${xml(new URL('feed.xml', site.url).toString())}" rel="self" type="application/rss+xml" />
 ${items}
@@ -277,7 +279,7 @@ export function withLastmod<Item extends { readonly url: string }>(items: readon
   const listsEverything = new Set(['/', '/sitemap', '/feed']);
   return items.map((item) => {
     // Slashless, like the dated permalinks (`served`), whatever `trailingSlash` puts on the URL.
-    const pathname = served(new URL(item.url).pathname);
+    const pathname = withoutLocale(served(new URL(item.url).pathname));
     const lastmod =
       datedPages.get(pathname) ??
       (listsEverything.has(pathname) ? newest(() => true) : newest((doc) => doc.startsWith(`${pathname}/`)));
@@ -318,24 +320,24 @@ export default function sitePages(context: LoadContext): Plugin {
       }
       const posts = blogEntries(allContent as AllContent);
       data = {
-        home: { permalink: '/', title: context.siteConfig.title, description: context.siteConfig.tagline, tags: [] },
-        groups: [...groups, ...blogGroup(allContent as AllContent, posts)],
+        home: { permalink: context.baseUrl, title: context.siteConfig.title, description: context.siteConfig.tagline, tags: [] },
+        groups: [...groups, ...blogGroup(allContent as AllContent, posts, context.baseUrl)],
         entries: [...docsEntries(version), ...posts].sort(
           (a, b) => b.date.localeCompare(a.date) || a.permalink.localeCompare(b.permalink),
         ),
         posts: posts.length,
       };
       datedPages.clear();
-      for (const entry of data.entries) datedPages.set(entry.permalink, entry.date);
+      for (const entry of data.entries) datedPages.set(withoutLocale(entry.permalink), entry.date);
       for (const page of mdPages) {
         if (typeof page.lastUpdatedAt !== 'number') {
           throw new Error(`site-pages: ${page.permalink} has no git date; enable pages.showLastUpdateTime.`);
         }
-        datedPages.set(served(page.permalink), new Date(page.lastUpdatedAt).toISOString().slice(0, 10));
+        datedPages.set(withoutLocale(served(page.permalink)), new Date(page.lastUpdatedAt).toISOString().slice(0, 10));
       }
       const site = generatedModule(context.generatedFilesDir, await actions.createData('site-pages.json', JSON.stringify(data)));
-      actions.addRoute({ path: '/sitemap', component: '@site/src/components/SitemapPage', exact: true, modules: { site } });
-      actions.addRoute({ path: '/feed', component: '@site/src/components/FeedPage', exact: true, modules: { site } });
+      actions.addRoute({ path: `${context.baseUrl}sitemap`, component: '@site/src/components/SitemapPage', exact: true, modules: { site } });
+      actions.addRoute({ path: `${context.baseUrl}feed`, component: '@site/src/components/FeedPage', exact: true, modules: { site } });
     },
     async postBuild({ outDir, siteConfig }) {
       assertNoLocalPaths(outDir, context.siteDir);
@@ -343,7 +345,7 @@ export default function sitePages(context: LoadContext): Plugin {
       const url = new URL(siteConfig.baseUrl, siteConfig.url).toString();
       await writeFile(
         join(outDir, 'feed.xml'),
-        renderFeed(data.entries, { title: siteConfig.title, description: siteConfig.tagline ?? '', url }),
+        renderFeed(data.entries, { title: siteConfig.title, description: siteConfig.tagline ?? '', url, language: context.i18n.currentLocale }),
         'utf8',
       );
     },

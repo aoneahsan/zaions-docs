@@ -55,8 +55,8 @@
   --z-accent-soft: oklch(0.93 0.04 305);
   --z-focus: oklch(0.48 0.21 305);
 
-  --z-font-display: 'Mona Sans', ui-sans-serif, system-ui, sans-serif;
-  --z-font-body: 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif;
+  --z-font-display: 'Mona Sans', var(--z-script, ui-sans-serif), system-ui, sans-serif;
+  --z-font-body: 'Atkinson Hyperlegible Next', var(--z-script, ui-sans-serif), system-ui, sans-serif;
   --z-font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace;
   --z-tap: 2.75rem;
   --z-radius-control: 0.625rem;
@@ -187,7 +187,9 @@ h3,
 
 .markdown blockquote {
   background: var(--z-alt);
-  border-radius: 0 var(--z-radius-control) var(--z-radius-control) 0;
+  border-radius: 0;
+  border-start-end-radius: var(--z-radius-control);
+  border-end-end-radius: var(--z-radius-control);
   padding: 1rem 1.25rem;
 }
 
@@ -199,7 +201,7 @@ h3,
 
 .markdown th {
   font-family: var(--z-font-display);
-  text-align: left;
+  text-align: start;
 }
 
 /*
@@ -273,7 +275,7 @@ h3,
 
 /* Task-list checklist on the handover page. */
 .markdown .contains-task-list {
-  padding-left: 0;
+  padding-inline-start: 0;
   list-style: none;
 }
 
@@ -281,7 +283,7 @@ h3,
   accent-color: var(--z-accent);
   inline-size: 1.05rem;
   block-size: 1.05rem;
-  margin-right: 0.6rem;
+  margin-inline-end: 0.6rem;
   vertical-align: -0.15rem;
 }
 
@@ -327,7 +329,7 @@ h3,
   display: inline-flex;
   align-items: center;
   min-height: var(--z-tap);
-  margin-left: 0.5rem;
+  margin-inline-start: 0.5rem;
   padding: 0.5rem 1rem;
   border-radius: var(--z-radius-control);
   background: var(--z-accent);
@@ -371,14 +373,39 @@ h3,
   }
 }
 
+/*
+ * Docusaurus mirrors every left and right of this file in a right-to-left build. The search theme flips its key hints
+ * itself as well, which puts them back under the glass: this side is written for the mirror to turn.
+ */
+html[dir='rtl'] .navbar__search [class*='searchHintContainer'] {
+  left: auto;
+  right: 0.625rem;
+}
+
+[dir='rtl'] [class*='iconExternalLink'] {
+  scale: -1 1;
+}
+
 @media (max-width: 400px) {
   .navbar__brand .navbar__title {
     display: none;
   }
 
   .navbar {
-    padding-left: 0.5rem;
-    padding-right: 0.5rem;
+    padding-inline: 0.5rem;
+  }
+}
+
+/* The narrowest phones: a long label takes two lines instead of pushing the bar's controls together. */
+@media (max-width: 380px) {
+  .navbar__items .navbar-cta {
+    max-width: 6.25rem;
+    margin-inline-start: 0.25rem;
+    padding: 0.25rem 0.6rem;
+    font-size: 0.8125rem;
+    line-height: 1.25;
+    text-align: center;
+    white-space: normal;
   }
 }
 

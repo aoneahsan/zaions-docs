@@ -1,0 +1,30 @@
+{
+  "title": {
+    "message": "documentation Zaions",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Zaions",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Get Zaions": {
+    "message": "Obtenir Zaions",
+    "description": "Navbar item with label Get Zaions"
+  },
+  "item.label.Start a project": {
+    "message": "Démarrer un projet",
+    "description": "Navbar item with label Start a project"
+  },
+  "item.label.zaions.com": {
+    "message": "zaions.com",
+    "description": "Navbar item with label zaions.com"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play",
+    "description": "Navbar item with label Google Play"
+  },
+  "item.label.All apps": {
+    "message": "All apps",
+    "description": "Navbar item with label All apps"
+  }
+}

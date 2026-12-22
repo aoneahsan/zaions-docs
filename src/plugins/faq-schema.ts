@@ -14,6 +14,10 @@ const FAQ_PAGES = [
   {route: '', expected: 5, questionsOnly: true, answerBlocks: 'p, ul, ol'},
 ] as const;
 
+/** How a question and a sentence end across the ten languages (Chinese, Japanese, Hindi, Arabic and Urdu marks). */
+const QUESTION_END = /[?？؟]$/;
+const SENTENCE_END = /[.?!。？！।؟۔]$/;
+
 /** Squeezes whitespace (and the zero-width space Docusaurus puts in hash links) to single spaces. */
 function clean(text: string): string {
   return text.replace(/\u200b/g, '').replace(/\s+/g, ' ').trim();
@@ -45,9 +49,15 @@ function dropTrailingPageLink($: CheerioAPI, paragraph: Element): void {
       .map((node) => $(node).text())
       .join(''),
   );
-  if (/[.?!]$/.test(before)) {
+  if (SENTENCE_END.test(before)) {
     $(last).remove();
   }
+}
+
+/** The "**Next:** [page](…)" pointer closing a page in any language: a bold lead-in ending in a colon, then a page link. */
+function isNextLine(block: ReturnType<CheerioAPI>): boolean {
+  const lead = block.children().first();
+  return lead.is('strong') && /[:：]$/.test(clean(lead.text())) && lead.next().is('a') && clean(block.text()).startsWith(clean(lead.text()));
 }
 
 /**
@@ -64,10 +74,10 @@ export function extractFaq(html: string, questionsOnly = false, answerBlocks = '
   $('article .theme-doc-markdown h2').each((_index, heading) => {
     $(heading).find('.hash-link').remove();
     const question = clean($(heading).text());
-    if (questionsOnly && !question.endsWith('?')) return;
+    if (questionsOnly && !QUESTION_END.test(question)) return;
     const parts: string[] = [];
     let next = $(heading).next();
-    while (next.length > 0 && next.is(answerBlocks) && !/^Next:/.test(clean(next.text()))) {
+    while (next.length > 0 && next.is(answerBlocks) && !isNextLine(next)) {
       const paragraph = next.clone();
       dropTrailingPageLink($, paragraph.get(0) as Element);
       parts.push(clean(paragraph.text()));
@@ -110,7 +120,8 @@ export default function faqSchemaPlugin(context: LoadContext): Plugin {
         const node = {
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
-          url: `${context.siteConfig.url}/${route ? `${route}/` : ''}`,
+          url: `${context.siteConfig.url}${context.baseUrl}${route ? `${route}/` : ''}`,
+          inLanguage: context.i18n.localeConfigs[context.i18n.currentLocale]?.htmlLang ?? context.i18n.currentLocale,
           mainEntity: pairs.map(({question, answer}) => ({
             '@type': 'Question',
             name: question,

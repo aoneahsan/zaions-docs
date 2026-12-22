@@ -2,7 +2,7 @@
 
 <!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), package pass — 2026-12-03
 
-**Last Updated:** 2026-12-03. Claude Code reads `CLAUDE.md`; other agents read `AGENTS.md`. The two are
+**Last Updated:** 2026-12-22. Claude Code reads `CLAUDE.md`; other agents read `AGENTS.md`. The two are
 identical except this header line. Change both together. Fleet law auto-loads from `~/.claude/rules/`;
 never copy it here.
 
@@ -38,6 +38,15 @@ primary branch `main`. The approved copy lives in the parent planning kit (`../`
 ## Commands
 
 `yarn start` / `yarn serve` on port **5971** · `yarn build` (link check; needs ≥ 1 commit) · `yarn typecheck`.
+
+## Languages
+
+Ten: English at `/`, the other nine at `/<code>/`. `src/data/locales.ts` is the one list; `ready: true` puts a language in the
+build. Pages live in `i18n/<code>/docusaurus-plugin-content-docs/current/`, interface words in `i18n/<code>/*.json`. A page
+change in English is finished only when the nine others carry it: `yarn i18n:check` (first in `yarn build`) fails on a missing
+page or key, a changed link, component, placeholder or plural set, and English left behind. `yarn i18n:check <code>` checks
+one language, ready or not. Prices, email addresses and product counts stay components. The header globe and the footer button
+open the same list (`src/components/LocaleChoice/`).
 
 ## Where things live
 

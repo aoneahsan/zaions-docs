@@ -1,5 +1,8 @@
 import React, {useCallback, useEffect, useRef, useState} from 'react';
+import Link from '@docusaurus/Link';
+import {translate} from '@docusaurus/Translate';
 import OriginalFooter from '@theme-original/Footer';
+import {bandWords} from './words';
 import roster from '@site/src/data/ecosystem.json';
 
 /** The main products, in the roster's own order; the full list is /ecosystem/. */
@@ -22,6 +25,7 @@ function readInView(track: HTMLElement): [number, number] {
 
 /** Every main product is in the served page; the buttons and the timer only scroll the row. */
 export default function Footer(props: React.ComponentProps<typeof OriginalFooter>): React.JSX.Element {
+  const words = bandWords();
   const track = useRef<HTMLUListElement>(null);
   const [[from, to], setInView] = useState<[number, number]>([1, 1]);
   const [manualPause, setManualPause] = useState(false);
@@ -62,7 +66,7 @@ export default function Footer(props: React.ComponentProps<typeof OriginalFooter
   return <>
     <section
       className="zaions-ecosystem"
-      aria-label="More from Zaions"
+      aria-label={words.title}
       onMouseEnter={() => setInteracting(true)}
       onMouseLeave={() => setInteracting(false)}
       onFocus={() => setInteracting(true)}
@@ -70,25 +74,25 @@ export default function Footer(props: React.ComponentProps<typeof OriginalFooter
     >
       <div className="container">
         <div className="zaions-ecosystem__head">
-          <div><h2>More from Zaions</h2><p>The team behind these docs runs other software too. Open a product, or read why it exists.</p></div>
+          <div><h2>{words.title}</h2><p>{words.intro}</p></div>
           <div className="zaions-ecosystem__controls">
-            <button type="button" onClick={() => move(-1)} aria-label="Previous product">Previous</button>
-            <span aria-live={manualPause || interacting ? 'polite' : 'off'}>{to > from ? `${from}–${to}` : from} / {products.length}</span>
-            <button type="button" onClick={() => move(1)} aria-label="Next product">Next</button>
-            <button type="button" aria-pressed={manualPause} onClick={() => setManualPause(!manualPause)}>{manualPause ? 'Play' : 'Pause'}</button>
+            <button type="button" onClick={() => move(-1)} aria-label={words.previousLabel}>{words.previous}</button>
+            <span dir="ltr" aria-live={manualPause || interacting ? 'polite' : 'off'}>{to > from ? `${from}–${to}` : from} / {products.length}</span>
+            <button type="button" onClick={() => move(1)} aria-label={words.nextLabel}>{words.next}</button>
+            <button type="button" aria-pressed={manualPause} onClick={() => setManualPause(!manualPause)}>{manualPause ? words.play : words.pause}</button>
           </div>
         </div>
         <ul className="zaions-ecosystem__track" ref={track}>
           {products.map((product) => (
             <li className="zaions-ecosystem__card" key={product.id}>
               <img src={`/img/ecosystem/${product.id}.svg`} alt="" width="48" height="48" loading="lazy" />
-              <h3>{product.name}</h3>
-              <p>{product.line}</p>
-              <div className="zaions-ecosystem__links"><a href={product.liveUrl}>Visit {product.visitName}</a><a href={`/ecosystem/${product.id}/`} aria-label={`Details about ${product.name}`}>Details</a></div>
+              <h3><bdi>{product.name}</bdi></h3>
+              <p>{translate({id: `docs.band.line.${product.id}`, message: product.line})}</p>
+              <div className="zaions-ecosystem__links"><a href={product.liveUrl}>{words.visit(product.visitName)}</a><Link to={`/ecosystem/${product.id}/`} aria-label={words.detailsLabel(product.name)}>{words.details}</Link></div>
             </li>
           ))}
         </ul>
-        <a className="zaions-ecosystem__all" href="/ecosystem/">See all products from Zaions</a>
+        <Link className="zaions-ecosystem__all" to="/ecosystem/">{words.all}</Link>
       </div>
     </section>
     <OriginalFooter {...props} />

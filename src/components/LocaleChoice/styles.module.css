@@ -1,0 +1,40 @@
+/* The language button, drawn like the site's other quiet buttons. The footer's list opens upward, the header's down. */
+.language { position: relative; display: inline-block; text-align: start; }
+.footer { margin-block-end: 1rem; }
+
+.button {
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: var(--z-tap); padding: 0.4rem 0.9rem;
+  border: 1px solid var(--z-line-strong); border-radius: var(--z-radius-control); color: var(--z-ink);
+  font-family: var(--z-font-display); font-weight: 600; list-style: none; cursor: pointer; user-select: none;
+  transition: border-color 200ms var(--z-ease), color 200ms var(--z-ease);
+}
+.button::-webkit-details-marker { display: none; }
+.button:hover { border-color: var(--z-accent-ink); color: var(--z-accent-ink); }
+.chevron { transition: transform 200ms var(--z-ease); }
+.language[open] .chevron { transform: rotate(180deg); }
+
+.list {
+  position: absolute; z-index: 20;
+  width: max-content; min-width: 12rem; max-height: min(70vh, 32rem); overflow-y: auto;
+  margin: 0; padding: 0.35rem; list-style: none;
+  border: 1px solid var(--z-line); border-radius: var(--z-radius-card);
+  background: var(--z-raised); box-shadow: 0 0.75rem 2rem oklch(0.19 0.016 300 / 0.18);
+}
+.choice {
+  display: flex; align-items: center; min-height: var(--z-tap); padding: 0.5rem 0.8rem;
+  border-radius: var(--z-radius-control); color: var(--z-ink); text-decoration: none;
+}
+.choice:hover { background: var(--z-alt); color: var(--z-ink); text-decoration: none; }
+.chosen { background: var(--z-accent-soft); color: var(--z-accent-ink); font-weight: 700; }
+
+.footer .list { inset-inline-start: 0; inset-block-end: calc(100% + 0.4rem); }
+.header .list { inset-inline-end: 0; inset-block-start: calc(100% + 0.4rem); }
+.header .button { border-color: transparent; padding-inline: 0.6rem; font-weight: 500; }
+.header .button:hover { background: var(--z-alt); }
+
+/* Below the theme's phone width the bar has room for the globe alone; its accessible name still says the language. */
+@media (max-width: 996px) {
+  .header .button { justify-content: center; min-width: var(--z-tap); padding-inline: 0.4rem; }
+  .header .name, .header .chevron { display: none; }
+  .header .list { position: fixed; inset-inline: auto 0.5rem; inset-block-start: calc(var(--ifm-navbar-height) + 0.25rem); }
+}
