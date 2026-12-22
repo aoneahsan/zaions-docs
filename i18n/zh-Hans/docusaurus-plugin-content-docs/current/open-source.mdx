@@ -1,0 +1,53 @@
+---
+title: '面向开发者的开源清理工具'
+sidebar_label: '开源工具'
+description: 'Zaions 团队的三款磁盘清理工具，均采用 MIT 许可证：Windows 用 windowsweep，macOS 用 macleanup，Linux 用 linux-cleanup。'
+slug: /open-source
+sidebar_position: 7
+---
+
+# 开源工具
+
+我们有三款开源工具，每个操作系统一款：Windows 用 windowsweep，macOS 用 macleanup，Linux 用 linux-cleanup。它们帮开发者找回被缓存和构建残留占用的磁盘空间，都采用 MIT 许可证，放在公开仓库里，您可以逐行阅读。windowsweep 和 macleanup 在动任何路径之前都会把它列出来。在 Linux 上，linux-cleanup 处理每个类别之前都会询问，`--scan` 会先显示所有目标。
+
+客户的项目我们不公开，除非客户要求展示。这三款是我们自己的。
+
+<StartProject />
+
+## 为什么会有这些工具？
+
+为了清理系统清理工具不知道的地方：软件包缓存、构建缓存、模拟器镜像，还有几个月前就做完的项目留下的 `node_modules`。手动清理意味着要自己维护一份路径清单，还得记住哪些可以放心删。这些工具替您保存了这份清单，而且从设计上就很谨慎：它们都会删除文件，每份 README 也都清楚写明哪些删除无法撤销。
+
+## Windows：windowsweep
+
+一款了解开发文件夹的清理工具，适用于 Windows 10（1809 及更高版本）和 Windows 11。用 `npx windowsweep` 即可运行，无需安装；它绝不处理个人文件夹，从不跟随目录联接（指向磁盘其他位置的文件夹快捷方式），默认保留您最近 100 天内用过的缓存。请先运行 `npx windowsweep --scan`，它不会删除任何东西。命令行工具不发出任何网络请求。
+
+它还有 Windows 桌面版：一个操作同一引擎的窗口，以 `.exe` 和 `.msi` 安装程序发布。
+
+有两点限制。
+
+安装程序没有使用付费的代码签名证书签名，所以第一次运行时 Windows SmartScreen 会发出警告。每个版本都带有应用自身更新程序会核对的签名，还有 SHA-256 校验和，也就是能证明文件没有被改动的指纹。另外，与命令行不同，桌面窗口会发送使用情况和崩溃报告，没有关闭它们的开关；README 列出了绝不会发送的内容，包括文件路径、文件夹名称和您的用户名。
+
+[仓库和 README](https://github.com/aoneahsan/windowsweep#readme) · [版本发布](https://github.com/aoneahsan/windowsweep/releases)
+
+## macOS：macleanup
+
+适用于 macOS 11 Big Sur 或更高版本的清理工具，支持 Apple Silicon 和 Intel，共 28 个部分，从开发缓存到不再使用的应用。默认情况下，凡是会删除内容的部分都会先询问，`--dry-run` 则完全不碰磁盘。整个工具只有两个易读的文件，运行之前您可以先看一遍。没有遥测，也不发出网络请求，除非您让它检查更新。有些部分会永久删除，其中包括清空废纸篓，README 里都有标注。
+
+[仓库和 README](https://github.com/aoneahsan/macleanup#readme)
+
+## Linux：linux-cleanup
+
+用于 Linux 的 Bash 清理工具，也支持 WSL2（适用于 Linux 的 Windows 子系统，可以在 Windows 里运行 Linux）。用 `npx linux-cleanup` 运行。默认只删除 100 天以上未使用的文件，拒绝在您的个人文件夹里工作，也不发出任何网络请求。删除是永久的，无法撤销，所以请先运行 `npx linux-cleanup --scan`，它会显示可以回收多少空间，但不删除任何东西。
+
+[仓库和 README](https://github.com/aoneahsan/linux-cleanup#readme)
+
+## 从中能看出我们怎样工作？
+
+为客户工作时，我们也是同样的习惯。windowsweep 的仓库在每次改动时都会运行检查，您可以打开[检查记录](https://github.com/aoneahsan/windowsweep/actions)，看看运行了什么、是否通过。它的 Windows 应用已经上线，也是我们目前唯一的桌面应用。如果您需要自己的桌面应用或命令行工具，流程同样是那四步，需求也会有单独的书面报价。
+
+[zaions.com 上的桌面应用服务](https://zaions.com/services/desktop-apps)
+
+**下一篇：**[常见问题](./faq.mdx)，大家在找我们之前常问的事，简短作答。
+
+<StartProject />
