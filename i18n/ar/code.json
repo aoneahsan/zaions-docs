@@ -7,7 +7,7 @@
     "message": "(يفتح في علامة تبويب جديدة)"
   },
   "theme.IconExternalLink.ariaLabel": {
-    "message": "(opens in new tab)",
+    "message": "(يفتح في علامة تبويب جديدة)",
     "description": "The ARIA label for the external link icon"
   },
   "cta.start": {
@@ -617,7 +617,7 @@
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {
-    "message": "View All Authors",
+    "message": "عرض كل الكتّاب",
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {

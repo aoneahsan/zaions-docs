@@ -8,6 +8,7 @@
  * - Every page: one `<title>`, one description, one self-canonical in the slashed form, no `noindex` except
  *   the 404 page and `/search`; every JSON-LD block parses (SA-P24, P29, P30).
  * - Every `sitemap.xml` URL is slashed and exists in the output.
+ * - Every language's search index holds that language's own words, not only what English rules leave of them.
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
@@ -118,6 +119,36 @@ export function checkLocale({outDir, prefix, siteUrl, skip}: {
   return problems.map((problem) => `${prefix || '/'} ${problem}`);
 }
 
+/** The letters a language's indexed words are written in; English rules drop words made only of the first six. */
+const SCRIPTS: Record<string, RegExp> = {
+  'zh-Hans': /^\p{Script=Han}{2,}$/u,
+  ja: /^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]{2,}$/u,
+  hi: /^\p{Script=Devanagari}{2,}$/u,
+  ar: /^\p{Script=Arabic}{2,}$/u,
+  ur: /^\p{Script=Arabic}{2,}$/u,
+  ru: /^\p{Script=Cyrillic}{2,}$/u,
+};
+const LATIN_STEMMERS: Record<string, string> = {es: 'stemmer-es', fr: 'stemmer-fr', 'pt-BR': 'stemmer-pt'};
+const LEAST_WORDS = 300;
+
+/**
+ * Checks that a language's pages were indexed by its own rules.
+ * @param outDir - the locale's output folder
+ * @param locale - the locale code
+ * @returns the problems found
+ */
+export function searchProblems(outDir: string, locale: string): string[] {
+  const file = readdirSync(outDir).find((name) => /^search-index.*\.json$/.test(name));
+  if (!file) return [`/${locale} has no search index`];
+  const parts = JSON.parse(readFileSync(path.join(outDir, file), 'utf8')) as {index: {pipeline: string[]; invertedIndex: [string, unknown][]}}[];
+  const stemmer = LATIN_STEMMERS[locale];
+  if (stemmer) return parts.every(({index}) => index.pipeline.includes(stemmer)) ? [] : [`/${locale} search index was built without ${stemmer}`];
+  const script = SCRIPTS[locale];
+  if (!script) return [`/${locale} has no search check: add its script to SCRIPTS`];
+  const words = new Set(parts.flatMap(({index}) => index.invertedIndex.map(([word]) => word)).filter((word) => script.test(word)));
+  return words.size >= LEAST_WORDS ? [] : [`/${locale} search index holds ${words.size} words in its own script, expected ${LEAST_WORDS} or more`];
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   // The site root is the nearest folder above this file holding docusaurus.config.ts (plugins/ or src/plugins/).
   let siteDir = path.dirname(fileURLToPath(import.meta.url));
@@ -135,6 +166,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   problems.push(...checkProductBand(siteDir, buildDir));
   for (const locale of builtLocales) {
     problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, skip: new Set()}));
+    problems.push(...searchProblems(path.join(buildDir, locale), locale));
   }
   if (problems.length > 0) {
     process.stderr.write(`seo-contract: ${problems.length} problem(s)\n${problems.slice(0, 60).join('\n')}\n`);

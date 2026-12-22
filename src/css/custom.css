@@ -459,7 +459,10 @@ html[dir='rtl'] .navbar__search [class*='searchHintContainer'] {
 .footer__link-item {
   display: inline-flex;
   align-items: center;
+  /* A long label (Russian) wraps inside its column; without this it widened the whole page on a phone. */
+  max-width: 100%;
   min-height: var(--z-tap);
+  line-height: 1.5;
 }
 
 .footer__item {

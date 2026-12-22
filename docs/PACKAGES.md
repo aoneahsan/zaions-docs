@@ -1,6 +1,6 @@
 # Packages
 
-**Last updated:** 2026-12-03
+**Last updated:** 2026-12-22
 
 `package.json` and `yarn.lock` are the exact version authority. This Docusaurus site uses Yarn 4.19.0 on
 Node 26.14.0 LTS (`.nvmrc`, `engines.node >=26.14.0`). TypeScript is on `~7.0.2`: this site runs no
@@ -13,6 +13,17 @@ After any update, run `yarn install --immutable`, `yarn typecheck`, and `yarn bu
 `build` runs with `NODE_OPTIONS=--no-experimental-webstorage`: Docusaurus' SSG touches Node 26's disabled
 `localStorage` and prints an ExperimentalWarning. Upstream has no option; re-check on each Docusaurus minor and
 remove the flag when a build without it prints nothing.
+
+Search has two workarounds since the site is in ten languages (2026-12-22):
+
+- `@easyops-cn/docusaurus-search-local` 0.55.3 sets its language up once per process, so every language after English
+  was indexed by English rules. `src/plugins/search-per-language.ts` resets it as each language loads. Remove it when
+  `buildIndex` no longer keeps `pluginInitialized` between languages.
+- `lunr-languages` 1.24.0: the Hindi module cuts words with a Thai word-cutter and returns plain strings, which breaks the
+  index. `.yarn/patches/lunr-languages-*.patch` removes that tokenizer; Hindi has spaces between words. Remove the patch
+  and the `resolutions` entry when a release fixes `lunr.hi.js`.
+
+Re-check both on each release of either package. `yarn seo:contract` fails if a language's index loses its own words.
 
 ## History
 

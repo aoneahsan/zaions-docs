@@ -19,16 +19,16 @@ export interface DocsLocale {
 
 export const LOCALES: readonly DocsLocale[] = [
   {code: 'en', name: 'English', dir: 'ltr', intl: 'en-US', search: ['en'], ready: true},
-  {code: 'zh-Hans', name: '简体中文', dir: 'ltr', intl: 'zh-Hans-CN', search: ['en', 'zh'], ready: false},
-  {code: 'hi', name: 'हिन्दी', dir: 'ltr', intl: 'hi-IN', search: ['en', 'hi'], ready: false},
-  {code: 'es', name: 'Español', dir: 'ltr', intl: 'es-419', search: ['en', 'es'], ready: false},
-  {code: 'ar', name: 'العربية', dir: 'rtl', intl: 'ar-u-nu-latn', search: ['en', 'ar'], ready: false},
-  {code: 'fr', name: 'Français', dir: 'ltr', intl: 'fr-FR', search: ['en', 'fr'], ready: false},
-  {code: 'pt-BR', name: 'Português (Brasil)', dir: 'ltr', intl: 'pt-BR', search: ['en', 'pt'], ready: false},
-  {code: 'ru', name: 'Русский', dir: 'ltr', intl: 'ru-RU', search: ['en', 'ru'], ready: false},
-  {code: 'ja', name: '日本語', dir: 'ltr', intl: 'ja-JP', search: ['en', 'ja'], ready: false},
+  {code: 'zh-Hans', name: '简体中文', dir: 'ltr', intl: 'zh-Hans-CN', search: ['en', 'zh'], ready: true},
+  {code: 'hi', name: 'हिन्दी', dir: 'ltr', intl: 'hi-IN', search: ['en', 'hi'], ready: true},
+  {code: 'es', name: 'Español', dir: 'ltr', intl: 'es-419', search: ['en', 'es'], ready: true},
+  {code: 'ar', name: 'العربية', dir: 'rtl', intl: 'ar-u-nu-latn', search: ['en', 'ar'], ready: true},
+  {code: 'fr', name: 'Français', dir: 'ltr', intl: 'fr-FR', search: ['en', 'fr'], ready: true},
+  {code: 'pt-BR', name: 'Português (Brasil)', dir: 'ltr', intl: 'pt-BR', search: ['en', 'pt'], ready: true},
+  {code: 'ru', name: 'Русский', dir: 'ltr', intl: 'ru-RU', search: ['en', 'ru'], ready: true},
+  {code: 'ja', name: '日本語', dir: 'ltr', intl: 'ja-JP', search: ['en', 'ja'], ready: true},
   // lunr has no Urdu pipeline. The Persian one's word characters take in every Urdu letter; the Arabic one's do not.
-  {code: 'ur', name: 'اردو', dir: 'rtl', intl: 'ur-PK-u-nu-latn', search: ['en', 'fa'], ready: false},
+  {code: 'ur', name: 'اردو', dir: 'rtl', intl: 'ur-PK-u-nu-latn', search: ['en', 'fa'], ready: true},
 ];
 
 export const DEFAULT_LOCALE = 'en';

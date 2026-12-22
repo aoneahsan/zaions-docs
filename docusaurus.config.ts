@@ -6,6 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import faqSchemaPlugin from './src/plugins/faq-schema';
 import rehypeTableLabels from './src/plugins/rehype-table-labels';
 import rehypeZaionsLinks from './src/plugins/rehype-zaions-links';
+import {resetSearchLanguage} from './src/plugins/search-per-language';
 import {BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE} from './src/data/blog';
 import {DEFAULT_LOCALE, LOCALES, builtLocales, localeInfo, zaionsHref} from './src/data/locales';
 import {agencyIn, companyEmail} from './src/data/site';
@@ -17,6 +18,7 @@ const SITE_URL = 'https://docs.zaions.com';
 /** Docusaurus loads this file once per language and names it here: its links, script font and search follow it. */
 const LOCALE = localeInfo(process.env.DOCUSAURUS_CURRENT_LOCALE ?? DEFAULT_LOCALE);
 const BUILT = builtLocales(process.env.DOCS_LOCALES);
+resetSearchLanguage();
 const agency = agencyIn(LOCALE.code);
 const SCRIPT_FACE = `./src/css/script-faces/${LOCALE.code}.css`;
 /** The language's code.json also holds the site's own name and tagline, which Docusaurus does not translate itself. */

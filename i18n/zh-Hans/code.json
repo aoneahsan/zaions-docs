@@ -7,7 +7,7 @@
     "message": "（在新标签页中打开）"
   },
   "theme.IconExternalLink.ariaLabel": {
-    "message": "(opens in new tab)",
+    "message": "（在新标签页中打开）",
     "description": "The ARIA label for the external link icon"
   },
   "cta.start": {

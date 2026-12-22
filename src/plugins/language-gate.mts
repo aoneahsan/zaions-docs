@@ -20,6 +20,8 @@ const CATALOGUES = [
 const INTERNAL = /^(?:MANUAL-TASKS|PACKAGES)\.md$|^(?:search-consoles|story)\//;
 /** Names, addresses and file names that read the same in every language. */
 const SAME_EVERYWHERE = /^(?:Zaions( docs)?|zaions\.com|Google Play|[a-z-]+\.(?:xml|txt)|RSS|Blog|[\w.+-]+@[\w.-]+)$/;
+/** Languages not written in Latin letters: words there with none of their own letters were left in English. */
+const OWN_SCRIPT = new Set(['zh-Hans', 'hi', 'ar', 'ru', 'ja', 'ur']);
 const problems: string[] = [];
 
 const read = (file: string): string => readFileSync(path.join(ROOT, file), 'utf8');
@@ -38,6 +40,8 @@ function checkMessage(where: string, source: string, target: string, locale: str
   }
   if (source === target && /[A-Za-z]{3}/.test(source.replace(/\{\w+\}/g, '')) && !SAME_EVERYWHERE.test(source) && source.split(/\s+/).length > 1) {
     problems.push(`${where}: still English`);
+  } else if (OWN_SCRIPT.has(locale) && /[A-Za-z]{3}/.test(target.replace(/\{\w+\}/g, '')) && !/(?!\p{Script=Latin})\p{L}/u.test(target) && !SAME_EVERYWHERE.test(target)) {
+    problems.push(`${where}: no letters of its own script: ${target}`);
   }
 }
 
