@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Zaions 文档</title>
+    <link>https://docs.zaions.com/zh-Hans/</link>
+    <description>Zaions 项目的完整流程：撰写项目需求、书面报价、里程碑链接、套餐、交付以及支付账单。</description>
+    <language>zh-Hans</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://docs.zaions.com/zh-Hans/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>您会看到什么，最终归您什么</title>
+      <link>https://docs.zaions.com/zh-Hans</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions 的项目如何一步步进行：填写项目需求、书面报价、里程碑链接、套餐、交付，以及如何支付账单。了解每一步您会看到什么，最终哪些内容归您所有。</description>
+    </item>
+    <item>
+      <title>Ahsan Mahmood 与 Zaions 团队</title>
+      <link>https://docs.zaions.com/zh-Hans/about-developer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/about-developer</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood 带领 Zaions 团队。在这里了解公司的愿景、新版 zaions.com 的重要日期，以及网站和应用是怎样开发的，用了哪些技术。</description>
+    </item>
+    <item>
+      <title>在网页和 Android 上获取 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/apps</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/apps</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions 发布在哪里：zaions.com 网站、Google Play 上与网站内容相同的 Android 应用，以及这份介绍项目如何进行的文档，全部入口都在这一页。</description>
+    </item>
+    <item>
+      <title>如何写项目需求：该包含哪些内容</title>
+      <link>https://docs.zaions.com/zh-Hans/brief</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/brief</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>发给 Zaions 的项目需求该写什么？逐项说明每个字段，并附一个好的示例。只有姓名和电子邮箱必填，餐巾纸上的草图也足够作为开始。</description>
+    </item>
+    <item>
+      <title>Zaions 的产品</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>看看 Zaions 团队开发并运营的其他软件：应用、扩展、游戏和软件包。每款产品都有一个简短的介绍页面，说明它能做什么，并附上网站链接。</description>
+    </item>
+    <item>
+      <title>AchatAI，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/achat</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/achat</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AchatAI 是网页和 Android 上的聊天应用，只和您选择的人聊天。通过用户名、链接或二维码就能找到对方，不需要手机号码。</description>
+    </item>
+    <item>
+      <title>aoneahsan.com，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/aoneahsan-portfolio</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/aoneahsan-portfolio</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood 是 Zaions 的创始人，也是拉合尔的全栈开发者。他的网站展示了网页、Google Play 和扩展商店里的 29 款线上产品。</description>
+    </item>
+    <item>
+      <title>CallVault，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/callvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/callvault</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CallVault 在 Android 上录制通话，使用手机提供的音频来源；之后可以在手机上的录音库里收听、搜索、添加备注和导出，也可以开启私人云备份。</description>
+    </item>
+    <item>
+      <title>Capacitor Auth Manager，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/capacitor-auth-manager</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/capacitor-auth-manager</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Capacitor Auth Manager 让 Capacitor 应用用同一个调用完成 Google 登录，支持网页、Android 和 iOS。不需要 Firebase，第 4 版只启用 Google。</description>
+    </item>
+    <item>
+      <title>ClearHire，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/clearhire</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/clearhire</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ClearHire 把 50 多个求职工具、结构化简历编辑器和工作经历放在一起；前雇主可以确认公司、职位和日期，回复会显示在对应的记录旁边。</description>
+    </item>
+    <item>
+      <title>Eat This，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/eatthis</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/eatthis</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Eat This 可以按营养素、身体感受或一天中的时间查找食物，显示一份食物能提供多少营养，并提醒哪些问题应该去问医生。</description>
+    </item>
+    <item>
+      <title>Empora，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/empora</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Empora 把 WooCommerce 的商店模块放进一个 WordPress 插件。店主只开启需要的模块，网页控制台负责管理许可证和可选的商店连接。</description>
+    </item>
+    <item>
+      <title>HabitForge，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/habitforge</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/habitforge</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>HabitForge 把坚持变成一根看得见的绳子：每次打卡都会变粗，停下来的地方会散开。还可以和朋友一起参加挑战，在网页和 Android 上使用。</description>
+    </item>
+    <item>
+      <title>LabFlow，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/labflow</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/labflow</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LabFlow 管理医学实验室的完整流程：患者、检验单、样本和结果都在同一个系统里，还有审批、账单、库存和质量控制，从草稿到发布都有记录。</description>
+    </item>
+    <item>
+      <title>LifeWell，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/lifewell</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell 把您生命中的人和时刻放在一起：每个人都有一页，记下他们告诉您的事；还有家谱、照片和笔记。可以在网页和 Android 上使用。</description>
+    </item>
+    <item>
+      <title>linux-cleanup，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/linux-cleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/linux-cleanup</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>linux-cleanup 会列出可以清除的缓存路径，并在真正删除之前先试运行。提供 Linux x86_64 桌面应用，也有 MIT 许可证的命令行工具。</description>
+    </item>
+    <item>
+      <title>macleanup，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/macleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/macleanup</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>macleanup 把 Mac 的清理分成 28 个编号的部分。试运行会显示将要清除的内容，但不会删除任何东西；会删除文件的部分都会先询问您。</description>
+    </item>
+    <item>
+      <title>Native Update，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/native-update</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Native Update 让 Capacitor 应用的改动无需等待商店审核：通过托管服务或您自己的服务器在线更新，还能在应用内提示更新和评价。</description>
+    </item>
+    <item>
+      <title>NetCage，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/netcage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/netcage</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NetCage 可以只针对一款 Android 应用切断 Wi-Fi、移动数据或两者，手机的其他部分照常联网；还可以按选定的日期和时间自动执行规则。</description>
+    </item>
+    <item>
+      <title>PregnancyPal，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/pregnancypal</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/pregnancypal</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PregnancyPal 按周记录孕期，旁边就是营养和运动。血压、症状、胎动和产检预约都可以记在一处，付费方案还提供就诊用的单页报告。</description>
+    </item>
+    <item>
+      <title>Rent Party，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/rentparty</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party 是一款可以暂停的买地产游戏。大家轮流用一部手机、和电脑角色对战，或者在线开一个房间；继续时，地契都还在原处。</description>
+    </item>
+    <item>
+      <title>SlackVault，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/slackvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/slackvault</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SlackVault 把您的 Slack 方案仍能返回的消息、消息列和表情回应，复制到您团队自己的 Firebase 项目里，只申请读取权限。</description>
+    </item>
+    <item>
+      <title>SMS App，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/smsapp</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/smsapp</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SMS App 用您自己 Android 手机里的 SIM 卡，把同一条短信发给许多巴基斯坦手机号码。准备好名单，由您开始发送，也可以随时暂停。</description>
+    </item>
+    <item>
+      <title>Strata Storage，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/strata-storage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/strata-storage</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Strata Storage 用同一个接口访问 localStorage、IndexedDB、Cookie 和设备的原生存储，没有任何依赖，支持网页、iOS 和 Android。</description>
+    </item>
+    <item>
+      <title>Tilawah，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/tilawah</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/tilawah</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tilawah 提供 Tajweed 和 Tafseer 的录制课程，按自己的节奏学习，并记录进度；还可以按您所在的时区，预约一对一的实时诵读课。</description>
+    </item>
+    <item>
+      <title>Trizlink，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/trizlink</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/trizlink</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Trizlink 生成短链接，结尾由您自己选。更换目标地址，链接保持不变；还有链接主页，每个链接都带二维码，并附有它自己的大致点击统计。</description>
+    </item>
+    <item>
+      <title>Video Controls Plus，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/video-controls-plus</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/video-controls-plus</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Video Controls Plus 让您完全掌控任何 HTML5 视频：0.1× 到 16× 的速度、A–B 循环、逐帧播放、音量增强、截图和带时间点的笔记。</description>
+    </item>
+    <item>
+      <title>Waylock，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/waylock</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/waylock</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Waylock 是一款 Android 路线规划应用，为您的停靠点排好顺序，并在 Google Maps 中打开。目前处于内部测试阶段，尚未开放安装。</description>
+    </item>
+    <item>
+      <title>windowsweep，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/windowsweep</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/windowsweep</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>windowsweep 是一款 Windows 清理工具，动任何路径之前都会先列出来：33 个编号的部分，试运行不会清除任何东西，也不发出网络请求。</description>
+    </item>
+    <item>
+      <title>ZTools，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/ztools</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/ztools</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ZTools 把格式化、转换、编码和生成工具放在一处，可在网页、Google Play 和 Chrome Web Store 使用。每个工具都会说明它在哪里运行。</description>
+    </item>
+    <item>
+      <title>找我们之前常问的问题与解答</title>
+      <link>https://docs.zaions.com/zh-Hans/faq</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/faq</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>关于 Zaions 的简短解答：代码归谁所有、开发应用要多少钱、怎样看到进度、中途改动怎么办、是否提供维护、有哪些费用，以及团队在哪里。</description>
+    </item>
+    <item>
+      <title>交付后归您所有的内容：完整清单</title>
+      <link>https://docs.zaions.com/zh-Hans/handover</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/handover</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>交付时，代码仓库和设计文件都转给您，每个账号最终都在您名下，应用商店页面也从您自己的开发者账号发布。这里按项目类型列出全部内容。</description>
+    </item>
+    <item>
+      <title>项目如何进行：从项目需求到交付</title>
+      <link>https://docs.zaions.com/zh-Hans/how-a-project-runs</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/how-a-project-runs</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions 的每个项目都分四步：项目需求、书面方案和报价、每个里程碑结束时的可用版本链接，以及完整交付。每一步您都能亲眼看到，亲手打开。</description>
+    </item>
+    <item>
+      <title>面向开发者的开源清理工具</title>
+      <link>https://docs.zaions.com/zh-Hans/open-source</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/open-source</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions 团队的三款磁盘清理工具，均采用 MIT 许可证：Windows 用 windowsweep，macOS 用 macleanup，Linux 用 linux-cleanup。</description>
+    </item>
+    <item>
+      <title>套餐说明：哪一个适合您</title>
+      <link>https://docs.zaions.com/zh-Hans/packages</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/packages</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>您的项目适合 Zaions 的哪个套餐？这里说明每个套餐包含什么、哪些工作单独报价，以及与价格分开列出的运行费用有哪些。</description>
+    </item>
+    <item>
+      <title>如何支付账单：需要填写哪个编号</title>
+      <link>https://docs.zaions.com/zh-Hans/paying-an-invoice</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/paying-an-invoice</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>如何支付 Zaions 的账单或报价：在 zaions.com/payments 选择付款方式，复制相关信息，并在付款备注里填上账单编号，方便我们对应到您的项目。</description>
+    </item>
+    <item>
+      <title>页面导览，以及与 Zaions 合作的流程</title>
+      <link>https://docs.zaions.com/zh-Hans/tours-and-how-it-works</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/tours-and-how-it-works</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>在 zaions.com 的任何主要页面跟着导览看一遍，或阅读“与 Zaions 合作的流程”：从选择服务到交付，共六步，每一步都有对应的页面画面。</description>
+      <category>zaions.com</category>
+      <category>导览</category>
+      <category>入门</category>
+    </item>
+    <item>
+      <title>如何使用 zaions.com</title>
+      <link>https://docs.zaions.com/zh-Hans/using-zaions-com</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/using-zaions-com</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>zaions.com 在手机上是什么样子，外观面板可以改什么，第一次访问时底部的通知栏说了什么，以及“我们自己的产品”展示的是什么。</description>
+      <category>zaions.com</category>
+      <category>手机</category>
+      <category>外观</category>
+      <category>隐私</category>
+    </item>
+    <item>
+      <title>与其他开发方式的比较</title>
+      <link>https://docs.zaions.com/zh-Hans/compare</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>把 Zaions 的项目与大型公司、自由职业者、自己用 AI 做、自建团队以及按小时付费的开发人员放在一起比较，看看哪种方式适合您。</description>
+    </item>
+    <item>
+      <title>如果您用过 AI 应用生成工具</title>
+      <link>https://docs.zaions.com/zh-Hans/compare/ai-builder</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/compare/ai-builder</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>把 Zaions 的项目与自己用 AI 或无代码工具做应用放在一起：由谁来检查成果，以及怎样把您已经做好的部分带来，交给我们继续完成。</description>
+    </item>
+    <item>
+      <title>如果您合作过大型公司</title>
+      <link>https://docs.zaions.com/zh-Hans/compare/big-agency</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/compare/big-agency</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>把 Zaions 的项目与大型公司放在一起：谁来回复您的需求，您怎样看到进度，最后哪些归您所有，以及什么时候大型公司更合适。</description>
+    </item>
+    <item>
+      <title>如果您请过按小时付费的开发人员</title>
+      <link>https://docs.zaions.com/zh-Hans/compare/hourly-developers</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/compare/hourly-developers</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>把 Zaions 的项目与按小时付费的开发人员放在一起：谁来规划工作，价格由什么决定，以及什么时候按小时付费才是更好的选择。</description>
+    </item>
+    <item>
+      <title>如果您在考虑自建团队</title>
+      <link>https://docs.zaions.com/zh-Hans/compare/in-house</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/compare/in-house</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>把 Zaions 的项目与招聘自己的开发人员放在一起：什么时候自建团队才是对的，以及我们做的第一个版本怎样顺利转交给您的团队。</description>
+    </item>
+    <item>
+      <title>如果您请过自由职业者</title>
+      <link>https://docs.zaions.com/zh-Hans/compare/solo-freelancer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/compare/solo-freelancer</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>把 Zaions 的项目与一位自由职业者放在一起：哪些工作一个人就能做好，以及团队在设计、测试和交付上还能多带来什么。</description>
+    </item>
+  </channel>
+</rss>

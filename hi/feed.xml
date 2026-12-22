@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Zaions के डॉक्स</title>
+    <link>https://docs.zaions.com/hi/</link>
+    <description>Zaions का प्रोजेक्ट कैसे चलता है, एक-एक क़दम: ब्रीफ़ लिखना, लिखित एस्टिमेट, माइलस्टोन लिंक, पैकेज, हैंडओवर और इनवॉइस का भुगतान।</description>
+    <language>hi</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://docs.zaions.com/hi/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>क्या देखा जा सकता है और क्या आपका होगा</title>
+      <link>https://docs.zaions.com/hi</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का प्रोजेक्ट क़दम-दर-क़दम: ब्रीफ़ लिखना, लिखित एस्टिमेट, माइलस्टोन के लिंक, पैकेज, हैंडओवर और इनवॉइस का भुगतान, सब आसान शब्दों में।</description>
+    </item>
+    <item>
+      <title>Ahsan Mahmood और Zaions टीम</title>
+      <link>https://docs.zaions.com/hi/about-developer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/about-developer</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood Zaions टीम की अगुवाई करते हैं। कंपनी की सोच, नई zaions.com की अहम तारीख़ें, और साइट और ऐप कैसे बने, सब यहाँ।</description>
+    </item>
+    <item>
+      <title>Zaions को वेब और Android पर पाएँ</title>
+      <link>https://docs.zaions.com/hi/apps</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/apps</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions जहाँ-जहाँ मौजूद है: वेबसाइट zaions.com, वही साइट Google Play पर Android ऐप के रूप में, और ये पेज जो प्रोजेक्ट का सफ़र समझाते हैं।</description>
+    </item>
+    <item>
+      <title>ब्रीफ़ लिखना: उसमें क्या होना चाहिए</title>
+      <link>https://docs.zaions.com/hi/brief</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/brief</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions के प्रोजेक्ट ब्रीफ़ में क्या लिखें, एक-एक फ़ील्ड, एक अच्छे उदाहरण के साथ। सिर्फ़ नाम और ईमेल ज़रूरी हैं, शुरुआत के लिए एक नोट भी काफ़ी है।</description>
+    </item>
+    <item>
+      <title>Zaions के प्रोडक्ट</title>
+      <link>https://docs.zaions.com/hi/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions टीम का बनाया और चलाया बाक़ी सॉफ़्टवेयर: ऐप, एक्सटेंशन, गेम और पैकेज। हर प्रोडक्ट का छोटा पेज बताता है कि वह क्या करता है।</description>
+    </item>
+    <item>
+      <title>AchatAI, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/achat</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/achat</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AchatAI वेब और Android का मैसेंजर है, उन लोगों के लिए जिन्हें आप चुनें। यूज़रनेम, लिंक या QR कोड से मिलें, फ़ोन नंबर की ज़रूरत नहीं।</description>
+    </item>
+    <item>
+      <title>aoneahsan.com, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/aoneahsan-portfolio</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/aoneahsan-portfolio</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood Zaions के फ़ाउंडर और लाहौर के फ़ुल-स्टैक डेवलपर हैं। उनकी साइट पर वेब, Google Play और एक्सटेंशन स्टोर के 29 लाइव प्रोडक्ट हैं।</description>
+    </item>
+    <item>
+      <title>CallVault, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/callvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/callvault</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CallVault, Android पर कॉल उस ऑडियो स्रोत से रिकॉर्ड करता है जो फ़ोन दे। फिर उन्हें फ़ोन पर ही सुनें, खोजें, नोट लगाएँ और एक्सपोर्ट करें।</description>
+    </item>
+    <item>
+      <title>Capacitor Auth Manager, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/capacitor-auth-manager</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/capacitor-auth-manager</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Capacitor Auth Manager, Capacitor ऐप में Google साइन-इन को वेब, Android और iOS पर एक ही कॉल से चलाता है। Firebase की ज़रूरत नहीं।</description>
+    </item>
+    <item>
+      <title>ClearHire, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/clearhire</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/clearhire</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ClearHire में 50 से ज़्यादा करियर टूल, व्यवस्थित रेज़्यूमे एडिटर और काम का रिकॉर्ड एक जगह हैं, और पुरानी कंपनी नाम, पद और तारीख़ों की पुष्टि कर सकती है।</description>
+    </item>
+    <item>
+      <title>Eat This, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/eatthis</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/eatthis</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Eat This पोषक तत्व, शरीर की हालत या दिन के समय से खाना ढूँढता है, एक हिस्से में कितना मिलता है दिखाता है, और बताता है कब डॉक्टर से पूछना चाहिए।</description>
+    </item>
+    <item>
+      <title>Empora, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/empora</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Empora, WooCommerce की दुकान के मॉड्यूल एक ही WordPress प्लगइन में लाता है। दुकानदार सिर्फ़ ज़रूरत वाले चलाए, लाइसेंस वेब पैनल से सँभलते हैं।</description>
+    </item>
+    <item>
+      <title>HabitForge, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/habitforge</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/habitforge</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>HabitForge सिलसिले को ऐसी रस्सी बना देता है जो दिखती है: हर एंट्री पर मोटी होती है और जहाँ रुकें वहाँ से खुल जाती है। वेब और Android पर।</description>
+    </item>
+    <item>
+      <title>LabFlow, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/labflow</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/labflow</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LabFlow मेडिकल लैब को शुरू से आख़िर तक चलाता है: मरीज़, टेस्ट ऑर्डर, सैंपल और नतीजे एक ही सिस्टम में, मंज़ूरी, बिलिंग और क्वालिटी कंट्रोल के साथ।</description>
+    </item>
+    <item>
+      <title>LifeWell, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/lifewell</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell ज़िंदगी के लोग और पल एक जगह रखता है: हर व्यक्ति का पेज जिसमें उसकी बताई बातें हों, वंश-वृक्ष, तस्वीरें और नोट। वेब और Android पर।</description>
+    </item>
+    <item>
+      <title>linux-cleanup, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/linux-cleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/linux-cleanup</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>linux-cleanup हटाए जा सकने वाले कैश दिखाता है और असली मिटाने से पहले ड्राई रन करता है। Linux x86_64 डेस्कटॉप ऐप और कमांड लाइन टूल, दोनों।</description>
+    </item>
+    <item>
+      <title>macleanup, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/macleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/macleanup</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>macleanup, Mac की सफ़ाई को 28 नंबर वाले हिस्सों में बाँटता है। ड्राई रन कुछ मिटाए बिना दिखाता है कि क्या हटेगा, और मिटाने से पहले पूछा जाता है।</description>
+    </item>
+    <item>
+      <title>Native Update, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/native-update</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Native Update, Capacitor ऐप के बदलाव स्टोर का इंतज़ार किए बिना पहुँचाता है, होस्टेड सेवा या अपने सर्वर से आने वाले अपडेट के साथ।</description>
+    </item>
+    <item>
+      <title>NetCage, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/netcage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/netcage</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NetCage सिर्फ़ एक चुने हुए Android ऐप का Wi-Fi, मोबाइल डेटा या दोनों बंद कर सकता है, बाक़ी फ़ोन जुड़ा रहता है। नियम दिन और समय पर भी चलते हैं।</description>
+    </item>
+    <item>
+      <title>PregnancyPal, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/pregnancypal</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/pregnancypal</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PregnancyPal गर्भावस्था को हफ़्ता-दर-हफ़्ता दिखाता है, साथ में खान-पान और कसरत। ब्लड प्रेशर, लक्षण, बच्चे की हलचल और डॉक्टर की अपॉइंटमेंट एक जगह लिखें।</description>
+    </item>
+    <item>
+      <title>Rent Party, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/rentparty</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party प्रॉपर्टी का ऐसा गेम है जिसे बीच में रोका जा सके। एक फ़ोन बारी-बारी से, कंप्यूटर के किरदारों के सामने, या ऑनलाइन रूम में खेलें।</description>
+    </item>
+    <item>
+      <title>SlackVault, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/slackvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/slackvault</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SlackVault आपके Slack प्लान में अब भी मौजूद संदेश, थ्रेड और रिएक्शन आपकी टीम के अपने Firebase प्रोजेक्ट में कॉपी करता है, सिर्फ़ पढ़ने की इजाज़त से।</description>
+    </item>
+    <item>
+      <title>SMS App, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/smsapp</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/smsapp</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SMS App एक ही संदेश अपने Android फ़ोन की SIM से पाकिस्तान के कई मोबाइल नंबरों पर भेजता है। सूची बनाएँ, शुरू करें, जब चाहें रोकें।</description>
+    </item>
+    <item>
+      <title>Strata Storage, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/strata-storage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/strata-storage</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Strata Storage एक ही API से localStorage, IndexedDB, कुकी और डिवाइस का स्टोरेज इस्तेमाल करता है, बिना किसी डिपेंडेंसी के, वेब, iOS और Android पर।</description>
+    </item>
+    <item>
+      <title>Tilawah, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/tilawah</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/tilawah</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tilawah में Tajweed और Tafseer के रिकॉर्ड किए पाठ अपनी रफ़्तार से पढ़ें, प्रगति सहेजी रहती है, और अपने समय पर लाइव तिलावत की क्लास बुक करें।</description>
+    </item>
+    <item>
+      <title>Trizlink, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/trizlink</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/trizlink</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Trizlink अपनी पसंद के अंत वाले छोटे लिंक बनाता है। मंज़िल बदलें, लिंक वही रहता है। साथ में लिंक पेज और हर लिंक का QR कोड भी है।</description>
+    </item>
+    <item>
+      <title>Video Controls Plus, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/video-controls-plus</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/video-controls-plus</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Video Controls Plus किसी भी HTML5 वीडियो पर पूरा नियंत्रण देता है: 0.1× से 16× रफ़्तार, A–B लूप, एक-एक फ़्रेम, तेज़ आवाज़ और समय के साथ नोट।</description>
+    </item>
+    <item>
+      <title>Waylock, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/waylock</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/waylock</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Waylock, Android पर रास्ते की योजना बनाने वाला ऐप है जो स्टॉप को क्रम में लगाकर Google Maps में खोलता है। अभी इंटरनल टेस्टिंग में है।</description>
+    </item>
+    <item>
+      <title>windowsweep, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/windowsweep</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/windowsweep</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>windowsweep, Windows की सफ़ाई का टूल है जो छूने से पहले हर पाथ दिखाता है: 33 हिस्से, कुछ न हटाने वाला ड्राई रन, नेटवर्क से कोई संपर्क नहीं।</description>
+    </item>
+    <item>
+      <title>ZTools, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/ztools</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/ztools</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ZTools फ़ॉर्मैटिंग, कन्वर्शन, एनकोडिंग और जनरेटर टूल एक जगह रखता है, वेब, Google Play और Chrome Web Store पर। हर टूल बताता है कि वह कहाँ चलता है।</description>
+    </item>
+    <item>
+      <title>काम शुरू करने से पहले के सवाल-जवाब</title>
+      <link>https://docs.zaions.com/hi/faq</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/faq</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions के बारे में छोटे जवाब: कोड किसका है, ऐप का ख़र्च, प्रगति देखना, बीच में बदलाव, रखरखाव, चलाने का ख़र्च और टीम कहाँ है।</description>
+    </item>
+    <item>
+      <title>हैंडओवर पर आपका क्या होता है: पूरी सूची</title>
+      <link>https://docs.zaions.com/hi/handover</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/handover</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>हैंडओवर पर कोड रिपॉज़िटरी, डिज़ाइन फ़ाइलें और हर अकाउंट आपके नाम होता है। स्टोर के पेज आपके अपने अकाउंट से प्रकाशित होते हैं। पूरी सूची यहाँ है।</description>
+    </item>
+    <item>
+      <title>प्रोजेक्ट कैसे चलता है: ब्रीफ़ से हैंडओवर तक</title>
+      <link>https://docs.zaions.com/hi/how-a-project-runs</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/how-a-project-runs</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का हर प्रोजेक्ट चार क़दमों में चलता है: ब्रीफ़, लिखित योजना और एस्टिमेट, चलते हुए बिल्ड के लिंक पर ख़त्म होने वाले माइलस्टोन, और हैंडओवर।</description>
+    </item>
+    <item>
+      <title>डेवलपर के लिए ओपन-सोर्स सफ़ाई टूल</title>
+      <link>https://docs.zaions.com/hi/open-source</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/open-source</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions टीम के MIT लाइसेंस वाले तीन डिस्क सफ़ाई टूल: Windows के लिए windowsweep, macOS के लिए macleanup और Linux के लिए linux-cleanup।</description>
+    </item>
+    <item>
+      <title>पैकेज की जानकारी: कौन सा सही है</title>
+      <link>https://docs.zaions.com/hi/packages</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/packages</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का कौन सा पैकेज आपके प्रोजेक्ट के लिए सही है, हर एक में क्या मिलता है, किस काम का एस्टिमेट अलग बनता है, और चलाने का ख़र्च क्या है।</description>
+    </item>
+    <item>
+      <title>इनवॉइस का भुगतान: कौन सा नंबर लिखना है</title>
+      <link>https://docs.zaions.com/hi/paying-an-invoice</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/paying-an-invoice</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions के इनवॉइस या एस्टिमेट का भुगतान: zaions.com/payments पर तरीक़ा चुनें, जानकारी कॉपी करें और इनवॉइस नंबर भुगतान के नोट में लिखें।</description>
+    </item>
+    <item>
+      <title>पेज के टूर और Zaions के साथ काम</title>
+      <link>https://docs.zaions.com/hi/tours-and-how-it-works</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/tours-and-how-it-works</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>zaions.com के मुख्य पेजों का टूर लें, या देखें Zaions के साथ काम कैसे होता है: सेवा चुनने से हैंडओवर तक छह क़दम, असली पेजों की तस्वीरों के साथ।</description>
+      <category>zaions.com</category>
+      <category>टूर</category>
+      <category>शुरुआत</category>
+    </item>
+    <item>
+      <title>zaions.com का इस्तेमाल</title>
+      <link>https://docs.zaions.com/hi/using-zaions-com</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/using-zaions-com</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>zaions.com फ़ोन पर कैसे चलता है, दिखावट पैनल क्या बदलता है, पहली बार आने पर सूचना की पट्टी क्या कहती है, और हमारे अपने प्रोडक्ट पैनल क्या है।</description>
+      <category>zaions.com</category>
+      <category>फ़ोन</category>
+      <category>दिखावट</category>
+      <category>प्राइवेसी</category>
+    </item>
+    <item>
+      <title>Zaions और बनवाने के दूसरे तरीक़े</title>
+      <link>https://docs.zaions.com/hi/compare</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का प्रोजेक्ट बड़ी एजेंसी, फ़्रीलांसर, AI से ख़ुद बनाने, अपनी टीम रखने और घंटे के हिसाब से डेवलपर के साथ रखकर देखें कि कौन सा तरीक़ा सही है।</description>
+    </item>
+    <item>
+      <title>अगर AI ऐप बिल्डर आज़माया हो</title>
+      <link>https://docs.zaions.com/hi/compare/ai-builder</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/compare/ai-builder</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का प्रोजेक्ट और AI या नो-कोड टूल से ख़ुद बनाना: काम कौन जाँचता है, और जो कुछ ख़ुद बनाया जा चुका हो उसे हम आगे कैसे बढ़ाते हैं।</description>
+    </item>
+    <item>
+      <title>अगर बड़ी एजेंसी के साथ काम किया हो</title>
+      <link>https://docs.zaions.com/hi/compare/big-agency</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/compare/big-agency</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का प्रोजेक्ट और बड़ी एजेंसी: ब्रीफ़ का जवाब कौन देता है, प्रगति कैसे दिखती है, आख़िर में क्या बचता है, और बड़ी एजेंसी कब बेहतर है।</description>
+    </item>
+    <item>
+      <title>अगर घंटे के हिसाब से डेवलपर रखे हों</title>
+      <link>https://docs.zaions.com/hi/compare/hourly-developers</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/compare/hourly-developers</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का प्रोजेक्ट और घंटे के हिसाब से डेवलपर: काम की योजना कौन बनाता है, क़ीमत किससे तय होती है, और कब घंटे के हिसाब से देना बेहतर है।</description>
+    </item>
+    <item>
+      <title>अगर अपनी टीम रखने का इरादा हो</title>
+      <link>https://docs.zaions.com/hi/compare/in-house</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/compare/in-house</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का प्रोजेक्ट और अपने डेवलपर रखना: नौकरी पर रखना कब सही फ़ैसला है, और पहला वर्शन बाद में आपकी टीम के पास कैसे जाता है।</description>
+    </item>
+    <item>
+      <title>अगर फ़्रीलांसर के साथ काम किया हो</title>
+      <link>https://docs.zaions.com/hi/compare/solo-freelancer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/compare/solo-freelancer</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions का प्रोजेक्ट और फ़्रीलांसर: कब एक व्यक्ति पूरे काम के लिए काफ़ी है, और डिज़ाइन, टेस्टिंग और हैंडओवर में टीम क्या जोड़ती है।</description>
+    </item>
+  </channel>
+</rss>

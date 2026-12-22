@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>documentation Zaions</title>
+    <link>https://docs.zaions.com/fr/</link>
+    <description>Le déroulement d’un projet Zaions, étape par étape : rédiger le brief, le devis écrit, les liens des jalons, les formules, la remise et le paiement d’une facture.</description>
+    <language>fr</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://docs.zaions.com/fr/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ce que vous verrez, et ce qui vous appartiendra</title>
+      <link>https://docs.zaions.com/fr</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Le déroulement d’un projet Zaions, étape par étape : écrire le brief, le devis écrit, les liens de jalon, les formules, la remise et le paiement d’une facture.</description>
+    </item>
+    <item>
+      <title>Ahsan Mahmood et l’équipe Zaions</title>
+      <link>https://docs.zaions.com/fr/about-developer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/about-developer</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood dirige l’équipe Zaions. Découvrez la vision de l’agence, les dates clés du nouveau zaions.com, et comment le site et l’application sont construits.</description>
+    </item>
+    <item>
+      <title>Obtenir Zaions sur le web et sur Android</title>
+      <link>https://docs.zaions.com/fr/apps</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/apps</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tous les endroits où Zaions est publié : zaions.com, le même site en application Android sur Google Play, et cette documentation sur le déroulement d’un projet.</description>
+    </item>
+    <item>
+      <title>Écrire votre brief : ce qu’il faut y mettre</title>
+      <link>https://docs.zaions.com/fr/brief</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/brief</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Que mettre dans un brief Zaions, champ par champ, avec un bon exemple. Seuls votre nom et votre e-mail sont obligatoires ; un croquis sur une serviette suffit.</description>
+    </item>
+    <item>
+      <title>Les produits de Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Découvrez les autres logiciels que l’équipe Zaions crée et fait tourner : applications, extensions, jeux et paquets, chacun avec une courte page et son lien.</description>
+    </item>
+    <item>
+      <title>AchatAI, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/achat</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/achat</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AchatAI est une messagerie sur le web et Android pour les personnes que vous choisissez. Trouvez-les par nom d’utilisateur, lien ou QR code, sans numéro de téléphone.</description>
+    </item>
+    <item>
+      <title>aoneahsan.com, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/aoneahsan-portfolio</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/aoneahsan-portfolio</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood, fondateur de Zaions, est développeur full-stack à Lahore. Son site présente 29 produits en ligne sur le web, Google Play et les stores d’extensions.</description>
+    </item>
+    <item>
+      <title>CallVault, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/callvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/callvault</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CallVault enregistre les appels sur Android avec la source audio que le téléphone rend disponible, puis permet de les écouter, chercher, annoter et exporter.</description>
+    </item>
+    <item>
+      <title>Capacitor Auth Manager, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/capacitor-auth-manager</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/capacitor-auth-manager</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Capacitor Auth Manager donne à une application Capacitor un seul appel de connexion Google pour le web, Android et iOS. Sans Firebase ; Google seul en v4.</description>
+    </item>
+    <item>
+      <title>ClearHire, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/clearhire</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/clearhire</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ClearHire réunit plus de 50 outils de carrière, un éditeur de CV structuré et votre parcours professionnel, dont vos anciens employeurs peuvent confirmer les dates.</description>
+    </item>
+    <item>
+      <title>Eat This, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/eatthis</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/eatthis</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Eat This permet de chercher un aliment par nutriment, sensation ou moment de la journée, montre l’apport d’une portion et dit quand la question relève d’un médecin.</description>
+    </item>
+    <item>
+      <title>Empora, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/empora</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Empora réunit des modules de boutique WooCommerce dans une seule extension WordPress. Le commerçant n’active que ceux qu’il lui faut ; un tableau de bord gère les licences.</description>
+    </item>
+    <item>
+      <title>HabitForge, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/habitforge</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/habitforge</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>HabitForge fait de la régularité une corde visible : elle s’épaissit à chaque pointage et s’effiloche là où vous vous êtes arrêté. Amis et défis, web et Android.</description>
+    </item>
+    <item>
+      <title>LabFlow, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/labflow</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/labflow</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LabFlow gère un laboratoire d’analyses de bout en bout : patients, demandes, échantillons et résultats dans un seul système, avec validation, facturation et qualité.</description>
+    </item>
+    <item>
+      <title>LifeWell, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/lifewell</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell garde les personnes et les moments de votre vie au même endroit : une page pour ce que chacun vous a dit, un arbre généalogique, des photos et des notes.</description>
+    </item>
+    <item>
+      <title>linux-cleanup, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/linux-cleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/linux-cleanup</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>linux-cleanup montre les caches qu’il peut retirer et fait une simulation avant toute vraie suppression. Application de bureau Linux x86_64 et ligne de commande.</description>
+    </item>
+    <item>
+      <title>macleanup, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/macleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/macleanup</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>macleanup découpe le nettoyage d’un Mac en 28 sections numérotées. Une simulation montre ce qui partirait sans rien supprimer, et les sections qui suppriment demandent.</description>
+    </item>
+    <item>
+      <title>Native Update, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/native-update</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Native Update livre les changements d’une application Capacitor sans attendre le store : mises à jour à distance, depuis le service hébergé ou votre propre serveur.</description>
+    </item>
+    <item>
+      <title>NetCage, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/netcage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/netcage</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NetCage peut couper le Wi-Fi, les données mobiles ou les deux pour une seule application Android pendant que le reste du téléphone reste en ligne.</description>
+    </item>
+    <item>
+      <title>PregnancyPal, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/pregnancypal</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/pregnancypal</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PregnancyPal suit une grossesse semaine après semaine, avec la nutrition et l’exercice à côté. Notez tension, symptômes, coups de pied et rendez-vous au même endroit.</description>
+    </item>
+    <item>
+      <title>Rent Party, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/rentparty</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party est un jeu d’achat de propriétés que l’on peut mettre en pause. Faites passer un téléphone, affrontez l’ordinateur ou ouvrez un salon en ligne.</description>
+    </item>
+    <item>
+      <title>SlackVault, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/slackvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/slackvault</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SlackVault copie les messages, fils et réactions que votre offre Slack renvoie encore dans un projet Firebase de votre équipe, avec des autorisations en lecture seule.</description>
+    </item>
+    <item>
+      <title>SMS App, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/smsapp</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/smsapp</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SMS App envoie un même texto à de nombreux numéros mobiles pakistanais depuis la SIM de votre propre téléphone Android. Préparez la liste, puis lancez l’envoi.</description>
+    </item>
+    <item>
+      <title>Strata Storage, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/strata-storage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/strata-storage</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Strata Storage place localStorage, IndexedDB, les cookies et le stockage natif derrière une seule interface, sans dépendance, sur le web, iOS et Android.</description>
+    </item>
+    <item>
+      <title>Tilawah, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/tilawah</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/tilawah</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tilawah propose des leçons enregistrées de Tajweed et de Tafseer à suivre à votre rythme, avec suivi des progrès et récitation en direct dans votre fuseau horaire.</description>
+    </item>
+    <item>
+      <title>Trizlink, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/trizlink</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/trizlink</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Trizlink crée des liens courts avec la fin de votre choix. Changez la destination, le lien reste le même, avec des pages de liens et un QR code sur chaque lien.</description>
+    </item>
+    <item>
+      <title>Video Controls Plus, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/video-controls-plus</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/video-controls-plus</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Video Controls Plus vous donne la main sur toute vidéo HTML5 : vitesse de 0.1× à 16×, boucle A–B, image par image, son amplifié, captures et notes horodatées.</description>
+    </item>
+    <item>
+      <title>Waylock, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/waylock</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/waylock</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Waylock est un planificateur d’itinéraires Android qui met vos arrêts en ordre et les ouvre dans Google Maps. Il est en test interne, sans installation publique.</description>
+    </item>
+    <item>
+      <title>windowsweep, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/windowsweep</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/windowsweep</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>windowsweep est un outil de nettoyage Windows qui nomme chaque chemin avant d’y toucher : 33 sections numérotées, une simulation qui ne retire rien, aucun appel réseau.</description>
+    </item>
+    <item>
+      <title>ZTools, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/ztools</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/ztools</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ZTools réunit des outils de mise en forme, de conversion, d’encodage et de génération, sur le web, Google Play et le Chrome Web Store. Chaque outil dit où il tourne.</description>
+    </item>
+    <item>
+      <title>Vos questions avant de faire appel à nous</title>
+      <link>https://docs.zaions.com/fr/faq</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/faq</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Des réponses courtes sur Zaions : à qui appartient le code, le prix d’une application, l’avancement, les changements, la maintenance, les frais et où se trouve l’équipe.</description>
+    </item>
+    <item>
+      <title>Ce qui vous appartient à la remise : la liste</title>
+      <link>https://docs.zaions.com/fr/handover</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/handover</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Le dépôt de code et les fichiers de design vous reviennent à la remise, chaque compte finit à votre nom, et votre fiche de store part de votre propre compte développeur.</description>
+    </item>
+    <item>
+      <title>Le déroulement d’un projet, du brief à la remise</title>
+      <link>https://docs.zaions.com/fr/how-a-project-runs</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/how-a-project-runs</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Chaque projet Zaions suit quatre étapes : le brief, un plan et un devis écrits, un lien vers la version fonctionnelle à chaque jalon, puis une remise complète.</description>
+    </item>
+    <item>
+      <title>Outils de nettoyage open source pour développeurs</title>
+      <link>https://docs.zaions.com/fr/open-source</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/open-source</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Trois outils de nettoyage de disque sous licence MIT, par l’équipe Zaions : windowsweep pour Windows, macleanup pour macOS et linux-cleanup pour Linux.</description>
+    </item>
+    <item>
+      <title>Les formules expliquées : laquelle vous convient</title>
+      <link>https://docs.zaions.com/fr/packages</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/packages</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Quelle formule Zaions convient à votre projet, ce que chacune comprend, ce qui a son propre devis, et les frais de fonctionnement indiqués à côté du prix.</description>
+    </item>
+    <item>
+      <title>Payer une facture : la référence à ajouter</title>
+      <link>https://docs.zaions.com/fr/paying-an-invoice</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/paying-an-invoice</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Comment payer une facture ou un devis Zaions : choisissez un moyen sur zaions.com/payments, copiez les données et ajoutez la référence de votre facture au libellé.</description>
+    </item>
+    <item>
+      <title>Visites des pages, et le déroulement avec Zaions</title>
+      <link>https://docs.zaions.com/fr/tours-and-how-it-works</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/tours-and-how-it-works</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Visitez une page principale de zaions.com, ou lisez Travailler avec Zaions : le déroulement, six étapes, du choix d’un service à la remise.</description>
+      <category>zaions.com</category>
+      <category>visites</category>
+      <category>premiers pas</category>
+    </item>
+    <item>
+      <title>Se repérer sur zaions.com</title>
+      <link>https://docs.zaions.com/fr/using-zaions-com</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/using-zaions-com</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>À quoi ressemble zaions.com sur un téléphone, ce que change le panneau Apparence, ce que dit la barre d’avis et ce que montre Nos propres produits.</description>
+      <category>zaions.com</category>
+      <category>téléphone</category>
+      <category>apparence</category>
+      <category>confidentialité</category>
+    </item>
+    <item>
+      <title>Les autres façons de faire, comparées</title>
+      <link>https://docs.zaions.com/fr/compare</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un projet Zaions comparé à une grande agence, à un freelance, au fait de le faire vous-même avec l’IA, au recrutement d’une équipe ou à des développeurs à l’heure.</description>
+    </item>
+    <item>
+      <title>Si vous venez d’un créateur d’applications par IA</title>
+      <link>https://docs.zaions.com/fr/compare/ai-builder</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/compare/ai-builder</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un projet Zaions à côté d’une application faite vous-même avec un outil d’IA ou sans code : qui vérifie le travail, et comment nous confier ce que vous avez fait.</description>
+    </item>
+    <item>
+      <title>Si vous venez d’une grande agence</title>
+      <link>https://docs.zaions.com/fr/compare/big-agency</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/compare/big-agency</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un projet Zaions à côté d’une grande agence : qui répond à votre brief, comment vous voyez l’avancement, ce qui vous appartient, et quand elle convient mieux.</description>
+    </item>
+    <item>
+      <title>Si vous venez de développeurs à l’heure</title>
+      <link>https://docs.zaions.com/fr/compare/hourly-developers</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/compare/hourly-developers</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un projet Zaions à côté de développeurs loués à l’heure : qui planifie le travail, ce qui fixe le prix, et quand payer à l’heure est le meilleur choix.</description>
+    </item>
+    <item>
+      <title>Recruter plutôt votre propre équipe</title>
+      <link>https://docs.zaions.com/fr/compare/in-house</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/compare/in-house</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un projet Zaions comparé au recrutement de vos propres développeurs : quand recruter est le bon choix, et comment notre première version passe à votre équipe.</description>
+    </item>
+    <item>
+      <title>Si vous venez d’un freelance</title>
+      <link>https://docs.zaions.com/fr/compare/solo-freelancer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/compare/solo-freelancer</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un projet Zaions à côté d’un freelance : les travaux qu’une seule personne couvre bien, et ce qu’une équipe ajoute au design, aux tests et à la remise.</description>
+    </item>
+  </channel>
+</rss>

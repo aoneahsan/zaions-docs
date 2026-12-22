@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>документация Zaions</title>
+    <link>https://docs.zaions.com/ru/</link>
+    <description>Как проходит проект Zaions, шаг за шагом: как написать бриф, письменная смета, ссылки на этапы, пакеты, передача проекта и оплата счёта.</description>
+    <language>ru</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://docs.zaions.com/ru/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Что вы увидите и что останется вам</title>
+      <link>https://docs.zaions.com/ru</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Как проходит проект в Zaions, шаг за шагом: бриф, письменная смета, ссылки на этапы, пакеты, передача проекта и оплата счёта.</description>
+    </item>
+    <item>
+      <title>Ahsan Mahmood и команда Zaions</title>
+      <link>https://docs.zaions.com/ru/about-developer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/about-developer</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood руководит командой Zaions. Прочитайте, каким он видит агентство, важные даты нового zaions.com и как устроены сайт и приложение.</description>
+    </item>
+    <item>
+      <title>Скачать Zaions: веб и Android</title>
+      <link>https://docs.zaions.com/ru/apps</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/apps</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Все места, где есть Zaions: сайт zaions.com, тот же сайт как приложение для Android в Google Play и эта документация о том, как проходит проект.</description>
+    </item>
+    <item>
+      <title>Как написать бриф: что в него включить</title>
+      <link>https://docs.zaions.com/ru/brief</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/brief</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Что писать в брифе для Zaions, поле за полем, с хорошим примером. Обязательны только имя и почта, для начала хватит и наброска на салфетке.</description>
+    </item>
+    <item>
+      <title>Продукты Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Другие программы, которые создаёт и поддерживает команда Zaions: приложения, расширения, игры и пакеты, у каждой короткая страница и ссылка.</description>
+    </item>
+    <item>
+      <title>AchatAI от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/achat</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/achat</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AchatAI — мессенджер для веба и Android с теми, кого вы выбрали. Найдите человека по имени пользователя, ссылке или QR-коду, без номера телефона.</description>
+    </item>
+    <item>
+      <title>aoneahsan.com от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/aoneahsan-portfolio</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/aoneahsan-portfolio</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ahsan Mahmood, основатель Zaions, — full-stack-разработчик из Лахора. На его сайте 29 работающих продуктов: веб, Google Play и магазины расширений.</description>
+    </item>
+    <item>
+      <title>CallVault от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/callvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/callvault</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CallVault записывает звонки на Android из того источника звука, который доступен на телефоне, а потом их можно слушать, искать, комментировать и выгружать.</description>
+    </item>
+    <item>
+      <title>Capacitor Auth Manager от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/capacitor-auth-manager</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/capacitor-auth-manager</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Capacitor Auth Manager даёт приложению на Capacitor один вызов входа через Google для веба, Android и iOS. Без Firebase; в v4 только Google.</description>
+    </item>
+    <item>
+      <title>ClearHire от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/clearhire</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/clearhire</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ClearHire объединяет больше 50 карьерных инструментов, структурированный редактор резюме и историю работы, даты которой могут подтвердить бывшие работодатели.</description>
+    </item>
+    <item>
+      <title>Eat This от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/eatthis</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/eatthis</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Eat This ищет продукты по питательному веществу, самочувствию или времени суток, показывает, что даёт одна порция, и подсказывает, когда пора к врачу.</description>
+    </item>
+    <item>
+      <title>Empora от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/empora</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Empora собирает модули магазина для WooCommerce в одном плагине WordPress. Продавец включает только нужные, а веб-панель ведёт лицензии.</description>
+    </item>
+    <item>
+      <title>HabitForge от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/habitforge</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/habitforge</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>HabitForge превращает постоянство в верёвку, которую видно: с каждой отметкой она толще, а там, где вы остановились, расплетается. Друзья и испытания.</description>
+    </item>
+    <item>
+      <title>LabFlow от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/labflow</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/labflow</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LabFlow ведёт работу медицинской лаборатории от начала до конца: пациенты, заказы, образцы и результаты в одной системе, с проверкой, счетами и качеством.</description>
+    </item>
+    <item>
+      <title>LifeWell от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/lifewell</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell хранит людей и моменты вашей жизни в одном месте: страница о том, что вам рассказал каждый, семейное дерево, фотографии и заметки.</description>
+    </item>
+    <item>
+      <title>linux-cleanup от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/linux-cleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/linux-cleanup</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>linux-cleanup показывает кэши, которые может удалить, и делает пробный запуск до настоящей очистки. Приложение для Linux x86_64 и командная строка.</description>
+    </item>
+    <item>
+      <title>macleanup от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/macleanup</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/macleanup</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>macleanup делит очистку Mac на 28 пронумерованных разделов. Пробный запуск покажет, что было бы удалено, а разделы, которые удаляют, сначала спрашивают.</description>
+    </item>
+    <item>
+      <title>Native Update от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/native-update</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Native Update доставляет изменения в приложение на Capacitor без ожидания магазина: обновления по сети с готового сервиса или с вашего собственного сервера.</description>
+    </item>
+    <item>
+      <title>NetCage от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/netcage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/netcage</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NetCage может отключить Wi-Fi, мобильный интернет или и то и другое для одного приложения Android, а остальной телефон остаётся в сети.</description>
+    </item>
+    <item>
+      <title>PregnancyPal от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/pregnancypal</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/pregnancypal</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PregnancyPal ведёт беременность неделя за неделей, рядом питание и упражнения. Записывайте давление, симптомы, шевеления и визиты к врачу в одном месте.</description>
+    </item>
+    <item>
+      <title>Rent Party от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/rentparty</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party — игра о покупке недвижимости, которую можно поставить на паузу. Передавайте один телефон, играйте с компьютером или откройте комнату в сети.</description>
+    </item>
+    <item>
+      <title>SlackVault от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/slackvault</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/slackvault</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SlackVault копирует сообщения, ветки и реакции, которые ещё отдаёт ваш тариф Slack, в проект Firebase вашей команды. Разрешения только на чтение.</description>
+    </item>
+    <item>
+      <title>SMS App от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/smsapp</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/smsapp</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SMS App отправляет одно сообщение на множество пакистанских мобильных номеров с SIM-карты вашего телефона Android. Подготовьте список и запустите отправку.</description>
+    </item>
+    <item>
+      <title>Strata Storage от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/strata-storage</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/strata-storage</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Strata Storage объединяет localStorage, IndexedDB, cookie и хранилище устройства под одним интерфейсом, без зависимостей, в вебе, на iOS и Android.</description>
+    </item>
+    <item>
+      <title>Tilawah от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/tilawah</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/tilawah</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tilawah предлагает записанные уроки таджвида и тафсира в своём темпе, с отметками о прогрессе и живым чтением один на один в вашем часовом поясе.</description>
+    </item>
+    <item>
+      <title>Trizlink от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/trizlink</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/trizlink</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Trizlink делает короткие ссылки с окончанием, которое вы выбрали. Меняйте адрес, а ссылка останется прежней. Есть страницы ссылок и QR-код к каждой.</description>
+    </item>
+    <item>
+      <title>Video Controls Plus от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/video-controls-plus</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/video-controls-plus</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Video Controls Plus даёт полное управление любым видео HTML5: скорость от 0.1× до 16×, повтор A–B, покадровый просмотр, усиление звука, снимки и заметки.</description>
+    </item>
+    <item>
+      <title>Waylock от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/waylock</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/waylock</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Waylock — планировщик маршрутов для Android: расставляет остановки по порядку и открывает их в Google Maps. Идёт внутреннее тестирование, установки пока нет.</description>
+    </item>
+    <item>
+      <title>windowsweep от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/windowsweep</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/windowsweep</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>windowsweep — инструмент очистки Windows, который называет каждый путь, прежде чем его тронуть: 33 раздела, пробный запуск без удаления, ни одного запроса в сеть.</description>
+    </item>
+    <item>
+      <title>ZTools от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/ztools</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/ztools</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ZTools собирает инструменты для форматирования, преобразования, кодирования и генерации: веб, Google Play и Chrome Web Store. У каждого сказано, где он работает.</description>
+    </item>
+    <item>
+      <title>О чём спрашивают до начала работы: ответы</title>
+      <link>https://docs.zaions.com/ru/faq</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/faq</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Короткие ответы о Zaions: кому принадлежит код, сколько стоит приложение, как следить за работой, изменения, поддержка, расходы и где команда.</description>
+    </item>
+    <item>
+      <title>Что остаётся вам после передачи: список</title>
+      <link>https://docs.zaions.com/ru/handover</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/handover</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>При передаче репозиторий кода и файлы дизайна переходят к вам, все аккаунты оказываются на вашем имени, а страница в магазине выходит из вашего аккаунта.</description>
+    </item>
+    <item>
+      <title>Как проходит проект, от брифа до передачи</title>
+      <link>https://docs.zaions.com/ru/how-a-project-runs</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/how-a-project-runs</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Каждый проект Zaions идёт в четыре шага: бриф, письменный план и смета, ссылка на рабочую сборку в конце каждого этапа и полная передача проекта.</description>
+    </item>
+    <item>
+      <title>Инструменты очистки с открытым кодом для разработчиков</title>
+      <link>https://docs.zaions.com/ru/open-source</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/open-source</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Три инструмента очистки диска по лицензии MIT от команды Zaions: windowsweep для Windows, macleanup для macOS и linux-cleanup для Linux.</description>
+    </item>
+    <item>
+      <title>Пакеты подробно: какой подходит вам</title>
+      <link>https://docs.zaions.com/ru/packages</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/packages</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Какой пакет Zaions подходит вашему проекту, что входит в каждый, что оценивается отдельно и какие расходы на работу продукта стоят рядом с ценой.</description>
+    </item>
+    <item>
+      <title>Как оплатить счёт: какой номер указать</title>
+      <link>https://docs.zaions.com/ru/paying-an-invoice</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/paying-an-invoice</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Как оплатить счёт или смету Zaions: выберите способ на zaions.com/payments, скопируйте реквизиты и укажите номер счёта в назначении платежа.</description>
+    </item>
+    <item>
+      <title>Обзоры страниц и как проходит работа с Zaions</title>
+      <link>https://docs.zaions.com/ru/tours-and-how-it-works</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/tours-and-how-it-works</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Посмотрите обзор любой основной страницы zaions.com или откройте страницу «Как проходит работа с Zaions»: шесть шагов, от выбора услуги до передачи.</description>
+      <category>zaions.com</category>
+      <category>обзоры</category>
+      <category>начало работы</category>
+    </item>
+    <item>
+      <title>Как пользоваться zaions.com</title>
+      <link>https://docs.zaions.com/ru/using-zaions-com</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/using-zaions-com</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Как zaions.com выглядит на телефоне, что меняет панель «Вид», о чём говорит уведомление при первом визите и что показывает блок с нашими продуктами.</description>
+      <category>zaions.com</category>
+      <category>телефон</category>
+      <category>вид</category>
+      <category>конфиденциальность</category>
+    </item>
+    <item>
+      <title>Сравнение с другими способами</title>
+      <link>https://docs.zaions.com/ru/compare</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Проект Zaions рядом с крупным агентством, фрилансером, самостоятельной работой с ИИ, своей командой и разработчиками с почасовой оплатой.</description>
+    </item>
+    <item>
+      <title>Если вы пробовали конструктор приложений с ИИ</title>
+      <link>https://docs.zaions.com/ru/compare/ai-builder</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/compare/ai-builder</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Проект Zaions рядом с приложением, сделанным самостоятельно с ИИ или без кода: кто проверяет работу и как прийти к нам с тем, что уже есть.</description>
+    </item>
+    <item>
+      <title>Если вы работали с крупным агентством</title>
+      <link>https://docs.zaions.com/ru/compare/big-agency</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/compare/big-agency</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Проект Zaions рядом с крупным агентством: кто отвечает на ваш бриф, как вы видите ход работы, что остаётся вам и когда крупное подходит лучше.</description>
+    </item>
+    <item>
+      <title>Если вы работали с почасовыми разработчиками</title>
+      <link>https://docs.zaions.com/ru/compare/hourly-developers</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/compare/hourly-developers</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Проект Zaions рядом с разработчиками с почасовой оплатой: кто планирует работу, из чего складывается цена и когда платить за часы выгоднее.</description>
+    </item>
+    <item>
+      <title>Если вы думаете о своей команде</title>
+      <link>https://docs.zaions.com/ru/compare/in-house</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/compare/in-house</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Проект Zaions рядом с наймом собственных разработчиков: когда нанимать правильно и как наша первая версия переходит к вашей команде.</description>
+    </item>
+    <item>
+      <title>Если вы работали с фрилансером</title>
+      <link>https://docs.zaions.com/ru/compare/solo-freelancer</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/compare/solo-freelancer</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Проект Zaions рядом с одним фрилансером: какие задачи хорошо закрывает один человек и что команда добавляет к дизайну, тестам и передаче.</description>
+    </item>
+  </channel>
+</rss>
