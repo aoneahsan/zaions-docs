@@ -1,6 +1,6 @@
 {
   "common.updatedOn": {
-    "message": "Page updated {date}.",
+    "message": "یہ صفحہ {date} کو اپ ڈیٹ ہوا۔",
     "description": "Page footer line naming the date the page last changed"
   },
   "common.newTab": {
@@ -57,7 +57,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.lifewell": {
-    "message": "Write down what people told you, and find it on the next visit.",
+    "message": "کسی کی بتائی بات محفوظ رکھیں، اگلی ملاقات سے پہلے مل جائے گی۔",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.native-update": {
@@ -65,7 +65,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.aoneahsan-portfolio": {
-    "message": "See what the agency's founder has shipped under his own name.",
+    "message": "دیکھیں کمپنی کے بانی نے اپنے نام سے کیا لانچ کیا۔",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.labflow": {
@@ -77,7 +77,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.ztools": {
-    "message": "Format, convert or generate something without installing a program.",
+    "message": "کچھ انسٹال کیے بغیر فارمیٹ، تبدیل یا تیار کریں۔",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.windowsweep": {
@@ -105,7 +105,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.trizlink": {
-    "message": "Print a link once and still change where it goes next month.",
+    "message": "لنک ایک بار چھاپیں، منزل اگلے مہینے بدل دیں۔",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.callvault": {
@@ -121,7 +121,7 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.macleanup": {
-    "message": "Take a Mac cleanup one numbered section at a time.",
+    "message": "Mac صاف کریں، ایک ایک نمبر والا حصہ۔",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.linux-cleanup": {
@@ -129,65 +129,65 @@
     "description": "What the product is, under its name in the footer band"
   },
   "docs.band.line.waylock": {
-    "message": "Keep the stops you promised first while the rest of the drive is reordered.",
+    "message": "وعدے والے اسٹاپ پہلے رکھیں، پھر باقی راستہ ترتیب دیں۔",
     "description": "What the product is, under its name in the footer band"
   },
   "docs.apps.web.title": {
-    "message": "The website"
+    "message": "ویب سائٹ"
   },
   "docs.apps.web.text": {
-    "message": "Our services, the packages, the products we run, and where to start a project."
+    "message": "ہماری سروسز، پیکیجز، ہماری چلائی ہوئی پروڈکٹس، اور پروجیکٹ شروع کرنے کی جگہ۔"
   },
   "docs.apps.web.cta": {
     "message": "zaions.com کھولیں"
   },
   "docs.apps.android.title": {
-    "message": "The Android app"
+    "message": "Android ایپ"
   },
   "docs.apps.android.text": {
-    "message": "The same Zaions site on your phone."
+    "message": "یہی Zaions سائٹ، فون پر۔"
   },
   "docs.apps.android.cta": {
     "message": "Google Play سے حاصل کریں"
   },
   "docs.apps.docs.kicker": {
-    "message": "Documentation"
+    "message": "دستاویزات"
   },
   "docs.apps.docs.title": {
-    "message": "These pages"
+    "message": "یہ صفحات"
   },
   "docs.apps.docs.text": {
-    "message": "How a Zaions project runs, step by step, and what moves into your name at the end."
+    "message": "Zaions کا پروجیکٹ کیسے چلتا ہے، اور آخر میں کیا آپ کے نام ہوتا ہے۔"
   },
   "docs.apps.docs.here": {
-    "message": "You're reading them"
+    "message": "آپ یہیں ہیں"
   },
   "docs.feed.item.updated": {
-    "message": "Updated {updated_date}"
+    "message": "{updated_date} کو اپ ڈیٹ ہوا"
   },
   "docs.feed.title": {
-    "message": "What changed in the docs"
+    "message": "دستاویزات میں کیا بدلا"
   },
   "docs.feed.meta.description.with_posts": {
-    "message": "Every Zaions docs page with the day we last changed it, and every post on the day we published it, newest first, plus an RSS link for your feed reader."
+    "message": "Zaions کی دستاویزات کا ہر صفحہ اس کی آخری تبدیلی کی تاریخ کے ساتھ، اور ہر مضمون تاریخ کے ساتھ، نئے سے پرانے تک، RSS لنک سمیت۔"
   },
   "docs.feed.meta.description": {
-    "message": "Every Zaions docs page with the day we last changed it, newest first, plus an RSS link for your feed reader, so you can see what changed in how we work."
+    "message": "Zaions کی دستاویزات کا ہر صفحہ اس کی آخری تبدیلی کی تاریخ کے ساتھ، نئے سے پرانے تک، اور اپنے فیڈ ریڈر کے لیے RSS لنک۔"
   },
   "docs.feed.intro.with_posts": {
-    "message": "When we change how a project runs, the page that explains it changes the same week, and our posts show up here the day they go out. Newest first."
+    "message": "جب پروجیکٹ کا طریقہ بدلتا ہے تو اسے سمجھانے والا صفحہ اسی ہفتے بدلتا ہے، اور ہمارے مضمون شائع ہونے کے دن یہاں آتے ہیں۔ نئے پہلے۔"
   },
   "docs.feed.intro": {
-    "message": "When we change how a project runs, the page that explains it changes the same week. Newest first."
+    "message": "جب پروجیکٹ کا طریقہ بدلتا ہے تو اسے سمجھانے والا صفحہ اسی ہفتے بدلتا ہے۔ نئے پہلے۔"
   },
   "docs.feed.rss.heading": {
-    "message": "Get changes in your feed reader"
+    "message": "تبدیلیاں اپنے فیڈ ریڈر میں"
   },
   "docs.feed.rss.body": {
-    "message": "Paste this link into any feed reader. When we change a page, it shows up there on its own. It's the same list as this page."
+    "message": "یہ لنک کسی بھی فیڈ ریڈر میں ڈالیں۔ جب ہم کوئی صفحہ بدلتے ہیں تو وہ خود وہاں آ جاتا ہے، وہی فہرست جو اس صفحے پر ہے۔"
   },
   "docs.feed.rss.link_label": {
-    "message": "RSS link"
+    "message": "RSS لنک"
   },
   "docs.feed.copy": {
     "message": "لنک کاپی کریں"
@@ -196,101 +196,101 @@
     "message": "کاپی ہو گیا"
   },
   "docs.feed.copy_failed": {
-    "message": "We couldn't copy it. The link is selected, so copy it yourself."
+    "message": "کاپی نہیں ہو سکا۔ لنک منتخب ہے، اسے خود کاپی کریں۔"
   },
   "docs.feed.item.read": {
-    "message": "Read the page"
+    "message": "صفحہ پڑھیں"
   },
   "docs.feed.empty.title": {
-    "message": "No pages yet"
+    "message": "ابھی کوئی صفحہ نہیں"
   },
   "docs.feed.empty.body": {
-    "message": "The first page shows up here, and in your feed reader, the day we publish it."
+    "message": "پہلا صفحہ شائع ہونے کے دن یہاں اور آپ کے فیڈ ریڈر میں آ جائے گا۔"
   },
   "docs.language.current": {
-    "message": "Language: {language}",
+    "message": "زبان: {language}",
     "description": "The accessible name of the header and footer language controls; {language} is the language in use"
   },
   "docs.sitemap.title": {
-    "message": "Every page of the Zaions docs"
+    "message": "Zaions کی دستاویزات کے تمام صفحات"
   },
   "docs.sitemap.meta.description": {
-    "message": "Every page of the Zaions docs on one list: the brief, the estimate, milestones, packages, handover, paying an invoice, how we compare and the products we run."
+    "message": "Zaions کی دستاویزات کا ہر صفحہ ایک فہرست میں: بریف، تخمینے، مرحلے، پیکیجز، حوالگی، انوائسز اور ہماری اپنی پروڈکٹس۔ ایک لفظ لکھ کر ڈھونڈیں۔"
   },
   "docs.sitemap.intro": {
-    "message": "Looking for one answer? Type a word below. The list narrows as you type, and a typo won't stop it."
+    "message": "صرف ایک جواب چاہیے؟ نیچے ایک لفظ لکھیں۔ لکھتے ہی فہرست چھوٹی ہوتی جاتی ہے، اور ہجے کی غلطی بھی چل جاتی ہے۔"
   },
   "docs.sitemap.files.label": {
-    "message": "Files for machines"
+    "message": "مشینوں کے لیے فائلیں"
   },
   "docs.sitemap.file.sitemap_xml.label": {
     "message": "sitemap.xml"
   },
   "docs.sitemap.file.sitemap_xml.hint": {
-    "message": "This list, for search engines."
+    "message": "یہی فہرست، سرچ انجنوں کے لیے۔"
   },
   "docs.sitemap.file.feed_xml.label": {
     "message": "feed.xml"
   },
   "docs.sitemap.file.feed_xml.hint.with_posts": {
-    "message": "Pages we changed and posts we published, newest first, for a feed reader."
+    "message": "بدلے ہوئے صفحات اور شائع شدہ مضامین، نئے پہلے، فیڈ ریڈر کے لیے۔"
   },
   "docs.sitemap.file.feed_xml.hint": {
-    "message": "Pages we changed, newest first, for a feed reader."
+    "message": "بدلے ہوئے صفحات، نئے پہلے، فیڈ ریڈر کے لیے۔"
   },
   "docs.sitemap.file.llms.label": {
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "The docs in plain text for AI assistants, with a link to every page."
+    "message": "AI اسسٹنٹس کے لیے سادہ متن میں دستاویزات، ہر صفحے کے لنک کے ساتھ۔"
   },
   "docs.sitemap.search.label": {
-    "message": "Find a page"
+    "message": "صفحہ ڈھونڈیں"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "Try \"handover\" or \"invoice\""
+    "message": "جیسے “حوالگی” یا “انوائس”"
   },
   "docs.sitemap.search.count": {
-    "message": "1 page|{count} pages"
+    "message": "{count} صفحہ|{count} صفحات"
   },
   "docs.sitemap.search.count_query": {
-    "message": "1 page matches \"{query}\"|{count} pages match \"{query}\""
+    "message": "“{query}” سے ملتا {count} صفحہ|“{query}” سے ملتے {count} صفحات"
   },
   "docs.sitemap.group.docs": {
-    "message": "How a project runs"
+    "message": "پروجیکٹ کیسے چلتا ہے"
   },
   "docs.sitemap.group.compare": {
     "message": "دوسرے طریقوں سے موازنہ"
   },
   "docs.sitemap.group.site": {
-    "message": "This site"
+    "message": "یہ سائٹ"
   },
   "docs.sitemap.empty.title": {
-    "message": "Nothing matches \"{query}\""
+    "message": "“{query}” سے کچھ نہیں ملا"
   },
   "docs.sitemap.empty.body": {
-    "message": "Try one shorter word. Or clear the search and read the whole list."
+    "message": "ایک چھوٹا لفظ آزمائیں، یا تلاش صاف کر کے پوری فہرست دیکھیں۔"
   },
   "docs.sitemap.empty.action": {
-    "message": "Clear the search"
+    "message": "تلاش صاف کریں"
   },
   "docs.band.title": {
     "message": "Zaions کی مزید پروڈکٹس"
   },
   "docs.band.intro": {
-    "message": "The team behind these docs runs other software too. Open a product, or read why it exists."
+    "message": "جس ٹیم نے یہ صفحات لکھے ہیں وہ اور سافٹ ویئر بھی چلاتی ہے۔ کوئی پروڈکٹ کھولیں، یا پڑھیں کہ وہ کیوں بنی۔"
   },
   "docs.band.previous": {
     "message": "پچھلا"
   },
   "docs.band.previous.label": {
-    "message": "Previous product"
+    "message": "پچھلی پروڈکٹ"
   },
   "docs.band.next": {
     "message": "اگلا"
   },
   "docs.band.next.label": {
-    "message": "Next product"
+    "message": "اگلی پروڈکٹ"
   },
   "docs.band.play": {
     "message": "چلائیں"
@@ -299,13 +299,13 @@
     "message": "روکیں"
   },
   "docs.band.visit": {
-    "message": "Visit {name}"
+    "message": "{name} دیکھیں"
   },
   "docs.band.details": {
     "message": "تفصیل"
   },
   "docs.band.details.label": {
-    "message": "Details about {name}"
+    "message": "{name} کی تفصیل"
   },
   "docs.band.all": {
     "message": "Zaions کی تمام پروڈکٹس دیکھیں"
@@ -570,34 +570,34 @@
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.SearchBar.noResultsText": {
-    "message": "No results"
+    "message": "کوئی نتیجہ نہیں"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "See all results outside \"{context}\""
+    "message": "“{context}” سے باہر کے تمام نتائج"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "See all results within \"{context}\""
+    "message": "“{context}” کے تمام نتائج"
   },
   "theme.SearchBar.seeAll": {
-    "message": "See all results"
+    "message": "تمام نتائج"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "Search results for \"{query}\"",
+    "message": "“{query}” کے نتائج",
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "Search the documentation",
+    "message": "دستاویزات میں تلاش",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
-    "message": "Everywhere"
+    "message": "ہر جگہ"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "1 document found|{count} documents found",
+    "message": "{count} صفحہ ملا|{count} صفحات ملے",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "No documents were found",
+    "message": "کوئی صفحہ نہیں ملا",
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {
