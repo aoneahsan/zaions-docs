@@ -46,6 +46,14 @@ const FACES = [
 const BLOG_DIR = fileURLToPath(new URL('./blog', import.meta.url));
 const HAS_POSTS = existsSync(BLOG_DIR) && readdirSync(BLOG_DIR).some((name) => name.endsWith('.md') || name.endsWith('.mdx'));
 
+// Page counting. The ID comes from a git-ignored `.env` (see `.env.example`); without one nothing is counted.
+try {
+  process.loadEnvFile('.env');
+} catch {
+  // no .env: the site builds without page counting
+}
+const gaMeasurementId = process.env.GA_MEASUREMENT_ID?.trim() ?? '';
+
 const config: Config = {
   title: WORDS['docs.site.title']?.message ?? 'Zaions docs',
   tagline: WORDS['docs.site.tagline']?.message ?? TAGLINE,
@@ -107,6 +115,10 @@ const config: Config = {
       innerHTML: FACES.map(({family, file, range}) => `@font-face{font-family:'${family}';src:url('/fonts/${file}.woff2') format('woff2');${range};font-style:normal;font-display:swap}`).join(''),
     },
   ],
+
+  customFields: { pageCount: { id: gaMeasurementId } },
+
+  clientModules: ['./src/clientModules/pageCount.ts'],
 
   presets: [
     [
