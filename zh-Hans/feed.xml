@@ -5,8 +5,29 @@
     <link>https://docs.zaions.com/zh-Hans/</link>
     <description>Zaions 项目的完整流程：撰写项目需求、书面报价、里程碑链接、套餐、交付以及支付账单。</description>
     <language>zh-Hans</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://docs.zaions.com/zh-Hans/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zaions 的产品</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>看看 Zaions 团队开发并运营的其他软件：应用、扩展、游戏和软件包。每款产品都有一个简短的介绍页面，说明它能做什么，并附上网站链接。</description>
+    </item>
+    <item>
+      <title>LifeWell，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/lifewell</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell 把您生命中的人和时刻放在一起：每个人都有一页，记下他们告诉您的事；还有家谱、照片和笔记。可以在网页和 Android 上使用。</description>
+    </item>
+    <item>
+      <title>Rent Party，来自 Zaions</title>
+      <link>https://docs.zaions.com/zh-Hans/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/rentparty</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party 是一款可以暂停的买地产游戏。大家轮流用一部手机、和电脑角色对战，或者在线开一个房间；继续时，地契都还在原处。</description>
+    </item>
     <item>
       <title>您会看到什么，最终归您什么</title>
       <link>https://docs.zaions.com/zh-Hans</link>
@@ -34,13 +55,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/brief</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>发给 Zaions 的项目需求该写什么？逐项说明每个字段，并附一个好的示例。只有姓名和电子邮箱必填，餐巾纸上的草图也足够作为开始。</description>
-    </item>
-    <item>
-      <title>Zaions 的产品</title>
-      <link>https://docs.zaions.com/zh-Hans/ecosystem</link>
-      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>看看 Zaions 团队开发并运营的其他软件：应用、扩展、游戏和软件包。每款产品都有一个简短的介绍页面，说明它能做什么，并附上网站链接。</description>
     </item>
     <item>
       <title>AchatAI，来自 Zaions</title>
@@ -106,13 +120,6 @@
       <description>LabFlow 管理医学实验室的完整流程：患者、检验单、样本和结果都在同一个系统里，还有审批、账单、库存和质量控制，从草稿到发布都有记录。</description>
     </item>
     <item>
-      <title>LifeWell，来自 Zaions</title>
-      <link>https://docs.zaions.com/zh-Hans/ecosystem/lifewell</link>
-      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/lifewell</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>LifeWell 把您生命中的人和时刻放在一起：每个人都有一页，记下他们告诉您的事；还有家谱、照片和笔记。可以在网页和 Android 上使用。</description>
-    </item>
-    <item>
       <title>linux-cleanup，来自 Zaions</title>
       <link>https://docs.zaions.com/zh-Hans/ecosystem/linux-cleanup</link>
       <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/linux-cleanup</guid>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/pregnancypal</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>PregnancyPal 按周记录孕期，旁边就是营养和运动。血压、症状、胎动和产检预约都可以记在一处，付费方案还提供就诊用的单页报告。</description>
-    </item>
-    <item>
-      <title>Rent Party，来自 Zaions</title>
-      <link>https://docs.zaions.com/zh-Hans/ecosystem/rentparty</link>
-      <guid isPermaLink="true">https://docs.zaions.com/zh-Hans/ecosystem/rentparty</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Rent Party 是一款可以暂停的买地产游戏。大家轮流用一部手机、和电脑角色对战，或者在线开一个房间；继续时，地契都还在原处。</description>
     </item>
     <item>
       <title>SlackVault，来自 Zaions</title>

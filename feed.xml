@@ -5,8 +5,29 @@
     <link>https://docs.zaions.com/</link>
     <description>How a Zaions project runs, step by step: writing the brief, the written estimate, milestone links, the packages, the handover and paying an invoice.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://docs.zaions.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Products from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Explore the other software the Zaions team builds and runs: apps, extensions, games and developer packages, each with a short page and a link to the product.</description>
+    </item>
+    <item>
+      <title>LifeWell from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/lifewell</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell keeps the people and moments of your life in one place: a page for what each person told you, a family tree, photos and notes, on web and Android.</description>
+    </item>
+    <item>
+      <title>Rent Party from Zaions</title>
+      <link>https://docs.zaions.com/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/rentparty</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party is a property-trading game you can pause. Pass one phone around, play CPU characters or open an online room, and the game handles the bank for you.</description>
+    </item>
     <item>
       <title>What you&apos;ll see, and what you&apos;ll own</title>
       <link>https://docs.zaions.com/</link>
@@ -34,13 +55,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/brief</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description>What to put in a Zaions brief, field by field, with an example of a good one. Only your name and email are required; a napkin sketch is a fine start.</description>
-    </item>
-    <item>
-      <title>Products from Zaions</title>
-      <link>https://docs.zaions.com/ecosystem</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ecosystem</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Explore the other software the Zaions team builds and runs: apps, extensions, games and developer packages, each with a short page and a link to the product.</description>
     </item>
     <item>
       <title>AchatAI from Zaions</title>
@@ -106,13 +120,6 @@
       <description>LabFlow runs a diagnostic lab end to end: patients, orders, samples and results in one system, with validation from draft to release, billing and QC.</description>
     </item>
     <item>
-      <title>LifeWell from Zaions</title>
-      <link>https://docs.zaions.com/ecosystem/lifewell</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/lifewell</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>LifeWell keeps the people and moments of your life in one place: a page for what each person told you, a family tree, photos and notes, on web and Android.</description>
-    </item>
-    <item>
       <title>linux-cleanup from Zaions</title>
       <link>https://docs.zaions.com/ecosystem/linux-cleanup</link>
       <guid isPermaLink="true">https://docs.zaions.com/ecosystem/linux-cleanup</guid>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ecosystem/pregnancypal</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description>PregnancyPal tracks a pregnancy week by week, with nutrition and exercise beside it. Log blood pressure, symptoms, kicks and visits in one record.</description>
-    </item>
-    <item>
-      <title>Rent Party from Zaions</title>
-      <link>https://docs.zaions.com/ecosystem/rentparty</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ecosystem/rentparty</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Rent Party is a property-trading game you can pause. Pass one phone around, play CPU characters or open an online room, and the game handles the bank for you.</description>
     </item>
     <item>
       <title>SlackVault from Zaions</title>

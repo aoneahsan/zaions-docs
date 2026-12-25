@@ -5,8 +5,29 @@
     <link>https://docs.zaions.com/ur/</link>
     <description>Zaions کا پروجیکٹ کیسے چلتا ہے، قدم بہ قدم: بریف لکھنا، تحریری تخمینہ، مرحلوں کے لنک، پیکیجز، حوالگی اور انوائس کی ادائیگی۔</description>
     <language>ur</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://docs.zaions.com/ur/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zaions کی پروڈکٹس</title>
+      <link>https://docs.zaions.com/ur/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions ٹیم کا بنایا اور چلایا ہوا باقی سافٹ ویئر: ایپس، ایکسٹینشنز، گیمز اور پیکیجز۔ ہر پروڈکٹ کا مختصر صفحہ بتاتا ہے کہ وہ کیا کرتی ہے۔</description>
+    </item>
+    <item>
+      <title>LifeWell، Zaions کی طرف سے</title>
+      <link>https://docs.zaions.com/ur/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/lifewell</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell زندگی کے لوگ اور لمحے ایک جگہ رکھتا ہے: ہر شخص کا صفحہ جس میں اس کی بتائی باتیں ہوں، شجرہ، تصاویر اور نوٹس۔ ویب اور Android پر۔</description>
+    </item>
+    <item>
+      <title>Rent Party، Zaions کی طرف سے</title>
+      <link>https://docs.zaions.com/ur/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/rentparty</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party جائیداد کی ایسی گیم ہے جسے بیچ میں روکا جا سکے۔ ایک فون باری باری، کمپیوٹر کے کرداروں کے مقابل، یا آن لائن کمرے میں کھیلیں۔</description>
+    </item>
     <item>
       <title>کیا دیکھا جا سکتا ہے اور کیا آپ کا ہوگا</title>
       <link>https://docs.zaions.com/ur</link>
@@ -34,13 +55,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ur/brief</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>Zaions کے پروجیکٹ بریف میں کیا لکھیں، ایک ایک خانہ، ایک اچھی مثال کے ساتھ۔ صرف نام اور ای میل ضروری ہیں، شروع کرنے کو ایک نوٹ بھی کافی ہے۔</description>
-    </item>
-    <item>
-      <title>Zaions کی پروڈکٹس</title>
-      <link>https://docs.zaions.com/ur/ecosystem</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Zaions ٹیم کا بنایا اور چلایا ہوا باقی سافٹ ویئر: ایپس، ایکسٹینشنز، گیمز اور پیکیجز۔ ہر پروڈکٹ کا مختصر صفحہ بتاتا ہے کہ وہ کیا کرتی ہے۔</description>
     </item>
     <item>
       <title>AchatAI، Zaions کی طرف سے</title>
@@ -106,13 +120,6 @@
       <description>LabFlow طبی لیبارٹری کو شروع سے آخر تک چلاتا ہے: مریض، ٹیسٹ آرڈر، نمونے اور نتائج ایک ہی نظام میں، منظوری، بلنگ اور معیار کی جانچ کے ساتھ۔</description>
     </item>
     <item>
-      <title>LifeWell، Zaions کی طرف سے</title>
-      <link>https://docs.zaions.com/ur/ecosystem/lifewell</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/lifewell</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>LifeWell زندگی کے لوگ اور لمحے ایک جگہ رکھتا ہے: ہر شخص کا صفحہ جس میں اس کی بتائی باتیں ہوں، شجرہ، تصاویر اور نوٹس۔ ویب اور Android پر۔</description>
-    </item>
-    <item>
       <title>linux-cleanup، Zaions کی طرف سے</title>
       <link>https://docs.zaions.com/ur/ecosystem/linux-cleanup</link>
       <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/linux-cleanup</guid>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/pregnancypal</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>PregnancyPal حمل کو ہفتہ بہ ہفتہ دکھاتا ہے، ساتھ غذا اور ورزش۔ بلڈ پریشر، علامات، بچے کی حرکت اور ڈاکٹر کی ملاقاتیں ایک جگہ لکھی جا سکتی ہیں۔</description>
-    </item>
-    <item>
-      <title>Rent Party، Zaions کی طرف سے</title>
-      <link>https://docs.zaions.com/ur/ecosystem/rentparty</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/rentparty</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Rent Party جائیداد کی ایسی گیم ہے جسے بیچ میں روکا جا سکے۔ ایک فون باری باری، کمپیوٹر کے کرداروں کے مقابل، یا آن لائن کمرے میں کھیلیں۔</description>
     </item>
     <item>
       <title>SlackVault، Zaions کی طرف سے</title>

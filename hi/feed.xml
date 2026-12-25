@@ -5,8 +5,29 @@
     <link>https://docs.zaions.com/hi/</link>
     <description>Zaions का प्रोजेक्ट कैसे चलता है, एक-एक क़दम: ब्रीफ़ लिखना, लिखित एस्टिमेट, माइलस्टोन लिंक, पैकेज, हैंडओवर और इनवॉइस का भुगतान।</description>
     <language>hi</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://docs.zaions.com/hi/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zaions के प्रोडक्ट</title>
+      <link>https://docs.zaions.com/hi/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Zaions टीम का बनाया और चलाया बाक़ी सॉफ़्टवेयर: ऐप, एक्सटेंशन, गेम और पैकेज। हर प्रोडक्ट का छोटा पेज बताता है कि वह क्या करता है।</description>
+    </item>
+    <item>
+      <title>LifeWell, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/lifewell</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell ज़िंदगी के लोग और पल एक जगह रखता है: हर व्यक्ति का पेज जिसमें उसकी बताई बातें हों, वंश-वृक्ष, तस्वीरें और नोट। वेब और Android पर।</description>
+    </item>
+    <item>
+      <title>Rent Party, Zaions की ओर से</title>
+      <link>https://docs.zaions.com/hi/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/rentparty</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party प्रॉपर्टी का ऐसा गेम है जिसे बीच में रोका जा सके। एक फ़ोन बारी-बारी से, कंप्यूटर के किरदारों के सामने, या ऑनलाइन रूम में खेलें।</description>
+    </item>
     <item>
       <title>क्या देखा जा सकता है और क्या आपका होगा</title>
       <link>https://docs.zaions.com/hi</link>
@@ -34,13 +55,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/hi/brief</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>Zaions के प्रोजेक्ट ब्रीफ़ में क्या लिखें, एक-एक फ़ील्ड, एक अच्छे उदाहरण के साथ। सिर्फ़ नाम और ईमेल ज़रूरी हैं, शुरुआत के लिए एक नोट भी काफ़ी है।</description>
-    </item>
-    <item>
-      <title>Zaions के प्रोडक्ट</title>
-      <link>https://docs.zaions.com/hi/ecosystem</link>
-      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Zaions टीम का बनाया और चलाया बाक़ी सॉफ़्टवेयर: ऐप, एक्सटेंशन, गेम और पैकेज। हर प्रोडक्ट का छोटा पेज बताता है कि वह क्या करता है।</description>
     </item>
     <item>
       <title>AchatAI, Zaions की ओर से</title>
@@ -106,13 +120,6 @@
       <description>LabFlow मेडिकल लैब को शुरू से आख़िर तक चलाता है: मरीज़, टेस्ट ऑर्डर, सैंपल और नतीजे एक ही सिस्टम में, मंज़ूरी, बिलिंग और क्वालिटी कंट्रोल के साथ।</description>
     </item>
     <item>
-      <title>LifeWell, Zaions की ओर से</title>
-      <link>https://docs.zaions.com/hi/ecosystem/lifewell</link>
-      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/lifewell</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>LifeWell ज़िंदगी के लोग और पल एक जगह रखता है: हर व्यक्ति का पेज जिसमें उसकी बताई बातें हों, वंश-वृक्ष, तस्वीरें और नोट। वेब और Android पर।</description>
-    </item>
-    <item>
       <title>linux-cleanup, Zaions की ओर से</title>
       <link>https://docs.zaions.com/hi/ecosystem/linux-cleanup</link>
       <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/linux-cleanup</guid>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/pregnancypal</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>PregnancyPal गर्भावस्था को हफ़्ता-दर-हफ़्ता दिखाता है, साथ में खान-पान और कसरत। ब्लड प्रेशर, लक्षण, बच्चे की हलचल और डॉक्टर की अपॉइंटमेंट एक जगह लिखें।</description>
-    </item>
-    <item>
-      <title>Rent Party, Zaions की ओर से</title>
-      <link>https://docs.zaions.com/hi/ecosystem/rentparty</link>
-      <guid isPermaLink="true">https://docs.zaions.com/hi/ecosystem/rentparty</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Rent Party प्रॉपर्टी का ऐसा गेम है जिसे बीच में रोका जा सके। एक फ़ोन बारी-बारी से, कंप्यूटर के किरदारों के सामने, या ऑनलाइन रूम में खेलें।</description>
     </item>
     <item>
       <title>SlackVault, Zaions की ओर से</title>

@@ -5,8 +5,29 @@
     <link>https://docs.zaions.com/ar/</link>
     <description>كيف يسير مشروع مع Zaions خطوة بخطوة: كتابة الموجز، وعرض السعر المكتوب، وروابط المراحل، والباقات، والتسليم، ودفع الفاتورة.</description>
     <language>ar</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://docs.zaions.com/ar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>منتجات Zaions</title>
+      <link>https://docs.zaions.com/ar/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>البرامج الأخرى التي يبنيها فريق Zaions ويديرها: تطبيقات وإضافات وألعاب وحزم. لكل منتج صفحة قصيرة تشرح ما يفعله، ورابط إلى موقعه.</description>
+    </item>
+    <item>
+      <title>LifeWell من Zaions</title>
+      <link>https://docs.zaions.com/ar/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/lifewell</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>يحفظ LifeWell أشخاص حياتك ولحظاتها في مكان واحد: صفحة لكل شخص بما أخبرك به، وشجرة عائلة، وصور وملاحظات. على الويب وAndroid.</description>
+    </item>
+    <item>
+      <title>Rent Party من Zaions</title>
+      <link>https://docs.zaions.com/ar/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/rentparty</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party لعبة عقارات يمكن إيقافها وإكمالها لاحقًا. تُلعب بتمرير هاتف واحد، أو ضد شخصيات الحاسوب، أو في غرفة عبر الإنترنت.</description>
+    </item>
     <item>
       <title>ما يمكن رؤيته وما يصبح ملكك</title>
       <link>https://docs.zaions.com/ar</link>
@@ -34,13 +55,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ar/brief</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>ما يُكتب في موجز المشروع إلى Zaions، خانة بعد خانة، مع مثال على موجز جيد. المطلوب هو الاسم والبريد الإلكتروني فقط، وملاحظة قصيرة تكفي للبدء.</description>
-    </item>
-    <item>
-      <title>منتجات Zaions</title>
-      <link>https://docs.zaions.com/ar/ecosystem</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>البرامج الأخرى التي يبنيها فريق Zaions ويديرها: تطبيقات وإضافات وألعاب وحزم. لكل منتج صفحة قصيرة تشرح ما يفعله، ورابط إلى موقعه.</description>
     </item>
     <item>
       <title>AchatAI من Zaions</title>
@@ -106,13 +120,6 @@
       <description>يدير LabFlow مختبر التحاليل الطبية من البداية إلى النهاية: المرضى والطلبات والعينات والنتائج في نظام واحد، مع الموافقات والفواتير والجودة.</description>
     </item>
     <item>
-      <title>LifeWell من Zaions</title>
-      <link>https://docs.zaions.com/ar/ecosystem/lifewell</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/lifewell</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>يحفظ LifeWell أشخاص حياتك ولحظاتها في مكان واحد: صفحة لكل شخص بما أخبرك به، وشجرة عائلة، وصور وملاحظات. على الويب وAndroid.</description>
-    </item>
-    <item>
       <title>linux-cleanup من Zaions</title>
       <link>https://docs.zaions.com/ar/ecosystem/linux-cleanup</link>
       <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/linux-cleanup</guid>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/pregnancypal</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>يتابع PregnancyPal الحمل أسبوعًا بأسبوع، وبجانبه التغذية والحركة. ويمكن تسجيل ضغط الدم والأعراض وحركة الجنين والمواعيد في مكان واحد.</description>
-    </item>
-    <item>
-      <title>Rent Party من Zaions</title>
-      <link>https://docs.zaions.com/ar/ecosystem/rentparty</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/rentparty</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Rent Party لعبة عقارات يمكن إيقافها وإكمالها لاحقًا. تُلعب بتمرير هاتف واحد، أو ضد شخصيات الحاسوب، أو في غرفة عبر الإنترنت.</description>
     </item>
     <item>
       <title>SlackVault من Zaions</title>

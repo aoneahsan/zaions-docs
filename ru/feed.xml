@@ -5,8 +5,29 @@
     <link>https://docs.zaions.com/ru/</link>
     <description>Как проходит проект Zaions, шаг за шагом: как написать бриф, письменная смета, ссылки на этапы, пакеты, передача проекта и оплата счёта.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://docs.zaions.com/ru/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Продукты Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Другие программы, которые создаёт и поддерживает команда Zaions: приложения, расширения, игры и пакеты, у каждой короткая страница и ссылка.</description>
+    </item>
+    <item>
+      <title>LifeWell от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/lifewell</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/lifewell</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LifeWell хранит людей и моменты вашей жизни в одном месте: страница о том, что вам рассказал каждый, семейное дерево, фотографии и заметки.</description>
+    </item>
+    <item>
+      <title>Rent Party от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/rentparty</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/rentparty</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rent Party — игра о покупке недвижимости, которую можно поставить на паузу. Передавайте один телефон, играйте с компьютером или откройте комнату в сети.</description>
+    </item>
     <item>
       <title>Что вы увидите и что останется вам</title>
       <link>https://docs.zaions.com/ru</link>
@@ -34,13 +55,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ru/brief</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>Что писать в брифе для Zaions, поле за полем, с хорошим примером. Обязательны только имя и почта, для начала хватит и наброска на салфетке.</description>
-    </item>
-    <item>
-      <title>Продукты Zaions</title>
-      <link>https://docs.zaions.com/ru/ecosystem</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Другие программы, которые создаёт и поддерживает команда Zaions: приложения, расширения, игры и пакеты, у каждой короткая страница и ссылка.</description>
     </item>
     <item>
       <title>AchatAI от Zaions</title>
@@ -106,13 +120,6 @@
       <description>LabFlow ведёт работу медицинской лаборатории от начала до конца: пациенты, заказы, образцы и результаты в одной системе, с проверкой, счетами и качеством.</description>
     </item>
     <item>
-      <title>LifeWell от Zaions</title>
-      <link>https://docs.zaions.com/ru/ecosystem/lifewell</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/lifewell</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>LifeWell хранит людей и моменты вашей жизни в одном месте: страница о том, что вам рассказал каждый, семейное дерево, фотографии и заметки.</description>
-    </item>
-    <item>
       <title>linux-cleanup от Zaions</title>
       <link>https://docs.zaions.com/ru/ecosystem/linux-cleanup</link>
       <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/linux-cleanup</guid>
@@ -146,13 +153,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/pregnancypal</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>PregnancyPal ведёт беременность неделя за неделей, рядом питание и упражнения. Записывайте давление, симптомы, шевеления и визиты к врачу в одном месте.</description>
-    </item>
-    <item>
-      <title>Rent Party от Zaions</title>
-      <link>https://docs.zaions.com/ru/ecosystem/rentparty</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/rentparty</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Rent Party — игра о покупке недвижимости, которую можно поставить на паузу. Передавайте один телефон, играйте с компьютером или откройте комнату в сети.</description>
     </item>
     <item>
       <title>SlackVault от Zaions</title>
