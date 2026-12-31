@@ -15,11 +15,25 @@
       <description>Другие программы, которые создаёт и поддерживает команда Zaions: приложения, расширения, игры и пакеты, у каждой короткая страница и ссылка.</description>
     </item>
     <item>
+      <title>Empora от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/empora</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Empora собирает модули магазина для WooCommerce в одном плагине WordPress. Продавец включает только нужные, а веб-панель ведёт лицензии.</description>
+    </item>
+    <item>
       <title>LifeWell от Zaions</title>
       <link>https://docs.zaions.com/ru/ecosystem/lifewell</link>
       <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/lifewell</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <description>LifeWell хранит людей и моменты вашей жизни в одном месте: страница о том, что вам рассказал каждый, семейное дерево, фотографии и заметки.</description>
+    </item>
+    <item>
+      <title>Native Update от Zaions</title>
+      <link>https://docs.zaions.com/ru/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/native-update</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Native Update доставляет изменения в приложение на Capacitor без ожидания магазина: обновления по сети с готового сервиса или с вашего собственного сервера.</description>
     </item>
     <item>
       <title>Rent Party от Zaions</title>
@@ -99,13 +113,6 @@
       <description>Eat This ищет продукты по питательному веществу, самочувствию или времени суток, показывает, что даёт одна порция, и подсказывает, когда пора к врачу.</description>
     </item>
     <item>
-      <title>Empora от Zaions</title>
-      <link>https://docs.zaions.com/ru/ecosystem/empora</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/empora</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Empora собирает модули магазина для WooCommerce в одном плагине WordPress. Продавец включает только нужные, а веб-панель ведёт лицензии.</description>
-    </item>
-    <item>
       <title>HabitForge от Zaions</title>
       <link>https://docs.zaions.com/ru/ecosystem/habitforge</link>
       <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/habitforge</guid>
@@ -132,13 +139,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/macleanup</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>macleanup делит очистку Mac на 28 пронумерованных разделов. Пробный запуск покажет, что было бы удалено, а разделы, которые удаляют, сначала спрашивают.</description>
-    </item>
-    <item>
-      <title>Native Update от Zaions</title>
-      <link>https://docs.zaions.com/ru/ecosystem/native-update</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ru/ecosystem/native-update</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Native Update доставляет изменения в приложение на Capacitor без ожидания магазина: обновления по сети с готового сервиса или с вашего собственного сервера.</description>
     </item>
     <item>
       <title>NetCage от Zaions</title>

@@ -15,11 +15,25 @@
       <description>Découvrez les autres logiciels que l’équipe Zaions crée et fait tourner : applications, extensions, jeux et paquets, chacun avec une courte page et son lien.</description>
     </item>
     <item>
+      <title>Empora, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/empora</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Empora réunit des modules de boutique WooCommerce dans une seule extension WordPress. Le commerçant n’active que ceux qu’il lui faut ; un tableau de bord gère les licences.</description>
+    </item>
+    <item>
       <title>LifeWell, par Zaions</title>
       <link>https://docs.zaions.com/fr/ecosystem/lifewell</link>
       <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/lifewell</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <description>LifeWell garde les personnes et les moments de votre vie au même endroit : une page pour ce que chacun vous a dit, un arbre généalogique, des photos et des notes.</description>
+    </item>
+    <item>
+      <title>Native Update, par Zaions</title>
+      <link>https://docs.zaions.com/fr/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/native-update</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Native Update livre les changements d’une application Capacitor sans attendre le store : mises à jour à distance, depuis le service hébergé ou votre propre serveur.</description>
     </item>
     <item>
       <title>Rent Party, par Zaions</title>
@@ -99,13 +113,6 @@
       <description>Eat This permet de chercher un aliment par nutriment, sensation ou moment de la journée, montre l’apport d’une portion et dit quand la question relève d’un médecin.</description>
     </item>
     <item>
-      <title>Empora, par Zaions</title>
-      <link>https://docs.zaions.com/fr/ecosystem/empora</link>
-      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/empora</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Empora réunit des modules de boutique WooCommerce dans une seule extension WordPress. Le commerçant n’active que ceux qu’il lui faut ; un tableau de bord gère les licences.</description>
-    </item>
-    <item>
       <title>HabitForge, par Zaions</title>
       <link>https://docs.zaions.com/fr/ecosystem/habitforge</link>
       <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/habitforge</guid>
@@ -132,13 +139,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/macleanup</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>macleanup découpe le nettoyage d’un Mac en 28 sections numérotées. Une simulation montre ce qui partirait sans rien supprimer, et les sections qui suppriment demandent.</description>
-    </item>
-    <item>
-      <title>Native Update, par Zaions</title>
-      <link>https://docs.zaions.com/fr/ecosystem/native-update</link>
-      <guid isPermaLink="true">https://docs.zaions.com/fr/ecosystem/native-update</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Native Update livre les changements d’une application Capacitor sans attendre le store : mises à jour à distance, depuis le service hébergé ou votre propre serveur.</description>
     </item>
     <item>
       <title>NetCage, par Zaions</title>

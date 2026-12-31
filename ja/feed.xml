@@ -15,11 +15,25 @@
       <description>Zaionsチームが作って運営しているほかのソフトウェアをご紹介します。アプリ、拡張機能、ゲーム、パッケージのそれぞれに、短い説明とリンクがあります。</description>
     </item>
     <item>
+      <title>Empora（Zaions製）</title>
+      <link>https://docs.zaions.com/ja/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ja/ecosystem/empora</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Emporaは、WooCommerceのショップ用モジュールを一つのWordPressプラグインにまとめました。必要なものだけを有効にし、管理画面でライセンスを扱います。</description>
+    </item>
+    <item>
       <title>LifeWell（Zaions製）</title>
       <link>https://docs.zaions.com/ja/ecosystem/lifewell</link>
       <guid isPermaLink="true">https://docs.zaions.com/ja/ecosystem/lifewell</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <description>LifeWellは、人生の人と時間を一つの場所に残します。一人ひとりが話してくれたことのページ、家系図、写真、メモ。WebとAndroidで使えます。</description>
+    </item>
+    <item>
+      <title>Native Update（Zaions製）</title>
+      <link>https://docs.zaions.com/ja/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ja/ecosystem/native-update</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Native Updateは、Capacitorアプリの変更をストアの審査を待たずに届けます。ホスト型サービスか、ご自分のサーバーからの無線更新です。</description>
     </item>
     <item>
       <title>Rent Party（Zaions製）</title>
@@ -99,13 +113,6 @@
       <description>Eat Thisは、栄養素、体の感じ方、時間帯から食べ物を探し、1食分で取れる量を示します。医師に聞くべき質問のときは、そのことも伝えます。</description>
     </item>
     <item>
-      <title>Empora（Zaions製）</title>
-      <link>https://docs.zaions.com/ja/ecosystem/empora</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ja/ecosystem/empora</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Emporaは、WooCommerceのショップ用モジュールを一つのWordPressプラグインにまとめました。必要なものだけを有効にし、管理画面でライセンスを扱います。</description>
-    </item>
-    <item>
       <title>HabitForge（Zaions製）</title>
       <link>https://docs.zaions.com/ja/ecosystem/habitforge</link>
       <guid isPermaLink="true">https://docs.zaions.com/ja/ecosystem/habitforge</guid>
@@ -132,13 +139,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ja/ecosystem/macleanup</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>macleanupは、Macの片付けを番号付きの28セクションに分けます。試し実行は何も削除せずに対象を表示し、削除するセクションは先に確認します。</description>
-    </item>
-    <item>
-      <title>Native Update（Zaions製）</title>
-      <link>https://docs.zaions.com/ja/ecosystem/native-update</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ja/ecosystem/native-update</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Native Updateは、Capacitorアプリの変更をストアの審査を待たずに届けます。ホスト型サービスか、ご自分のサーバーからの無線更新です。</description>
     </item>
     <item>
       <title>NetCage（Zaions製）</title>

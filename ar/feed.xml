@@ -15,11 +15,25 @@
       <description>البرامج الأخرى التي يبنيها فريق Zaions ويديرها: تطبيقات وإضافات وألعاب وحزم. لكل منتج صفحة قصيرة تشرح ما يفعله، ورابط إلى موقعه.</description>
     </item>
     <item>
+      <title>Empora من Zaions</title>
+      <link>https://docs.zaions.com/ar/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/empora</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>يجمع Empora وحدات متجر WooCommerce في إضافة WordPress واحدة. يفعّل صاحب المتجر ما يحتاجه فقط، وتدير لوحة الويب التراخيص.</description>
+    </item>
+    <item>
       <title>LifeWell من Zaions</title>
       <link>https://docs.zaions.com/ar/ecosystem/lifewell</link>
       <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/lifewell</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <description>يحفظ LifeWell أشخاص حياتك ولحظاتها في مكان واحد: صفحة لكل شخص بما أخبرك به، وشجرة عائلة، وصور وملاحظات. على الويب وAndroid.</description>
+    </item>
+    <item>
+      <title>Native Update من Zaions</title>
+      <link>https://docs.zaions.com/ar/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/native-update</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>يوصل Native Update تغييرات تطبيقات Capacitor دون انتظار المتجر، بتحديثات عبر الهواء من الخدمة المستضافة أو من خادمك الخاص.</description>
     </item>
     <item>
       <title>Rent Party من Zaions</title>
@@ -99,13 +113,6 @@
       <description>يجد Eat This الأطعمة بحسب العنصر الغذائي أو ما يشعر به الجسم أو وقت اليوم، ويعرض ما تعطيه الحصة، ويوضح متى يكون السؤال للطبيب.</description>
     </item>
     <item>
-      <title>Empora من Zaions</title>
-      <link>https://docs.zaions.com/ar/ecosystem/empora</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/empora</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>يجمع Empora وحدات متجر WooCommerce في إضافة WordPress واحدة. يفعّل صاحب المتجر ما يحتاجه فقط، وتدير لوحة الويب التراخيص.</description>
-    </item>
-    <item>
       <title>HabitForge من Zaions</title>
       <link>https://docs.zaions.com/ar/ecosystem/habitforge</link>
       <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/habitforge</guid>
@@ -132,13 +139,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/macleanup</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>يقسّم macleanup تنظيف جهاز Mac إلى 28 قسمًا مرقّمًا. يعرض التشغيل التجريبي ما سيُزال دون حذف شيء، وتسأل الأقسام التي تحذف أولًا.</description>
-    </item>
-    <item>
-      <title>Native Update من Zaions</title>
-      <link>https://docs.zaions.com/ar/ecosystem/native-update</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ar/ecosystem/native-update</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>يوصل Native Update تغييرات تطبيقات Capacitor دون انتظار المتجر، بتحديثات عبر الهواء من الخدمة المستضافة أو من خادمك الخاص.</description>
     </item>
     <item>
       <title>NetCage من Zaions</title>

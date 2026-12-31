@@ -819,7 +819,7 @@ Its web dashboard handles licences and optional store connections.
 
 Open Empora (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 21, 2026 .
+Page updated December 25, 2026 .
 
 ---
 
@@ -939,7 +939,7 @@ Updates come from the hosted service, or from your own server that implements th
 
 Open Native Update (opens in a new tab) · Read its documentation (opens in a new tab) · All products from Zaions
 
-Page updated December 21, 2026 .
+Page updated December 25, 2026 .
 
 ---
 

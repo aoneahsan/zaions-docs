@@ -15,11 +15,25 @@
       <description>Zaions ٹیم کا بنایا اور چلایا ہوا باقی سافٹ ویئر: ایپس، ایکسٹینشنز، گیمز اور پیکیجز۔ ہر پروڈکٹ کا مختصر صفحہ بتاتا ہے کہ وہ کیا کرتی ہے۔</description>
     </item>
     <item>
+      <title>Empora، Zaions کی طرف سے</title>
+      <link>https://docs.zaions.com/ur/ecosystem/empora</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/empora</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Empora، WooCommerce کی دکان کے ماڈیولز ایک ہی WordPress پلگ اِن میں لاتا ہے۔ دکاندار صرف وہی چلائے جو چاہیے، لائسنس ویب پینل سے سنبھالے جاتے ہیں۔</description>
+    </item>
+    <item>
       <title>LifeWell، Zaions کی طرف سے</title>
       <link>https://docs.zaions.com/ur/ecosystem/lifewell</link>
       <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/lifewell</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <description>LifeWell زندگی کے لوگ اور لمحے ایک جگہ رکھتا ہے: ہر شخص کا صفحہ جس میں اس کی بتائی باتیں ہوں، شجرہ، تصاویر اور نوٹس۔ ویب اور Android پر۔</description>
+    </item>
+    <item>
+      <title>Native Update، Zaions کی طرف سے</title>
+      <link>https://docs.zaions.com/ur/ecosystem/native-update</link>
+      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/native-update</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Native Update، Capacitor ایپس کی تبدیلیاں اسٹور کا انتظار کیے بغیر پہنچاتا ہے، ہوسٹڈ سروس یا اپنے سرور سے آنے والی اپ ڈیٹس کے ساتھ۔</description>
     </item>
     <item>
       <title>Rent Party، Zaions کی طرف سے</title>
@@ -99,13 +113,6 @@
       <description>Eat This غذائی جز، جسم کی کیفیت یا دن کے وقت سے کھانے ڈھونڈتا ہے، ایک حصے میں کتنا ملتا ہے دکھاتا ہے، اور بتاتا ہے کب ڈاکٹر سے پوچھنا چاہیے۔</description>
     </item>
     <item>
-      <title>Empora، Zaions کی طرف سے</title>
-      <link>https://docs.zaions.com/ur/ecosystem/empora</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/empora</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Empora، WooCommerce کی دکان کے ماڈیولز ایک ہی WordPress پلگ اِن میں لاتا ہے۔ دکاندار صرف وہی چلائے جو چاہیے، لائسنس ویب پینل سے سنبھالے جاتے ہیں۔</description>
-    </item>
-    <item>
       <title>HabitForge، Zaions کی طرف سے</title>
       <link>https://docs.zaions.com/ur/ecosystem/habitforge</link>
       <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/habitforge</guid>
@@ -132,13 +139,6 @@
       <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/macleanup</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>macleanup، Mac کی صفائی کو 28 نمبر والے حصوں میں بانٹتا ہے۔ آزمائشی رن کچھ حذف کیے بغیر دکھاتا ہے کہ کیا ہٹے گا، اور حذف سے پہلے پوچھا جاتا ہے۔</description>
-    </item>
-    <item>
-      <title>Native Update، Zaions کی طرف سے</title>
-      <link>https://docs.zaions.com/ur/ecosystem/native-update</link>
-      <guid isPermaLink="true">https://docs.zaions.com/ur/ecosystem/native-update</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Native Update، Capacitor ایپس کی تبدیلیاں اسٹور کا انتظار کیے بغیر پہنچاتا ہے، ہوسٹڈ سروس یا اپنے سرور سے آنے والی اپ ڈیٹس کے ساتھ۔</description>
     </item>
     <item>
       <title>NetCage، Zaions کی طرف سے</title>
