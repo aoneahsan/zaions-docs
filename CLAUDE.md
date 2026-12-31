@@ -1,6 +1,6 @@
 # Zaions docs — project guide (CLAUDE.md)
 
-<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), package pass — 2026-12-03
+<!-- fleet:node-26-15-1 v1 --> Node 26.15.1 LTS (.nvmrc), package pass — 2027-01-01
 
 **Last Updated:** 2026-12-22. Claude Code reads `CLAUDE.md`; other agents read `AGENTS.md`. The two are
 identical except this header line. Change both together. Fleet law auto-loads from `~/.claude/rules/`;

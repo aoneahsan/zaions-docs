@@ -1,6 +1,6 @@
 # Packages
 
-**Last updated:** 2026-12-22
+**Last updated:** 2027-01-01
 
 `package.json` and `yarn.lock` are the exact version authority. This Docusaurus site uses Yarn 4.19.0 on
 Node 26.14.0 LTS (`.nvmrc`, `engines.node >=26.14.0`). TypeScript is on `~7.0.2`: this site runs no
@@ -24,6 +24,12 @@ Search has two workarounds since the site is in ten languages (2026-12-22):
   and the `resolutions` entry when a release fixes `lunr.hi.js`.
 
 Re-check both on each release of either package. `yarn seo:contract` fails if a language's index loses its own words.
+
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 8 updated; majors: `@fontsource-variable/noto-nastaliq-urdu` ^5.3.1 → ^6.0.1, `@fontsource-variable/noto-sans` ^5.3.1 → ^6.0.2, `@fontsource-variable/noto-sans-arabic` ^5.3.1 → ^6.0.1, `@fontsource-variable/noto-sans-devanagari` ^5.3.2 → ^6.0.1, `@fontsource-variable/noto-sans-jp` ^5.3.2 → ^6.0.2, `@fontsource-variable/noto-sans-sc` ^5.3.2 → ^6.0.2.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- This section replaces older notes below that say otherwise.
 
 ## History
 
